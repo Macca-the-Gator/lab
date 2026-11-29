@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "gta-6-boxed-copies-sold-out-at-some-retailers",
     "gta-6-early-review-access-confirmed-by-rockstar-insider",
     "gta-6-coffee-launch-leonida-blend-available-in-miami",
     "report-gta-6-gameplay-trailers-features-everything-we-know-updat",
@@ -60,10 +59,10 @@
     "report-gta-vi-includes-hidden-memorial-for-developers-late-famil",
     "report-gamespot-details-gta-6-furry-rescue-mission-featuring-cha",
     "report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the",
-    "report-gta-6-the-cartel-heist-perfect-ending-walkthrough-save-ni"
+    "report-gta-6-the-cartel-heist-perfect-ending-walkthrough-save-ni",
+    "report-gta-vi-hidden-in-the-beginning-achievement-references-ori"
   ],
   "clipHistory": [
-    "Cal_Hampton_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
-    "DreQuan_Priest_Video_Clip.mp4"
+    "DreQuan_Priest_Video_Clip.mp4",
+    "GTAVI_Official_Cover_Art_Landscape.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:gta-6-boxed-copies-sold-out-at-some-retailers:cal-hampton-video-clip",
-      "articleSlug": "gta-6-boxed-copies-sold-out-at-some-retailers",
-      "clip": "Cal_Hampton_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-10-26T01:52:23.614017+00:00"
-    },
     {
       "publicationKey": "rockstar-media:gta-6-early-review-access-confirmed-by-rockstar-insider:brian-heder-video-clip",
       "articleSlug": "gta-6-early-review-access-confirmed-by-rockstar-insider",
@@ -520,6 +513,13 @@
       "clip": "DreQuan_Priest_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-11-28T22:40:21.663686+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-vi-hidden-in-the-beginning-achievement-references-ori:gtavi-official-cover-art-landscape",
+      "articleSlug": "report-gta-vi-hidden-in-the-beginning-achievement-references-ori",
+      "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-11-29T04:02:02.504488+00:00"
     }
   ]
 }
