@@ -1,9 +1,5 @@
 {
   "cooldowns": {
-    "https://rockstarintel.com/gta-online-event-week-halloween-event-ends-october-29th-november-4th/": {
-      "attemptedAt": "2026-10-28T21:09:18.654Z",
-      "title": "GTA Online Event Week: Halloween Event Ends (October 29th-November 4th)"
-    },
     "https://rockstarintel.com/gta-6-pre-order-numbers-are-unprecedented-says-take-two/": {
       "attemptedAt": "2026-11-11T06:24:36.222Z",
       "title": "GTA 6 Pre-Order Numbers Are &#8220;Unprecedented&#8221; Says Take-Two"
@@ -11,6 +7,10 @@
     "https://www.gamespot.com/articles/why-gta-6-doesnt-let-you-replay-missions-it-felt-alien-and-disconnected/": {
       "attemptedAt": "2026-11-25T23:38:45.033Z",
       "title": "Why GTA 6 Doesn’t Let You Replay Missions&#8211;It Felt &#8220;Alien And Disconnected&#8221;"
+    },
+    "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/": {
+      "attemptedAt": "2026-11-29T08:53:24.286Z",
+      "title": "GTA 6 Another Life walkthrough"
     }
   }
 }
