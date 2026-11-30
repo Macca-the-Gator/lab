@@ -1440,6 +1440,30 @@
             "heavy_rewatch_or_reporting_outlier",
             "exclude_from_automatic_learning"
           ]
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1464.4,
+          "dataPeriod": {
+            "startDate": "2026-09-30",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 38,
+            "engagedViews": 7,
+            "averageViewDuration": 610,
+            "averageViewPercentage": 2178.75,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": [
+            "heavy_rewatch_or_reporting_outlier",
+            "exclude_from_automatic_learning"
+          ]
         }
       ],
       "daily": [
@@ -3527,6 +3551,27 @@
           "dataPeriod": {
             "startDate": "2026-09-30",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 276,
+            "engagedViews": 52,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 29.270000000000003,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1461.4,
+          "dataPeriod": {
+            "startDate": "2026-09-30",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -6662,6 +6707,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1454.4,
+          "dataPeriod": {
+            "startDate": "2026-09-30",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 5,
+            "engagedViews": 1,
+            "averageViewDuration": 4,
+            "averageViewPercentage": 17,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -8753,6 +8819,27 @@
             "engagedViews": 22,
             "averageViewDuration": 9,
             "averageViewPercentage": 35.33,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1454.4,
+          "dataPeriod": {
+            "startDate": "2026-09-30",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 74,
+            "engagedViews": 23,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 34.9,
             "likes": 2,
             "comments": 0,
             "shares": 0,
@@ -11881,6 +11968,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1449.5,
+          "dataPeriod": {
+            "startDate": "2026-09-30",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 10,
+            "engagedViews": 3,
+            "averageViewDuration": 14,
+            "averageViewPercentage": 81.02,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -13978,6 +14086,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1448.4,
+          "dataPeriod": {
+            "startDate": "2026-09-30",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 11,
+            "engagedViews": 3,
+            "averageViewDuration": 15,
+            "averageViewPercentage": 86.7,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -16034,6 +16163,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1426.5,
+          "dataPeriod": {
+            "startDate": "2026-10-01",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 30,
+            "engagedViews": 8,
+            "averageViewDuration": 16,
+            "averageViewPercentage": 85.57,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -18076,6 +18226,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1421.0,
+          "dataPeriod": {
+            "startDate": "2026-10-01",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 27,
+            "engagedViews": 7,
+            "averageViewDuration": 12,
+            "averageViewPercentage": 66.38,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -20084,6 +20255,27 @@
           "dataPeriod": {
             "startDate": "2026-10-02",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 84,
+            "engagedViews": 44,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 35.97,
+            "likes": 0,
+            "comments": 2,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1417.2,
+          "dataPeriod": {
+            "startDate": "2026-10-02",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -23129,6 +23321,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1403.1,
+          "dataPeriod": {
+            "startDate": "2026-10-02",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 81,
+            "engagedViews": 27,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 52.03,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -26139,6 +26352,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1394.4,
+          "dataPeriod": {
+            "startDate": "2026-10-03",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 22,
+            "engagedViews": 4,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 39.07,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -28097,6 +28331,27 @@
           "dataPeriod": {
             "startDate": "2026-10-03",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 56,
+            "engagedViews": 12,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 49.03,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1393.9,
+          "dataPeriod": {
+            "startDate": "2026-10-03",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -31106,6 +31361,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1392.6,
+          "dataPeriod": {
+            "startDate": "2026-10-03",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 207,
+            "engagedViews": 35,
+            "averageViewDuration": 12,
+            "averageViewPercentage": 64.85,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -34039,6 +34315,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1321.2,
+          "dataPeriod": {
+            "startDate": "2026-10-06",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 61,
+            "engagedViews": 13,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 36.56,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -36626,6 +36923,27 @@
           "dataPeriod": {
             "startDate": "2026-10-07",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 79,
+            "engagedViews": 13,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 38.56,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 1
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1277.7,
+          "dataPeriod": {
+            "startDate": "2026-10-07",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -39332,6 +39650,27 @@
           "dataPeriod": {
             "startDate": "2026-10-07",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 110,
+            "engagedViews": 24,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 47.19,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1277.2,
+          "dataPeriod": {
+            "startDate": "2026-10-07",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -42180,6 +42519,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1274.5,
+          "dataPeriod": {
+            "startDate": "2026-10-08",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 8,
+            "engagedViews": 1,
+            "averageViewDuration": 13,
+            "averageViewPercentage": 85,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -43967,6 +44327,27 @@
           },
           "metrics": {
             "views": 136,
+            "engagedViews": 24,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 31.4,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1273.9,
+          "dataPeriod": {
+            "startDate": "2026-10-08",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 138,
             "engagedViews": 24,
             "averageViewDuration": 6,
             "averageViewPercentage": 31.4,
@@ -46617,6 +46998,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1271.9,
+          "dataPeriod": {
+            "startDate": "2026-10-08",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 22,
+            "engagedViews": 4,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 35.96,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -48400,6 +48802,27 @@
           "dataPeriod": {
             "startDate": "2026-10-08",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 23,
+            "engagedViews": 3,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 48.33,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1267.5,
+          "dataPeriod": {
+            "startDate": "2026-10-08",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -50209,6 +50632,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1261.8,
+          "dataPeriod": {
+            "startDate": "2026-10-08",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 15,
+            "engagedViews": 4,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 48.13,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -52005,6 +52449,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1259.3,
+          "dataPeriod": {
+            "startDate": "2026-10-08",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 22,
+            "engagedViews": 4,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 38.89,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -53788,6 +54253,27 @@
           "dataPeriod": {
             "startDate": "2026-10-08",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 118,
+            "engagedViews": 27,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 57.9,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1253.3,
+          "dataPeriod": {
+            "startDate": "2026-10-08",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -56622,6 +57108,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1253.3,
+          "dataPeriod": {
+            "startDate": "2026-10-08",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 207,
+            "engagedViews": 73,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 58.269999999999996,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -59422,6 +59929,27 @@
             "subscribersGained": 1
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1248.7,
+          "dataPeriod": {
+            "startDate": "2026-10-09",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 107,
+            "engagedViews": 19,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 48.19,
+            "likes": 3,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 1
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -62208,6 +62736,27 @@
             "subscribersGained": 1
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1247.8,
+          "dataPeriod": {
+            "startDate": "2026-10-09",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 64,
+            "engagedViews": 20,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 42.14,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 1
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -64831,6 +65380,27 @@
           "dataPeriod": {
             "startDate": "2026-10-09",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 598,
+            "engagedViews": 145,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 63.7,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1241.8,
+          "dataPeriod": {
+            "startDate": "2026-10-09",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -67630,6 +68200,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1234.7,
+          "dataPeriod": {
+            "startDate": "2026-10-09",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 11,
+            "engagedViews": 2,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 55.47,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -69391,6 +69982,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1230.0,
+          "dataPeriod": {
+            "startDate": "2026-10-09",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 26,
+            "engagedViews": 7,
+            "averageViewDuration": 4,
+            "averageViewPercentage": 20.33,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -71139,6 +71751,27 @@
           "dataPeriod": {
             "startDate": "2026-10-09",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 32,
+            "engagedViews": 13,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 35.49,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1229.6,
+          "dataPeriod": {
+            "startDate": "2026-10-09",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -73917,6 +74550,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1226.1,
+          "dataPeriod": {
+            "startDate": "2026-10-10",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 35,
+            "engagedViews": 12,
+            "averageViewDuration": 4,
+            "averageViewPercentage": 28.110000000000003,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -76655,6 +77309,27 @@
           "dataPeriod": {
             "startDate": "2026-10-10",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 85,
+            "engagedViews": 16,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 55.61000000000001,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1224.1,
+          "dataPeriod": {
+            "startDate": "2026-10-10",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -79419,6 +80094,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1219.8,
+          "dataPeriod": {
+            "startDate": "2026-10-10",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 165,
+            "engagedViews": 6,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 58.96,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -81132,6 +81828,27 @@
           "dataPeriod": {
             "startDate": "2026-10-10",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 122,
+            "engagedViews": 24,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 48.16,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1213.2,
+          "dataPeriod": {
+            "startDate": "2026-10-10",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -83816,6 +84533,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1208.3,
+          "dataPeriod": {
+            "startDate": "2026-10-10",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 22,
+            "engagedViews": 9,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 58.95,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -85533,6 +86271,27 @@
           "dataPeriod": {
             "startDate": "2026-10-10",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 44,
+            "engagedViews": 11,
+            "averageViewDuration": 20,
+            "averageViewPercentage": 129.74,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1206.6,
+          "dataPeriod": {
+            "startDate": "2026-10-10",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -88299,6 +89058,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1204.3,
+          "dataPeriod": {
+            "startDate": "2026-10-10",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 209,
+            "engagedViews": 93,
+            "averageViewDuration": 17,
+            "averageViewPercentage": 87.87,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -91029,6 +91809,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1201.0,
+          "dataPeriod": {
+            "startDate": "2026-10-11",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 12,
+            "engagedViews": 3,
+            "averageViewDuration": 18,
+            "averageViewPercentage": 116.67,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -92707,6 +93508,27 @@
           "dataPeriod": {
             "startDate": "2026-10-11",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 390,
+            "engagedViews": 103,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 41.58,
+            "likes": 2,
+            "comments": 0,
+            "shares": 1,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1200.7,
+          "dataPeriod": {
+            "startDate": "2026-10-11",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -95436,6 +96258,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1194.1,
+          "dataPeriod": {
+            "startDate": "2026-10-11",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 13,
+            "engagedViews": 3,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 57.2,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -97114,6 +97957,27 @@
           "dataPeriod": {
             "startDate": "2026-10-11",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 212,
+            "engagedViews": 75,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 46.8,
+            "likes": 3,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1187.2,
+          "dataPeriod": {
+            "startDate": "2026-10-11",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -99843,6 +100707,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1182.6,
+          "dataPeriod": {
+            "startDate": "2026-10-11",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 5,
+            "engagedViews": 0,
+            "averageViewDuration": 0,
+            "averageViewPercentage": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -101528,6 +102413,27 @@
             "engagedViews": 305,
             "averageViewDuration": 8,
             "averageViewPercentage": 40.67,
+            "likes": 1,
+            "comments": 1,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1182.3,
+          "dataPeriod": {
+            "startDate": "2026-10-11",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 998,
+            "engagedViews": 307,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 40.58,
             "likes": 1,
             "comments": 1,
             "shares": 0,
@@ -104250,6 +105156,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1179.2,
+          "dataPeriod": {
+            "startDate": "2026-10-11",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 960,
+            "engagedViews": 535,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 37.5,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -106945,6 +107872,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1176.2,
+          "dataPeriod": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 150,
+            "engagedViews": 76,
+            "averageViewDuration": 4,
+            "averageViewPercentage": 31,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -109360,6 +110308,27 @@
             "engagedViews": 1043,
             "averageViewDuration": 7,
             "averageViewPercentage": 35.19,
+            "likes": 2,
+            "comments": 1,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1173.0,
+          "dataPeriod": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 2344,
+            "engagedViews": 1045,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 35.18,
             "likes": 2,
             "comments": 1,
             "shares": 0,
@@ -112034,6 +113003,27 @@
           "dataPeriod": {
             "startDate": "2026-10-12",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 238,
+            "engagedViews": 47,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 47.48,
+            "likes": 3,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 1
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1163.5,
+          "dataPeriod": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -114728,6 +115718,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1155.9,
+          "dataPeriod": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 74,
+            "engagedViews": 19,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 37.15,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -117409,6 +118420,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1155.7,
+          "dataPeriod": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 5,
+            "engagedViews": 1,
+            "averageViewDuration": 1,
+            "averageViewPercentage": 10.63,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -119031,6 +120063,27 @@
           "dataPeriod": {
             "startDate": "2026-10-13",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 458,
+            "engagedViews": 133,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 56.89999999999999,
+            "likes": 8,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1151.0,
+          "dataPeriod": {
+            "startDate": "2026-10-13",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -121690,6 +122743,27 @@
             "subscribersGained": 1
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1135.6,
+          "dataPeriod": {
+            "startDate": "2026-10-13",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 45,
+            "engagedViews": 7,
+            "averageViewDuration": 2,
+            "averageViewPercentage": 16.3,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 1
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -123306,6 +124380,27 @@
             "averageViewDuration": 8,
             "averageViewPercentage": 52.35999999999999,
             "likes": 8,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1133.3,
+          "dataPeriod": {
+            "startDate": "2026-10-13",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 717,
+            "engagedViews": 195,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 52.400000000000006,
+            "likes": 7,
             "comments": 0,
             "shares": 0,
             "subscribersGained": 0
@@ -125938,6 +127033,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1128.7,
+          "dataPeriod": {
+            "startDate": "2026-10-14",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 68,
+            "engagedViews": 15,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 45.12,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -128549,6 +129665,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1126.0,
+          "dataPeriod": {
+            "startDate": "2026-10-14",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 14,
+            "engagedViews": 1,
+            "averageViewDuration": 3,
+            "averageViewPercentage": 19.05,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -130122,6 +131259,27 @@
           "dataPeriod": {
             "startDate": "2026-10-14",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 44,
+            "engagedViews": 7,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 40.29,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1112.0,
+          "dataPeriod": {
+            "startDate": "2026-10-14",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -131721,6 +132879,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1110.7,
+          "dataPeriod": {
+            "startDate": "2026-10-14",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 8,
+            "engagedViews": 2,
+            "averageViewDuration": 16,
+            "averageViewPercentage": 82.04,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -133307,6 +134486,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1110.6,
+          "dataPeriod": {
+            "startDate": "2026-10-14",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 5,
+            "engagedViews": 1,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 54.7,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -134872,6 +136072,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1105.0,
+          "dataPeriod": {
+            "startDate": "2026-10-15",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 49,
+            "engagedViews": 3,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 48.5,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -136423,6 +137644,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1099.4,
+          "dataPeriod": {
+            "startDate": "2026-10-15",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 16,
+            "engagedViews": 5,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 33.99,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -137961,6 +139203,27 @@
           "dataPeriod": {
             "startDate": "2026-10-15",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 158,
+            "engagedViews": 23,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 41.27,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1093.4,
+          "dataPeriod": {
+            "startDate": "2026-10-15",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -140550,6 +141813,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1088.8,
+          "dataPeriod": {
+            "startDate": "2026-10-15",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 116,
+            "engagedViews": 27,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 63.73,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -143113,6 +144397,27 @@
           "dataPeriod": {
             "startDate": "2026-10-15",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 50,
+            "engagedViews": 12,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 39.82,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1088.5,
+          "dataPeriod": {
+            "startDate": "2026-10-15",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -145702,6 +147007,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1088.4,
+          "dataPeriod": {
+            "startDate": "2026-10-15",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 29,
+            "engagedViews": 8,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 50.89,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -147242,6 +148568,27 @@
           "dataPeriod": {
             "startDate": "2026-10-15",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 74,
+            "engagedViews": 26,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 50.01,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1086.9,
+          "dataPeriod": {
+            "startDate": "2026-10-15",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -149810,6 +151157,27 @@
             "subscribersGained": 1
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1081.2,
+          "dataPeriod": {
+            "startDate": "2026-10-16",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 261,
+            "engagedViews": 48,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 50.54,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 1
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -152338,6 +153706,27 @@
           "dataPeriod": {
             "startDate": "2026-10-16",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 118,
+            "engagedViews": 29,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 59.85,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1065.5,
+          "dataPeriod": {
+            "startDate": "2026-10-16",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -154892,6 +156281,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1063.2,
+          "dataPeriod": {
+            "startDate": "2026-10-16",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 209,
+            "engagedViews": 49,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 45.7,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -157412,6 +158822,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1057.3,
+          "dataPeriod": {
+            "startDate": "2026-10-17",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 44,
+            "engagedViews": 6,
+            "averageViewDuration": 4,
+            "averageViewPercentage": 29.969999999999995,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -158880,6 +160311,27 @@
           "dataPeriod": {
             "startDate": "2026-10-17",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 138,
+            "engagedViews": 32,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 49.82,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1049.5,
+          "dataPeriod": {
+            "startDate": "2026-10-17",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -161399,6 +162851,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1040.1,
+          "dataPeriod": {
+            "startDate": "2026-10-17",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 202,
+            "engagedViews": 71,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 64.65,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -163905,6 +165378,27 @@
             "subscribersGained": 1
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1036.5,
+          "dataPeriod": {
+            "startDate": "2026-10-17",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 23,
+            "engagedViews": 9,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 64.69,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 1
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -165358,6 +166852,27 @@
           },
           "metrics": {
             "views": 317,
+            "engagedViews": 74,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 54.94,
+            "likes": 4,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1033.3,
+          "dataPeriod": {
+            "startDate": "2026-10-18",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 319,
             "engagedViews": 74,
             "averageViewDuration": 8,
             "averageViewPercentage": 54.94,
@@ -167825,6 +169340,27 @@
           "dataPeriod": {
             "startDate": "2026-10-18",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 71,
+            "engagedViews": 14,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 51.77,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 1016.0,
+          "dataPeriod": {
+            "startDate": "2026-10-18",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -171699,6 +173235,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 989.6,
+          "dataPeriod": {
+            "startDate": "2026-10-19",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 5,
+            "engagedViews": 2,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 41.96,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -173076,6 +174633,27 @@
           "dataPeriod": {
             "startDate": "2026-10-20",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 232,
+            "engagedViews": 54,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 51.4,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 986.5,
+          "dataPeriod": {
+            "startDate": "2026-10-20",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -175490,6 +177068,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 984.8,
+          "dataPeriod": {
+            "startDate": "2026-10-20",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 46,
+            "engagedViews": 10,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 43.77,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -176853,6 +178452,27 @@
           "dataPeriod": {
             "startDate": "2026-10-20",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 36,
+            "engagedViews": 2,
+            "averageViewDuration": 4,
+            "averageViewPercentage": 29.059999999999995,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 975.2,
+          "dataPeriod": {
+            "startDate": "2026-10-20",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -178251,6 +179871,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 969.7,
+          "dataPeriod": {
+            "startDate": "2026-10-20",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 2,
+            "engagedViews": 0,
+            "averageViewDuration": 0,
+            "averageViewPercentage": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -179621,6 +181262,27 @@
           "dataPeriod": {
             "startDate": "2026-10-20",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 12,
+            "engagedViews": 2,
+            "averageViewDuration": 19,
+            "averageViewPercentage": 123.72000000000001,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 966.8,
+          "dataPeriod": {
+            "startDate": "2026-10-20",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -181012,6 +182674,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 966.3,
+          "dataPeriod": {
+            "startDate": "2026-10-20",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 7,
+            "engagedViews": 2,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 46.03,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -182367,6 +184050,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 960.8,
+          "dataPeriod": {
+            "startDate": "2026-10-21",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 53,
+            "engagedViews": 9,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 41.43,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -183695,6 +185399,27 @@
           "dataPeriod": {
             "startDate": "2026-10-21",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 76,
+            "engagedViews": 11,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 59.07,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 952.7,
+          "dataPeriod": {
+            "startDate": "2026-10-21",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -186074,6 +187799,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 942.5,
+          "dataPeriod": {
+            "startDate": "2026-10-21",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 234,
+            "engagedViews": 46,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 59.37,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -188440,6 +190186,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 939.5,
+          "dataPeriod": {
+            "startDate": "2026-10-21",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 83,
+            "engagedViews": 30,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 53.64,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -190785,6 +192552,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 937.0,
+          "dataPeriod": {
+            "startDate": "2026-10-22",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 15,
+            "engagedViews": 2,
+            "averageViewDuration": 4,
+            "averageViewPercentage": 30.69,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -192078,6 +193866,27 @@
           "dataPeriod": {
             "startDate": "2026-10-22",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 39,
+            "engagedViews": 10,
+            "averageViewDuration": 12,
+            "averageViewPercentage": 75.53,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 918.6,
+          "dataPeriod": {
+            "startDate": "2026-10-22",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -194403,6 +196212,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 912.9,
+          "dataPeriod": {
+            "startDate": "2026-10-23",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 101,
+            "engagedViews": 33,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 67.99,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -196686,6 +198516,27 @@
           "dataPeriod": {
             "startDate": "2026-10-23",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 363,
+            "engagedViews": 120,
+            "averageViewDuration": 12,
+            "averageViewPercentage": 75.96,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 899.8,
+          "dataPeriod": {
+            "startDate": "2026-10-23",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -198997,6 +200848,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 895.6,
+          "dataPeriod": {
+            "startDate": "2026-10-23",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 48,
+            "engagedViews": 6,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 39.75,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -200268,6 +202140,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 894.8,
+          "dataPeriod": {
+            "startDate": "2026-10-23",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 13,
+            "engagedViews": 4,
+            "averageViewDuration": 4,
+            "averageViewPercentage": 28.4,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -201518,6 +203411,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 884.9,
+          "dataPeriod": {
+            "startDate": "2026-10-24",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 71,
+            "engagedViews": 7,
+            "averageViewDuration": 14,
+            "averageViewPercentage": 87.89,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -202741,6 +204655,27 @@
           "dataPeriod": {
             "startDate": "2026-10-24",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 16,
+            "engagedViews": 3,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 37.2,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 879.8,
+          "dataPeriod": {
+            "startDate": "2026-10-24",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -203990,6 +205925,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 876.3,
+          "dataPeriod": {
+            "startDate": "2026-10-24",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 27,
+            "engagedViews": 5,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 37.13,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -205226,6 +207182,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 871.9,
+          "dataPeriod": {
+            "startDate": "2026-10-24",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 15,
+            "engagedViews": 4,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 49.48,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -206441,6 +208418,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 865.2,
+          "dataPeriod": {
+            "startDate": "2026-10-25",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 6,
+            "engagedViews": 2,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 55.279999999999994,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -207629,6 +209627,27 @@
           "dataPeriod": {
             "startDate": "2026-10-25",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 78,
+            "engagedViews": 20,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 46.42,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 847.6,
+          "dataPeriod": {
+            "startDate": "2026-10-25",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -209847,6 +211866,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 841.1,
+          "dataPeriod": {
+            "startDate": "2026-10-26",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 98,
+            "engagedViews": 24,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 40.41,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -211725,6 +213765,27 @@
           "dataPeriod": {
             "startDate": "2026-10-26",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 86,
+            "engagedViews": 25,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 50.03999999999999,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 829.6,
+          "dataPeriod": {
+            "startDate": "2026-10-26",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -213929,6 +215990,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 823.5,
+          "dataPeriod": {
+            "startDate": "2026-10-26",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 76,
+            "engagedViews": 28,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 43.98,
+            "likes": 2,
+            "comments": 1,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -216120,6 +218202,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 821.7,
+          "dataPeriod": {
+            "startDate": "2026-10-26",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 119,
+            "engagedViews": 49,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 37.72,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -218070,6 +220173,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 819.0,
+          "dataPeriod": {
+            "startDate": "2026-10-27",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 3,
+            "engagedViews": 1,
+            "averageViewDuration": 4,
+            "averageViewPercentage": 26.25,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -219201,6 +221325,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 816.5,
+          "dataPeriod": {
+            "startDate": "2026-10-27",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 20,
+            "engagedViews": 7,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 44.84,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -220319,6 +222464,27 @@
           "dataPeriod": {
             "startDate": "2026-10-27",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 90,
+            "engagedViews": 21,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 39.21,
+            "likes": 0,
+            "comments": 1,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 797.9,
+          "dataPeriod": {
+            "startDate": "2026-10-27",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -222488,6 +224654,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 797.5,
+          "dataPeriod": {
+            "startDate": "2026-10-27",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 7,
+            "engagedViews": 1,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 38.45,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -223598,6 +225785,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 792.3,
+          "dataPeriod": {
+            "startDate": "2026-10-28",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 14,
+            "engagedViews": 2,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 56.38000000000001,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -224694,6 +226902,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 786.3,
+          "dataPeriod": {
+            "startDate": "2026-10-28",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 11,
+            "engagedViews": 4,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 58.41,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -225777,6 +228006,27 @@
           "dataPeriod": {
             "startDate": "2026-10-28",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 66,
+            "engagedViews": 17,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 46.36,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 773.6,
+          "dataPeriod": {
+            "startDate": "2026-10-28",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -227720,6 +229970,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 769.9,
+          "dataPeriod": {
+            "startDate": "2026-10-29",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 10,
+            "engagedViews": 5,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 59.36,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -228768,6 +231039,27 @@
           "dataPeriod": {
             "startDate": "2026-10-29",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 54,
+            "engagedViews": 20,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 49.64,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 768.0,
+          "dataPeriod": {
+            "startDate": "2026-10-29",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -230454,6 +232746,27 @@
           "dataPeriod": {
             "startDate": "2026-10-29",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 43,
+            "engagedViews": 11,
+            "averageViewDuration": 15,
+            "averageViewPercentage": 97.69,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 763.7,
+          "dataPeriod": {
+            "startDate": "2026-10-29",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -232553,6 +234866,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 756.5,
+          "dataPeriod": {
+            "startDate": "2026-10-29",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 15,
+            "engagedViews": 3,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 38.44,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -233601,6 +235935,27 @@
           "dataPeriod": {
             "startDate": "2026-10-29",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 16,
+            "engagedViews": 4,
+            "averageViewDuration": 3,
+            "averageViewPercentage": 24.53,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 750.5,
+          "dataPeriod": {
+            "startDate": "2026-10-29",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -234675,6 +237030,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 749.5,
+          "dataPeriod": {
+            "startDate": "2026-10-29",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 23,
+            "engagedViews": 7,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 40.86,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -235715,6 +238091,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 743.9,
+          "dataPeriod": {
+            "startDate": "2026-10-30",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 9,
+            "engagedViews": 2,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 49.74,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -236707,6 +239104,27 @@
           "dataPeriod": {
             "startDate": "2026-10-31",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 289,
+            "engagedViews": 99,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 63.91,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 717.1,
+          "dataPeriod": {
+            "startDate": "2026-10-31",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -238738,6 +241156,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 702.6,
+          "dataPeriod": {
+            "startDate": "2026-10-31",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 125,
+            "engagedViews": 34,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 68.74,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -240733,6 +243172,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 697.5,
+          "dataPeriod": {
+            "startDate": "2026-11-01",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 38,
+            "engagedViews": 15,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 67.42,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -242714,6 +245174,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 696.3,
+          "dataPeriod": {
+            "startDate": "2026-11-01",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 53,
+            "engagedViews": 15,
+            "averageViewDuration": 17,
+            "averageViewPercentage": 108.69,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -244677,6 +247158,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 651.3,
+          "dataPeriod": {
+            "startDate": "2026-11-02",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 17,
+            "engagedViews": 6,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 70.86,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -245585,6 +248087,27 @@
           "dataPeriod": {
             "startDate": "2026-11-02",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 29,
+            "engagedViews": 14,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 46.5,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 651.2,
+          "dataPeriod": {
+            "startDate": "2026-11-02",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -247389,6 +249912,27 @@
           "dataPeriod": {
             "startDate": "2026-11-03",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 85,
+            "engagedViews": 25,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 61.28,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 646.8,
+          "dataPeriod": {
+            "startDate": "2026-11-03",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -249292,6 +251836,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 628.9,
+          "dataPeriod": {
+            "startDate": "2026-11-03",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 45,
+            "engagedViews": 13,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 59.85,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -251182,6 +253747,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 625.5,
+          "dataPeriod": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 5,
+            "engagedViews": 1,
+            "averageViewDuration": 18,
+            "averageViewPercentage": 98.01,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -252033,6 +254619,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 623.6,
+          "dataPeriod": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 8,
+            "engagedViews": 0,
+            "averageViewDuration": 0,
+            "averageViewPercentage": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -252850,6 +255457,27 @@
           "dataPeriod": {
             "startDate": "2026-11-05",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 149,
+            "engagedViews": 28,
+            "averageViewDuration": 14,
+            "averageViewPercentage": 78.55,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 580.9,
+          "dataPeriod": {
+            "startDate": "2026-11-05",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -254708,6 +257336,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 580.6,
+          "dataPeriod": {
+            "startDate": "2026-11-05",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 153,
+            "engagedViews": 23,
+            "averageViewDuration": 15,
+            "averageViewPercentage": 80.78,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -256530,6 +259179,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 560.9,
+          "dataPeriod": {
+            "startDate": "2026-11-06",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 51,
+            "engagedViews": 17,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 41.47,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -258133,6 +260803,27 @@
           "dataPeriod": {
             "startDate": "2026-11-06",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 69,
+            "engagedViews": 25,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 53.89000000000001,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 557.1,
+          "dataPeriod": {
+            "startDate": "2026-11-06",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -259952,6 +262643,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 555.7,
+          "dataPeriod": {
+            "startDate": "2026-11-06",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 36,
+            "engagedViews": 6,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 36.67,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -260680,6 +263392,27 @@
           "dataPeriod": {
             "startDate": "2026-11-07",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 25,
+            "engagedViews": 4,
+            "averageViewDuration": 20,
+            "averageViewPercentage": 130.46,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 552.0,
+          "dataPeriod": {
+            "startDate": "2026-11-07",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -263050,6 +265783,27 @@
             "subscribersGained": 1
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 538.4,
+          "dataPeriod": {
+            "startDate": "2026-11-07",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 127,
+            "engagedViews": 20,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 67.75,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 1
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -264800,6 +267554,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 534.4,
+          "dataPeriod": {
+            "startDate": "2026-11-07",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 4,
+            "engagedViews": 2,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 73.71,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -265512,6 +268287,27 @@
           "dataPeriod": {
             "startDate": "2026-11-07",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 1,
+            "engagedViews": 1,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 36.88,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 534.0,
+          "dataPeriod": {
+            "startDate": "2026-11-07",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -266250,6 +269046,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 528.2,
+          "dataPeriod": {
+            "startDate": "2026-11-08",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 3,
+            "engagedViews": 2,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 40.06,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -266948,6 +269765,27 @@
           "dataPeriod": {
             "startDate": "2026-11-08",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 45,
+            "engagedViews": 6,
+            "averageViewDuration": 3,
+            "averageViewPercentage": 23.22,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 510.1,
+          "dataPeriod": {
+            "startDate": "2026-11-08",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -267661,6 +270499,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 500.3,
+          "dataPeriod": {
+            "startDate": "2026-11-09",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 54,
+            "engagedViews": 3,
+            "averageViewDuration": 17,
+            "averageViewPercentage": 107.91999999999999,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -268326,6 +271185,27 @@
           "dataPeriod": {
             "startDate": "2026-11-09",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 96,
+            "engagedViews": 26,
+            "averageViewDuration": 15,
+            "averageViewPercentage": 79.98,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 489.4,
+          "dataPeriod": {
+            "startDate": "2026-11-09",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -270019,6 +272899,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 482.5,
+          "dataPeriod": {
+            "startDate": "2026-11-10",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 115,
+            "engagedViews": 37,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 49.87,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -271685,6 +274586,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 481.3,
+          "dataPeriod": {
+            "startDate": "2026-11-10",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 44,
+            "engagedViews": 8,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 49.56,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -272313,6 +275235,27 @@
           "dataPeriod": {
             "startDate": "2026-11-10",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 975,
+            "engagedViews": 352,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 52.07000000000001,
+            "likes": 7,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 478.1,
+          "dataPeriod": {
+            "startDate": "2026-11-10",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -273992,6 +276935,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 465.0,
+          "dataPeriod": {
+            "startDate": "2026-11-10",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 119,
+            "engagedViews": 17,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 35.97,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -275545,6 +278509,27 @@
           "dataPeriod": {
             "startDate": "2026-11-10",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 134,
+            "engagedViews": 25,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 59.18,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 460.9,
+          "dataPeriod": {
+            "startDate": "2026-11-10",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -277203,6 +280188,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 455.8,
+          "dataPeriod": {
+            "startDate": "2026-11-11",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 65,
+            "engagedViews": 24,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 70.62,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -278821,6 +281827,27 @@
           "dataPeriod": {
             "startDate": "2026-11-11",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 268,
+            "engagedViews": 58,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 49.6,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 436.8,
+          "dataPeriod": {
+            "startDate": "2026-11-11",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -280465,6 +283492,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 435.8,
+          "dataPeriod": {
+            "startDate": "2026-11-11",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 878,
+            "engagedViews": 234,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 48.17,
+            "likes": 5,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -282075,6 +285123,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 431.9,
+          "dataPeriod": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 82,
+            "engagedViews": 18,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 59.43000000000001,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -283658,6 +286727,27 @@
           "dataPeriod": {
             "startDate": "2026-11-12",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 708,
+            "engagedViews": 192,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 62.38,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 430.6,
+          "dataPeriod": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -285267,6 +288357,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 423.7,
+          "dataPeriod": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 93,
+            "engagedViews": 15,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 35.2,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -286563,6 +289674,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 415.9,
+          "dataPeriod": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 2,
+            "engagedViews": 2,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 43.88,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -287134,6 +290266,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 412.5,
+          "dataPeriod": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 35,
+            "engagedViews": 11,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 43.1,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -287684,6 +290837,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 407.3,
+          "dataPeriod": {
+            "startDate": "2026-11-13",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 28,
+            "engagedViews": 7,
+            "averageViewDuration": 12,
+            "averageViewPercentage": 64.24,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -288220,6 +291394,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 388.7,
+          "dataPeriod": {
+            "startDate": "2026-11-13",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 53,
+            "engagedViews": 8,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 34.71,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -288714,6 +291909,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 383.6,
+          "dataPeriod": {
+            "startDate": "2026-11-14",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 15,
+            "engagedViews": 6,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 56.09,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -289181,6 +292397,27 @@
           "dataPeriod": {
             "startDate": "2026-11-14",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 29,
+            "engagedViews": 13,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 53.23,
+            "likes": 0,
+            "comments": 1,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 383.3,
+          "dataPeriod": {
+            "startDate": "2026-11-14",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -290699,6 +293936,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 366.0,
+          "dataPeriod": {
+            "startDate": "2026-11-14",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 77,
+            "engagedViews": 22,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 50.95,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -292204,6 +295462,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 360.9,
+          "dataPeriod": {
+            "startDate": "2026-11-15",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 21,
+            "engagedViews": 4,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 40.66,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -292670,6 +295949,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 359.8,
+          "dataPeriod": {
+            "startDate": "2026-11-15",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 1,
+            "engagedViews": 0,
+            "averageViewDuration": 0,
+            "averageViewPercentage": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -293123,6 +296423,27 @@
           "dataPeriod": {
             "startDate": "2026-11-15",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 84,
+            "engagedViews": 15,
+            "averageViewDuration": 12,
+            "averageViewPercentage": 79.54,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 353.4,
+          "dataPeriod": {
+            "startDate": "2026-11-15",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -294627,6 +297948,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 345.7,
+          "dataPeriod": {
+            "startDate": "2026-11-15",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 10,
+            "engagedViews": 2,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 31.81,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -295080,6 +298422,27 @@
           "dataPeriod": {
             "startDate": "2026-11-15",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 6,
+            "engagedViews": 3,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 47.9,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 341.6,
+          "dataPeriod": {
+            "startDate": "2026-11-15",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -295559,6 +298922,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 341.0,
+          "dataPeriod": {
+            "startDate": "2026-11-15",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 10,
+            "engagedViews": 2,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 53.510000000000005,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -295983,6 +299367,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 336.7,
+          "dataPeriod": {
+            "startDate": "2026-11-16",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 10,
+            "engagedViews": 2,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 31.14,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -296393,6 +299798,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 335.7,
+          "dataPeriod": {
+            "startDate": "2026-11-16",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 37,
+            "engagedViews": 7,
+            "averageViewDuration": 13,
+            "averageViewPercentage": 73.8,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -296790,6 +300216,27 @@
           "dataPeriod": {
             "startDate": "2026-11-16",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 45,
+            "engagedViews": 20,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 50.83,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 329.1,
+          "dataPeriod": {
+            "startDate": "2026-11-16",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -298238,6 +301685,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 318.4,
+          "dataPeriod": {
+            "startDate": "2026-11-16",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 15,
+            "engagedViews": 4,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 50.81,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -298614,6 +302082,27 @@
           "dataPeriod": {
             "startDate": "2026-11-17",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 36,
+            "engagedViews": 12,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 38.58,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 314.4,
+          "dataPeriod": {
+            "startDate": "2026-11-17",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -300027,6 +303516,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 310.9,
+          "dataPeriod": {
+            "startDate": "2026-11-17",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 36,
+            "engagedViews": 8,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 48.12,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -300389,6 +303899,27 @@
           "dataPeriod": {
             "startDate": "2026-11-17",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 93,
+            "engagedViews": 15,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 56.16,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 309.7,
+          "dataPeriod": {
+            "startDate": "2026-11-17",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -301802,6 +305333,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 301.4,
+          "dataPeriod": {
+            "startDate": "2026-11-17",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 36,
+            "engagedViews": 12,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 51.83,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -303112,6 +306664,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 291.3,
+          "dataPeriod": {
+            "startDate": "2026-11-17",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 10,
+            "engagedViews": 5,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 51.56,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -303453,6 +307026,27 @@
           "dataPeriod": {
             "startDate": "2026-11-18",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 42,
+            "engagedViews": 15,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 38.23,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 286.2,
+          "dataPeriod": {
+            "startDate": "2026-11-18",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -304833,6 +308427,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 276.9,
+          "dataPeriod": {
+            "startDate": "2026-11-18",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 177,
+            "engagedViews": 59,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 71.25,
+            "likes": 0,
+            "comments": 1,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -306200,6 +309815,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 268.9,
+          "dataPeriod": {
+            "startDate": "2026-11-18",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 29,
+            "engagedViews": 6,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 37.78,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -306527,6 +310163,27 @@
           "dataPeriod": {
             "startDate": "2026-11-18",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 2,
+            "engagedViews": 1,
+            "averageViewDuration": 2,
+            "averageViewPercentage": 12.629999999999999,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 267.7,
+          "dataPeriod": {
+            "startDate": "2026-11-18",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -306874,6 +310531,27 @@
             "engagedViews": 67,
             "averageViewDuration": 14,
             "averageViewPercentage": 72.49,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 263.1,
+          "dataPeriod": {
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 280,
+            "engagedViews": 68,
+            "averageViewDuration": 14,
+            "averageViewPercentage": 72.63,
             "likes": 2,
             "comments": 0,
             "shares": 0,
@@ -308231,6 +311909,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 262.3,
+          "dataPeriod": {
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 131,
+            "engagedViews": 19,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 33.41,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -309429,6 +313128,27 @@
           "dataPeriod": {
             "startDate": "2026-11-19",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 117,
+            "engagedViews": 40,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 45.23,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 253.7,
+          "dataPeriod": {
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -310793,6 +314513,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 245.2,
+          "dataPeriod": {
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 470,
+            "engagedViews": 102,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 47.71,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -312144,6 +315885,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 243.7,
+          "dataPeriod": {
+            "startDate": "2026-11-19",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 295,
+            "engagedViews": 74,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 47.13,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -313449,6 +317211,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 239.6,
+          "dataPeriod": {
+            "startDate": "2026-11-20",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 34,
+            "engagedViews": 8,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 64.27,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -313727,6 +317510,27 @@
           "dataPeriod": {
             "startDate": "2026-11-20",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 8,
+            "engagedViews": 3,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 33.96,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 238.5,
+          "dataPeriod": {
+            "startDate": "2026-11-20",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -314031,6 +317835,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 221.7,
+          "dataPeriod": {
+            "startDate": "2026-11-20",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 29,
+            "engagedViews": 8,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 45.31,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -314322,6 +318147,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 220.1,
+          "dataPeriod": {
+            "startDate": "2026-11-20",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 18,
+            "engagedViews": 5,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 54.78999999999999,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -314586,6 +318432,27 @@
             "engagedViews": 27,
             "averageViewDuration": 7,
             "averageViewPercentage": 43.86,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 216.6,
+          "dataPeriod": {
+            "startDate": "2026-11-21",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 80,
+            "engagedViews": 28,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 44.08,
             "likes": 0,
             "comments": 0,
             "shares": 0,
@@ -315873,6 +319740,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 214.6,
+          "dataPeriod": {
+            "startDate": "2026-11-21",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 135,
+            "engagedViews": 59,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 56.720000000000006,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -317145,6 +321033,27 @@
           },
           "metrics": {
             "views": 691,
+            "engagedViews": 263,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 59.75,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 208.9,
+          "dataPeriod": {
+            "startDate": "2026-11-21",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 692,
             "engagedViews": 263,
             "averageViewDuration": 9,
             "averageViewPercentage": 59.75,
@@ -318435,6 +322344,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 201.3,
+          "dataPeriod": {
+            "startDate": "2026-11-21",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 218,
+            "engagedViews": 70,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 60.68,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -319710,6 +323640,27 @@
             "engagedViews": 47,
             "averageViewDuration": 20,
             "averageViewPercentage": 106.78,
+            "likes": 3,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 197.0,
+          "dataPeriod": {
+            "startDate": "2026-11-21",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 189,
+            "engagedViews": 48,
+            "averageViewDuration": 19,
+            "averageViewPercentage": 105.1,
             "likes": 3,
             "comments": 0,
             "shares": 0,
@@ -321000,6 +324951,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 195.6,
+          "dataPeriod": {
+            "startDate": "2026-11-21",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 80,
+            "engagedViews": 15,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 69.06,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -322239,6 +326211,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 191.4,
+          "dataPeriod": {
+            "startDate": "2026-11-22",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 8,
+            "engagedViews": 4,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 61.980000000000004,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -322433,6 +326426,27 @@
             "engagedViews": 189,
             "averageViewDuration": 9,
             "averageViewPercentage": 47.1,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 188.0,
+          "dataPeriod": {
+            "startDate": "2026-11-22",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 474,
+            "engagedViews": 201,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 47.79,
             "likes": 0,
             "comments": 0,
             "shares": 0,
@@ -323658,6 +327672,27 @@
             "engagedViews": 1532,
             "averageViewDuration": 13,
             "averageViewPercentage": 84.63,
+            "likes": 3,
+            "comments": 0,
+            "shares": 1,
+            "subscribersGained": 1
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 179.6,
+          "dataPeriod": {
+            "startDate": "2026-11-22",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 3463,
+            "engagedViews": 1645,
+            "averageViewDuration": 13,
+            "averageViewPercentage": 81.88,
             "likes": 3,
             "comments": 0,
             "shares": 1,
@@ -324892,6 +328927,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 173.1,
+          "dataPeriod": {
+            "startDate": "2026-11-22",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 15,
+            "engagedViews": 0,
+            "averageViewDuration": 0,
+            "averageViewPercentage": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -325083,6 +329139,27 @@
           },
           "metrics": {
             "views": 89,
+            "engagedViews": 29,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 41.16,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 172.9,
+          "dataPeriod": {
+            "startDate": "2026-11-22",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 92,
             "engagedViews": 29,
             "averageViewDuration": 6,
             "averageViewPercentage": 41.16,
@@ -326088,6 +330165,27 @@
           },
           "metrics": {
             "views": 43,
+            "engagedViews": 12,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 41.28,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 168.1,
+          "dataPeriod": {
+            "startDate": "2026-11-23",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 46,
             "engagedViews": 12,
             "averageViewDuration": 6,
             "averageViewPercentage": 41.28,
@@ -327308,6 +331406,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 166.9,
+          "dataPeriod": {
+            "startDate": "2026-11-23",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 66,
+            "engagedViews": 27,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 38.27,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -328253,6 +332372,27 @@
             "engagedViews": 20,
             "averageViewDuration": 9,
             "averageViewPercentage": 52.300000000000004,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 158.1,
+          "dataPeriod": {
+            "startDate": "2026-11-23",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 62,
+            "engagedViews": 21,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 63.06,
             "likes": 1,
             "comments": 0,
             "shares": 0,
@@ -329451,6 +333591,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 145.7,
+          "dataPeriod": {
+            "startDate": "2026-11-24",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 5,
+            "engagedViews": 1,
+            "averageViewDuration": 0,
+            "averageViewPercentage": 5.63,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -329596,6 +333757,27 @@
             "engagedViews": 2,
             "averageViewDuration": 4,
             "averageViewPercentage": 27.810000000000002,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 143.9,
+          "dataPeriod": {
+            "startDate": "2026-11-24",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 3,
+            "engagedViews": 3,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 43.54,
             "likes": 0,
             "comments": 0,
             "shares": 0,
@@ -329753,6 +333935,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 139.8,
+          "dataPeriod": {
+            "startDate": "2026-11-24",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 26,
+            "engagedViews": 8,
+            "averageViewDuration": 15,
+            "averageViewPercentage": 87.08,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -329898,6 +334101,27 @@
             "engagedViews": 109,
             "averageViewDuration": 12,
             "averageViewPercentage": 75.16,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 136.0,
+          "dataPeriod": {
+            "startDate": "2026-11-24",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 308,
+            "engagedViews": 111,
+            "averageViewDuration": 12,
+            "averageViewPercentage": 75.48,
             "likes": 1,
             "comments": 0,
             "shares": 0,
@@ -331059,6 +335283,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 121.8,
+          "dataPeriod": {
+            "startDate": "2026-11-25",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 17,
+            "engagedViews": 9,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 55.78999999999999,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -331175,6 +335420,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 118.6,
+          "dataPeriod": {
+            "startDate": "2026-11-25",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 7,
+            "engagedViews": 2,
+            "averageViewDuration": 5,
+            "averageViewPercentage": 30.47,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -331282,6 +335548,29 @@
           "dataPeriod": {
             "startDate": "2026-11-25",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 23,
+            "engagedViews": 7,
+            "averageViewDuration": 31,
+            "averageViewPercentage": 186.43,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": [
+            "heavy_rewatch_or_reporting_outlier"
+          ]
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 117.2,
+          "dataPeriod": {
+            "startDate": "2026-11-25",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -331415,6 +335704,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 108.5,
+          "dataPeriod": {
+            "startDate": "2026-11-25",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 9,
+            "engagedViews": 2,
+            "averageViewDuration": 12,
+            "averageViewPercentage": 78.89,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -331501,6 +335811,27 @@
           },
           "metrics": {
             "views": 172,
+            "engagedViews": 54,
+            "averageViewDuration": 8,
+            "averageViewPercentage": 51.24999999999999,
+            "likes": 3,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 98.2,
+          "dataPeriod": {
+            "startDate": "2026-11-26",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 175,
             "engagedViews": 54,
             "averageViewDuration": 8,
             "averageViewPercentage": 51.24999999999999,
@@ -332616,6 +336947,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 93.4,
+          "dataPeriod": {
+            "startDate": "2026-11-26",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 133,
+            "engagedViews": 32,
+            "averageViewDuration": 12,
+            "averageViewPercentage": 73.46,
+            "likes": 1,
+            "comments": 0,
+            "shares": 2,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -333722,6 +338074,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 90.5,
+          "dataPeriod": {
+            "startDate": "2026-11-26",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 34,
+            "engagedViews": 3,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 74.69,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -333807,6 +338180,27 @@
           "qualityFlags": [
             "heavy_rewatch_or_reporting_outlier"
           ]
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 79.9,
+          "dataPeriod": {
+            "startDate": "2026-11-26",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 134,
+            "engagedViews": 42,
+            "averageViewDuration": 19,
+            "averageViewPercentage": 119.41,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -334894,6 +339288,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 74.1,
+          "dataPeriod": {
+            "startDate": "2026-11-27",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 5,
+            "engagedViews": 2,
+            "averageViewDuration": 6,
+            "averageViewPercentage": 37.5,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -334927,6 +339342,27 @@
           "dataPeriod": {
             "startDate": "2026-11-27",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 89,
+            "engagedViews": 16,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 57.56,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 72.7,
+          "dataPeriod": {
+            "startDate": "2026-11-27",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -335470,6 +339906,518 @@
               "relativeRetentionPerformance": 0.4609
             }
           ]
+        },
+        {
+          "stageHours": 72,
+          "actualAgeHours": 72.7,
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "dataPeriod": {
+            "startDate": "2026-11-27",
+            "endDate": "2026-11-30",
+            "basis": "UTC calendar days"
+          },
+          "points": [
+            {
+              "elapsedVideoTimeRatio": 0.01,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.41105
+            },
+            {
+              "elapsedVideoTimeRatio": 0.02,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.4021
+            },
+            {
+              "elapsedVideoTimeRatio": 0.03,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.39315
+            },
+            {
+              "elapsedVideoTimeRatio": 0.04,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.38439999999999996
+            },
+            {
+              "elapsedVideoTimeRatio": 0.05,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.37585
+            },
+            {
+              "elapsedVideoTimeRatio": 0.06,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.36765000000000003
+            },
+            {
+              "elapsedVideoTimeRatio": 0.07,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.3599
+            },
+            {
+              "elapsedVideoTimeRatio": 0.08,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.35255000000000003
+            },
+            {
+              "elapsedVideoTimeRatio": 0.09,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.34575
+            },
+            {
+              "elapsedVideoTimeRatio": 0.1,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.33945000000000003
+            },
+            {
+              "elapsedVideoTimeRatio": 0.11,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.33375
+            },
+            {
+              "elapsedVideoTimeRatio": 0.12,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.32865
+            },
+            {
+              "elapsedVideoTimeRatio": 0.13,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.3241
+            },
+            {
+              "elapsedVideoTimeRatio": 0.14,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.32015000000000005
+            },
+            {
+              "elapsedVideoTimeRatio": 0.15,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.31675
+            },
+            {
+              "elapsedVideoTimeRatio": 0.16,
+              "audienceWatchRatio": 1.125,
+              "relativeRetentionPerformance": 0.3139
+            },
+            {
+              "elapsedVideoTimeRatio": 0.17,
+              "audienceWatchRatio": 1.0625,
+              "relativeRetentionPerformance": 0.3115
+            },
+            {
+              "elapsedVideoTimeRatio": 0.18,
+              "audienceWatchRatio": 1.0625,
+              "relativeRetentionPerformance": 0.3096
+            },
+            {
+              "elapsedVideoTimeRatio": 0.19,
+              "audienceWatchRatio": 1.0625,
+              "relativeRetentionPerformance": 0.30805
+            },
+            {
+              "elapsedVideoTimeRatio": 0.2,
+              "audienceWatchRatio": 1.0625,
+              "relativeRetentionPerformance": 0.30695
+            },
+            {
+              "elapsedVideoTimeRatio": 0.21,
+              "audienceWatchRatio": 1.0625,
+              "relativeRetentionPerformance": 0.3061
+            },
+            {
+              "elapsedVideoTimeRatio": 0.22,
+              "audienceWatchRatio": 1.0625,
+              "relativeRetentionPerformance": 0.3056
+            },
+            {
+              "elapsedVideoTimeRatio": 0.23,
+              "audienceWatchRatio": 1.0625,
+              "relativeRetentionPerformance": 0.3053
+            },
+            {
+              "elapsedVideoTimeRatio": 0.24,
+              "audienceWatchRatio": 1.0625,
+              "relativeRetentionPerformance": 0.30525
+            },
+            {
+              "elapsedVideoTimeRatio": 0.25,
+              "audienceWatchRatio": 1.0625,
+              "relativeRetentionPerformance": 0.30535
+            },
+            {
+              "elapsedVideoTimeRatio": 0.26,
+              "audienceWatchRatio": 1.0625,
+              "relativeRetentionPerformance": 0.3056
+            },
+            {
+              "elapsedVideoTimeRatio": 0.27,
+              "audienceWatchRatio": 1.0625,
+              "relativeRetentionPerformance": 0.30595
+            },
+            {
+              "elapsedVideoTimeRatio": 0.28,
+              "audienceWatchRatio": 1,
+              "relativeRetentionPerformance": 0.3064
+            },
+            {
+              "elapsedVideoTimeRatio": 0.29,
+              "audienceWatchRatio": 1,
+              "relativeRetentionPerformance": 0.3069
+            },
+            {
+              "elapsedVideoTimeRatio": 0.3,
+              "audienceWatchRatio": 1,
+              "relativeRetentionPerformance": 0.3075
+            },
+            {
+              "elapsedVideoTimeRatio": 0.31,
+              "audienceWatchRatio": 1,
+              "relativeRetentionPerformance": 0.3081
+            },
+            {
+              "elapsedVideoTimeRatio": 0.32,
+              "audienceWatchRatio": 0.9375,
+              "relativeRetentionPerformance": 0.30874999999999997
+            },
+            {
+              "elapsedVideoTimeRatio": 0.33,
+              "audienceWatchRatio": 0.8125,
+              "relativeRetentionPerformance": 0.30935
+            },
+            {
+              "elapsedVideoTimeRatio": 0.34,
+              "audienceWatchRatio": 0.8125,
+              "relativeRetentionPerformance": 0.31
+            },
+            {
+              "elapsedVideoTimeRatio": 0.35,
+              "audienceWatchRatio": 0.8125,
+              "relativeRetentionPerformance": 0.3106
+            },
+            {
+              "elapsedVideoTimeRatio": 0.36,
+              "audienceWatchRatio": 0.75,
+              "relativeRetentionPerformance": 0.31125
+            },
+            {
+              "elapsedVideoTimeRatio": 0.37,
+              "audienceWatchRatio": 0.75,
+              "relativeRetentionPerformance": 0.31179999999999997
+            },
+            {
+              "elapsedVideoTimeRatio": 0.38,
+              "audienceWatchRatio": 0.75,
+              "relativeRetentionPerformance": 0.3124
+            },
+            {
+              "elapsedVideoTimeRatio": 0.39,
+              "audienceWatchRatio": 0.75,
+              "relativeRetentionPerformance": 0.31289999999999996
+            },
+            {
+              "elapsedVideoTimeRatio": 0.4,
+              "audienceWatchRatio": 0.75,
+              "relativeRetentionPerformance": 0.3134
+            },
+            {
+              "elapsedVideoTimeRatio": 0.41,
+              "audienceWatchRatio": 0.6875,
+              "relativeRetentionPerformance": 0.3139
+            },
+            {
+              "elapsedVideoTimeRatio": 0.42,
+              "audienceWatchRatio": 0.6875,
+              "relativeRetentionPerformance": 0.3143
+            },
+            {
+              "elapsedVideoTimeRatio": 0.43,
+              "audienceWatchRatio": 0.625,
+              "relativeRetentionPerformance": 0.3147
+            },
+            {
+              "elapsedVideoTimeRatio": 0.44,
+              "audienceWatchRatio": 0.625,
+              "relativeRetentionPerformance": 0.31510000000000005
+            },
+            {
+              "elapsedVideoTimeRatio": 0.45,
+              "audienceWatchRatio": 0.625,
+              "relativeRetentionPerformance": 0.31545
+            },
+            {
+              "elapsedVideoTimeRatio": 0.46,
+              "audienceWatchRatio": 0.625,
+              "relativeRetentionPerformance": 0.31575
+            },
+            {
+              "elapsedVideoTimeRatio": 0.47,
+              "audienceWatchRatio": 0.5625,
+              "relativeRetentionPerformance": 0.31605
+            },
+            {
+              "elapsedVideoTimeRatio": 0.48,
+              "audienceWatchRatio": 0.5625,
+              "relativeRetentionPerformance": 0.31635
+            },
+            {
+              "elapsedVideoTimeRatio": 0.49,
+              "audienceWatchRatio": 0.5625,
+              "relativeRetentionPerformance": 0.31665
+            },
+            {
+              "elapsedVideoTimeRatio": 0.5,
+              "audienceWatchRatio": 0.5625,
+              "relativeRetentionPerformance": 0.31695
+            },
+            {
+              "elapsedVideoTimeRatio": 0.51,
+              "audienceWatchRatio": 0.5,
+              "relativeRetentionPerformance": 0.31725000000000003
+            },
+            {
+              "elapsedVideoTimeRatio": 0.52,
+              "audienceWatchRatio": 0.5,
+              "relativeRetentionPerformance": 0.31755
+            },
+            {
+              "elapsedVideoTimeRatio": 0.53,
+              "audienceWatchRatio": 0.4375,
+              "relativeRetentionPerformance": 0.31795
+            },
+            {
+              "elapsedVideoTimeRatio": 0.54,
+              "audienceWatchRatio": 0.4375,
+              "relativeRetentionPerformance": 0.31835
+            },
+            {
+              "elapsedVideoTimeRatio": 0.55,
+              "audienceWatchRatio": 0.4375,
+              "relativeRetentionPerformance": 0.3188
+            },
+            {
+              "elapsedVideoTimeRatio": 0.56,
+              "audienceWatchRatio": 0.4375,
+              "relativeRetentionPerformance": 0.31930000000000003
+            },
+            {
+              "elapsedVideoTimeRatio": 0.57,
+              "audienceWatchRatio": 0.3125,
+              "relativeRetentionPerformance": 0.31989999999999996
+            },
+            {
+              "elapsedVideoTimeRatio": 0.58,
+              "audienceWatchRatio": 0.3125,
+              "relativeRetentionPerformance": 0.3206
+            },
+            {
+              "elapsedVideoTimeRatio": 0.59,
+              "audienceWatchRatio": 0.3125,
+              "relativeRetentionPerformance": 0.3214
+            },
+            {
+              "elapsedVideoTimeRatio": 0.6,
+              "audienceWatchRatio": 0.3125,
+              "relativeRetentionPerformance": 0.32235
+            },
+            {
+              "elapsedVideoTimeRatio": 0.61,
+              "audienceWatchRatio": 0.3125,
+              "relativeRetentionPerformance": 0.3234
+            },
+            {
+              "elapsedVideoTimeRatio": 0.62,
+              "audienceWatchRatio": 0.3125,
+              "relativeRetentionPerformance": 0.3246
+            },
+            {
+              "elapsedVideoTimeRatio": 0.63,
+              "audienceWatchRatio": 0.3125,
+              "relativeRetentionPerformance": 0.326
+            },
+            {
+              "elapsedVideoTimeRatio": 0.64,
+              "audienceWatchRatio": 0.3125,
+              "relativeRetentionPerformance": 0.3275
+            },
+            {
+              "elapsedVideoTimeRatio": 0.65,
+              "audienceWatchRatio": 0.3125,
+              "relativeRetentionPerformance": 0.32925000000000004
+            },
+            {
+              "elapsedVideoTimeRatio": 0.66,
+              "audienceWatchRatio": 0.3125,
+              "relativeRetentionPerformance": 0.33114999999999994
+            },
+            {
+              "elapsedVideoTimeRatio": 0.67,
+              "audienceWatchRatio": 0.25,
+              "relativeRetentionPerformance": 0.33325
+            },
+            {
+              "elapsedVideoTimeRatio": 0.68,
+              "audienceWatchRatio": 0.25,
+              "relativeRetentionPerformance": 0.33555
+            },
+            {
+              "elapsedVideoTimeRatio": 0.69,
+              "audienceWatchRatio": 0.25,
+              "relativeRetentionPerformance": 0.33804999999999996
+            },
+            {
+              "elapsedVideoTimeRatio": 0.7,
+              "audienceWatchRatio": 0.25,
+              "relativeRetentionPerformance": 0.34075
+            },
+            {
+              "elapsedVideoTimeRatio": 0.71,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.3437
+            },
+            {
+              "elapsedVideoTimeRatio": 0.72,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.34685
+            },
+            {
+              "elapsedVideoTimeRatio": 0.73,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.35019999999999996
+            },
+            {
+              "elapsedVideoTimeRatio": 0.74,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.35375
+            },
+            {
+              "elapsedVideoTimeRatio": 0.75,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.35750000000000004
+            },
+            {
+              "elapsedVideoTimeRatio": 0.76,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.36145
+            },
+            {
+              "elapsedVideoTimeRatio": 0.77,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.36555
+            },
+            {
+              "elapsedVideoTimeRatio": 0.78,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.36985
+            },
+            {
+              "elapsedVideoTimeRatio": 0.79,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.37424999999999997
+            },
+            {
+              "elapsedVideoTimeRatio": 0.8,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.3788
+            },
+            {
+              "elapsedVideoTimeRatio": 0.81,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.3834
+            },
+            {
+              "elapsedVideoTimeRatio": 0.82,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.38815
+            },
+            {
+              "elapsedVideoTimeRatio": 0.83,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.39295
+            },
+            {
+              "elapsedVideoTimeRatio": 0.84,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.39775
+            },
+            {
+              "elapsedVideoTimeRatio": 0.85,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.4026
+            },
+            {
+              "elapsedVideoTimeRatio": 0.86,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.4074
+            },
+            {
+              "elapsedVideoTimeRatio": 0.87,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.41215
+            },
+            {
+              "elapsedVideoTimeRatio": 0.88,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.41685
+            },
+            {
+              "elapsedVideoTimeRatio": 0.89,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.4215
+            },
+            {
+              "elapsedVideoTimeRatio": 0.9,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.42595
+            },
+            {
+              "elapsedVideoTimeRatio": 0.91,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.43035
+            },
+            {
+              "elapsedVideoTimeRatio": 0.92,
+              "audienceWatchRatio": 0.1875,
+              "relativeRetentionPerformance": 0.43455
+            },
+            {
+              "elapsedVideoTimeRatio": 0.93,
+              "audienceWatchRatio": 0.125,
+              "relativeRetentionPerformance": 0.43855
+            },
+            {
+              "elapsedVideoTimeRatio": 0.94,
+              "audienceWatchRatio": 0.125,
+              "relativeRetentionPerformance": 0.4424
+            },
+            {
+              "elapsedVideoTimeRatio": 0.95,
+              "audienceWatchRatio": 0.125,
+              "relativeRetentionPerformance": 0.44605
+            },
+            {
+              "elapsedVideoTimeRatio": 0.96,
+              "audienceWatchRatio": 0.125,
+              "relativeRetentionPerformance": 0.44945
+            },
+            {
+              "elapsedVideoTimeRatio": 0.97,
+              "audienceWatchRatio": 0.125,
+              "relativeRetentionPerformance": 0.45265
+            },
+            {
+              "elapsedVideoTimeRatio": 0.98,
+              "audienceWatchRatio": 0.125,
+              "relativeRetentionPerformance": 0.45565
+            },
+            {
+              "elapsedVideoTimeRatio": 0.99,
+              "audienceWatchRatio": 0.125,
+              "relativeRetentionPerformance": 0.45840000000000003
+            },
+            {
+              "elapsedVideoTimeRatio": 1,
+              "audienceWatchRatio": 0.125,
+              "relativeRetentionPerformance": 0.4609
+            }
+          ]
         }
       ]
     },
@@ -335486,6 +340434,27 @@
           "dataPeriod": {
             "startDate": "2026-11-27",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 74,
+            "engagedViews": 8,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 62.79,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 69.5,
+          "dataPeriod": {
+            "startDate": "2026-11-27",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -335532,6 +340501,27 @@
           "dataPeriod": {
             "startDate": "2026-11-27",
             "endDate": "2026-11-29",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 83,
+            "engagedViews": 36,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 44.41,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-11-30",
+          "collectedAt": "2026-11-30T02:57:59.504166+00:00",
+          "actualAgeHours": 64.0,
+          "dataPeriod": {
+            "startDate": "2026-11-27",
+            "endDate": "2026-11-30",
             "basis": "UTC calendar-day cumulative report"
           },
           "metrics": {
@@ -336146,6 +341136,24 @@
       "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-vi-hidden-in-the-beginning-achievement-references-ori/",
       "youtubeUrl": "https://www.youtube.com/watch?v=bP0ungmdGFU",
       "publishedAt": "2026-11-29T04:01:20.103765+00:00",
+      "samples": [],
+      "daily": [],
+      "retentionSnapshots": []
+    },
+    "qsnTmaxpVUI": {
+      "slug": "report-gta-6-hell-mission-guide-how-to-get-a-permanent-health-bo",
+      "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-hell-mission-guide-how-to-get-a-permanent-health-bo/",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qsnTmaxpVUI",
+      "publishedAt": "2026-11-29T22:56:24.564303+00:00",
+      "samples": [],
+      "daily": [],
+      "retentionSnapshots": []
+    },
+    "oVJ7cb5a22s": {
+      "slug": "report-gta-6-another-life-walkthrough-details",
+      "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-another-life-walkthrough-details/",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oVJ7cb5a22s",
+      "publishedAt": "2026-11-30T00:24:29.047807+00:00",
       "samples": [],
       "daily": [],
       "retentionSnapshots": []
