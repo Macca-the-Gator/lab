@@ -2195,5 +2195,16 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=oVJ7cb5a22s",
     "socialScore": 62,
     "publishedAt": "2026-11-30T00:24:29.047807+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-gta-6-another-life-walkthrough-details",
+    "publicationKey": "rockstar-media:report-gta-6-another-life-walkthrough-details:brian-heder-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-another-life-walkthrough-details/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "Brian_Heder_Video_Clip.mp4",
+    "youtubeVideoId": "_hxbXKGd0vQ",
+    "youtubeUrl": "https://www.youtube.com/watch?v=_hxbXKGd0vQ",
+    "publishedAt": "2026-11-30T04:34:58.923125+00:00"
   }
 ]
