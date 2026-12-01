@@ -1,5 +1,73 @@
 [
   {
+    "skip": false,
+    "title": "GTA VI Update Adds 2 Undocumented Gameplay Tweaks",
+    "description": "RockstarINTEL reports that GTA VI’s second post-launch patch, update 01.003.000, included two undocumented gameplay changes: faster store robbery prompts and closer Photo Mode zoom. The publication attributes the discoveries to Reddit users and notes that Rockstar’s own patch notes did not list the ",
+    "seoTitle": "GTA VI Update Adds Undocumented Robbery, Photo Mode Tweaks",
+    "seoDescription": "RockstarINTEL reports two undocumented GTA VI changes in update 01.003.000: faster store robbery prompts and closer Photo Mode zoom, spotted by Reddit users.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Update 01.003.000",
+      "Photo Mode",
+      "Store Robberies"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA VI Update 01.003.000 Adds Undocumented Robbery and Photo Mode Tweaks",
+    "socialHook": "RockstarINTEL reports that GTA VI update 01.003.000 quietly changed store robbery prompts and Photo Mode zoom.",
+    "instagramCaptionLead": "RockstarINTEL reports two undocumented GTA VI update changes: faster store robbery prompts and closer Photo Mode zoom, both spotted by Reddit users.",
+    "sections": [
+      {
+        "heading": "What RockstarINTEL Reported",
+        "paragraphs": [
+          "RockstarINTEL reports that Rockstar Games published its second post-launch patch for GTA VI on Monday, bringing hundreds of bug fixes and tweaks. According to the publication, update 01.003.000 also contained changes that were not listed in Rockstar’s own patch notes. The report focuses on two undocumented gameplay improvements and attributes the discoveries to Reddit users.",
+          "The first change concerns store robberies. RockstarINTEL says that before update 01.003.000, aiming a weapon at a cashier and using the Threaten prompt led to a multi-second delay before the prompt could be used again. The publication credits Reddit user u/CrueI_Intentions with spotting that the cooldown has been removed, making robberies feel faster. The second change involves Photo Mode. RockstarINTEL reports that players can now zoom in more closely on objects, to the point that the character disappears from view. That discovery is attributed to Reddit user u/NoBullet."
+        ],
+        "editorialLabel": "Confirmed facts",
+        "editorialKind": "fact"
+      },
+      {
+        "heading": "What Remains Unclear",
+        "paragraphs": [
+          "The report does not explain why these changes were omitted from Rockstar’s patch notes, and it does not provide a broader list of undocumented tweaks. RockstarINTEL presents the robbery and Photo Mode changes as community discoveries rather than official Rockstar announcements. Players and readers should treat the details as reported observations from the named Reddit users and RockstarINTEL, not as a complete account of everything included in update 01.003.000.",
+          "RockstarINTEL also notes that a true freecam is still missing from Photo Mode and that Rockstar has more work to do in that area. No additional undocumented changes are detailed in the supplied report."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/11/GTA-6-review-16_1-copy-1280.webp",
+    "thumbnailAlt": "GTA VI screenshot used by RockstarINTEL for its report on undocumented update changes",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/11/GTA-6-review-16_1-copy-1280.webp",
+        "alt": "GTA VI screenshot used by RockstarINTEL for its update report",
+        "caption": "RockstarINTEL’s image for its report on undocumented GTA VI update changes.",
+        "sourceUrl": "https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GTA VI’s Latest Update Includes 2 Secret Gameplay Improvements",
+        "url": "https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "confirmed",
+    "spoilerWarning": false,
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-01T16:08:40.789Z",
+    "slug": "gta-vi-update-adds-2-undocumented-gameplay-tweaks",
+    "sourceUrl": "https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "CONFIRMED",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/gta-vi-update-adds-2-undocumented-gameplay-tweaks.jpg",
+    "discoverImage": "/blog/assets/covers/gta-vi-update-adds-2-undocumented-gameplay-tweaks-discover.jpg"
+  },
+  {
     "title": "Report: GTA 6 Ocean Beach walkthrough: Y Hotel mission guide",
     "description": "VGC explains how Jason and Lucia leave Boobie’s apartment and move into the Y Hotel after The Cartel Heist in this GTA 6 Ocean Beach guide.",
     "seoTitle": "GTA 6 Ocean Beach walkthrough: Y Hotel mission guide",
