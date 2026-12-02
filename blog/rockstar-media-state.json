@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "gta-6-file-size-revealed-210gb-on-ps5-preload-starts-november-12",
     "rockstar-games-pays-about-3-9-million-for-gta-6-miami-marketing",
     "gta-6-original-score-soundtrack-announced-vinyl-pre-orders-go-li",
     "report-gta-6-gameplay-shown-in-new-south-park-episode-rockstarin",
@@ -60,10 +59,10 @@
     "report-gta-6-hell-mission-guide-how-to-get-a-permanent-health-bo",
     "report-gta-6-another-life-walkthrough-details",
     "report-gta-6-ocean-beach-walkthrough-y-hotel-mission-guide",
-    "report-gta-6-the-missing-link-walkthrough-lucia-meets-monty"
+    "report-gta-6-the-missing-link-walkthrough-lucia-meets-monty",
+    "gta-vi-update-adds-2-undocumented-gameplay-tweaks"
   ],
   "clipHistory": [
-    "Cal_Hampton_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
-    "Lucia_Caminos_Video_Clip.mp4"
+    "Lucia_Caminos_Video_Clip.mp4",
+    "DreQuan_Priest_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:gta-6-file-size-revealed-210gb-on-ps5-preload-starts-november-12:cal-hampton-video-clip",
-      "articleSlug": "gta-6-file-size-revealed-210gb-on-ps5-preload-starts-november-12",
-      "clip": "Cal_Hampton_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-10-28T21:24:13.049320+00:00"
-    },
     {
       "publicationKey": "rockstar-media:rockstar-games-pays-about-3-9-million-for-gta-6-miami-marketing:brian-heder-video-clip",
       "articleSlug": "rockstar-games-pays-about-3-9-million-for-gta-6-miami-marketing",
@@ -520,6 +513,13 @@
       "clip": "Lucia_Caminos_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-01T12:23:58.040843+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:gta-vi-update-adds-2-undocumented-gameplay-tweaks:drequan-priest-video-clip",
+      "articleSlug": "gta-vi-update-adds-2-undocumented-gameplay-tweaks",
+      "clip": "DreQuan_Priest_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-02T14:12:29.022761+00:00"
     }
   ]
 }

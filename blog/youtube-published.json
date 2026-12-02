@@ -2246,5 +2246,16 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=tq7yND1FvN8",
     "socialScore": 86,
     "publishedAt": "2026-12-01T16:12:40.163764+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "gta-vi-update-adds-2-undocumented-gameplay-tweaks",
+    "publicationKey": "rockstar-media:gta-vi-update-adds-2-undocumented-gameplay-tweaks:drequan-priest-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/gta-vi-update-adds-2-undocumented-gameplay-tweaks/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "DreQuan_Priest_Video_Clip.mp4",
+    "youtubeVideoId": "FqWqlbjQsIE",
+    "youtubeUrl": "https://www.youtube.com/watch?v=FqWqlbjQsIE",
+    "publishedAt": "2026-12-02T14:11:45.338469+00:00"
   }
 ]
