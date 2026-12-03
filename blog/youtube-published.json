@@ -2288,5 +2288,16 @@
     "youtubeVideoId": "oUuanwV5Ctk",
     "youtubeUrl": "https://www.youtube.com/watch?v=oUuanwV5Ctk",
     "publishedAt": "2026-12-03T18:52:51.691807+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-gta-6-dubious-provenance-walkthrough-should-you-trust-hal",
+    "publicationKey": "rockstar-media:report-gta-6-dubious-provenance-walkthrough-should-you-trust-hal:cal-hampton-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-dubious-provenance-walkthrough-should-you-trust-hal/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "Cal_Hampton_Video_Clip.mp4",
+    "youtubeVideoId": "OC3kTicNMM8",
+    "youtubeUrl": "https://www.youtube.com/watch?v=OC3kTicNMM8",
+    "publishedAt": "2026-12-03T22:23:27.445226+00:00"
   }
 ]
