@@ -2277,5 +2277,16 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=0cawLyHerPI",
     "socialScore": 82,
     "publishedAt": "2026-12-03T16:43:10.711248+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-gta-vi-drone-racing-unlocking-the-top-fun-trophy",
+    "publicationKey": "rockstar-media:report-gta-vi-drone-racing-unlocking-the-top-fun-trophy:brian-heder-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-vi-drone-racing-unlocking-the-top-fun-trophy/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "Brian_Heder_Video_Clip.mp4",
+    "youtubeVideoId": "oUuanwV5Ctk",
+    "youtubeUrl": "https://www.youtube.com/watch?v=oUuanwV5Ctk",
+    "publishedAt": "2026-12-03T18:52:51.691807+00:00"
   }
 ]

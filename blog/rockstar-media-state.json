@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "gta-6-original-score-soundtrack-announced-vinyl-pre-orders-go-li",
     "report-gta-6-gameplay-shown-in-new-south-park-episode-rockstarin",
     "free-grotti-turismo-omaggio-and-rockstar-motorsport-livery-via-g",
     "gta-online-halloween-weather-returns-with-green-filter-workaroun",
@@ -60,10 +59,10 @@
     "report-gta-6-ocean-beach-walkthrough-y-hotel-mission-guide",
     "report-gta-6-the-missing-link-walkthrough-lucia-meets-monty",
     "gta-vi-update-adds-2-undocumented-gameplay-tweaks",
-    "report-why-gta-6-doesn-t-let-you-replay-missions-it-felt-alien-a"
+    "report-why-gta-6-doesn-t-let-you-replay-missions-it-felt-alien-a",
+    "report-gta-vi-drone-racing-unlocking-the-top-fun-trophy"
   ],
   "clipHistory": [
-    "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
@@ -98,16 +97,10 @@
     "Cal_Hampton_Video_Clip.mp4",
     "Lucia_Caminos_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
-    "Boobie_Ike_Video_Clip.mp4"
+    "Boobie_Ike_Video_Clip.mp4",
+    "Brian_Heder_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:gta-6-original-score-soundtrack-announced-vinyl-pre-orders-go-li:drequan-priest-video-clip",
-      "articleSlug": "gta-6-original-score-soundtrack-announced-vinyl-pre-orders-go-li",
-      "clip": "DreQuan_Priest_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-10-29T21:30:47.688430+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-gameplay-shown-in-new-south-park-episode-rockstarin:gtavi-official-cover-art-landscape",
       "articleSlug": "report-gta-6-gameplay-shown-in-new-south-park-episode-rockstarin",
@@ -520,6 +513,13 @@
       "clip": "Boobie_Ike_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-02T18:37:39.709048+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-vi-drone-racing-unlocking-the-top-fun-trophy:brian-heder-video-clip",
+      "articleSlug": "report-gta-vi-drone-racing-unlocking-the-top-fun-trophy",
+      "clip": "Brian_Heder_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-03T18:53:37.546350+00:00"
     }
   ]
 }
