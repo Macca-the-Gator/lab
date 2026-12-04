@@ -1,5 +1,79 @@
 [
   {
+    "skip": false,
+    "title": "Report: GTA VI Racing Trick: Player-Shared Late-Race Overtake Strategy Reported",
+    "description": "RockstarINTEL reports on a Reddit post from r/GTA6 where player @HB_FNX shared an unverified racing strategy for Grand Theft Auto VI. The report suggests waiting until about 65-70% of a race before overtaking AI opponents, and notes this is not an official Rockstar confirmation.",
+    "seoTitle": "GTA VI Racing Trick: Late-Race Overtake Strategy Reported",
+    "seoDescription": "RockstarINTEL reports an unverified GTA VI racing trick shared on Reddit, suggesting players wait until 65-70% of the race before overtaking AI.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "racing",
+      "gameplay tips",
+      "Reddit"
+    ],
+    "featured": true,
+    "youtubeTitle": "GTA VI Racing Trick - Win Races With Late Overtake Strategy",
+    "socialHook": "A Reddit user claims waiting until 65-70% of a GTA VI race makes it easier to overtake AI opponents near the finish.",
+    "instagramCaptionLead": "RockstarINTEL reports an unverified GTA VI racing trick shared by Reddit user @HB_FNX—wait until 65-70% of the race, then overtake. Not official Rockstar confirmation.",
+    "sections": [
+      {
+        "heading": "Player-Shared Racing Strategy",
+        "paragraphs": [
+          "RockstarINTEL reports that a Reddit post by user @HB_FNX on r/GTA6 has brought attention to a strategy for winning street races in Grand Theft Auto VI. The post, titled 'Useful tips for racing,' suggests letting AI racers stay ahead instead of taking the lead early. The source says one player recommended waiting until about 65-70% of the race is complete before accelerating and overtaking the competition."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Community Reaction and Caveats",
+        "paragraphs": [
+          "According to RockstarINTEL, some Reddit users said they tried the approach and passed everyone near the end after previously struggling to finish above second or third place. Other players criticized the tactic for reducing the fun of racing, while others want Rockstar to address AI behavior directly. The publication emphasizes this is a player-shared strategy, not an officially confirmed solution from Rockstar Games."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "What Remains Unknown",
+        "paragraphs": [
+          "RockstarINTEL does not state whether the trick works consistently across all tracks or vehicle types, and Rockstar Games has not commented on the reported AI behavior. It remains unknown if the strategy will stay effective after any potential patches or updates to GTA VI."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/12/IMG_7207.JPG.jpeg",
+    "thumbnailAlt": "GTA VI racing image from RockstarINTEL report",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/12/IMG_7207.JPG.jpeg",
+        "alt": "GTA VI racing image from RockstarINTEL report",
+        "caption": "RockstarINTEL image accompanying its report on a player-shared GTA VI racing strategy.",
+        "sourceUrl": "https://rockstarintel.com/how-to-easily-win-races-in-gta-vi-using-this-clever-trick/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "How to Easily Win Races In GTA VI Using This Clever Trick",
+        "url": "https://rockstarintel.com/how-to-easily-win-races-in-gta-vi-using-this-clever-trick/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T09:11:39.676Z",
+    "slug": "report-gta-vi-racing-trick-player-shared-late-race-overtake-stra",
+    "sourceUrl": "https://rockstarintel.com/how-to-easily-win-races-in-gta-vi-using-this-clever-trick/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-vi-racing-trick-player-shared-late-race-overtake-stra.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-vi-racing-trick-player-shared-late-race-overtake-stra-discover.jpg"
+  },
+  {
     "title": "Report: GTA VI Drone Racing: Unlocking the Top Fun Trophy",
     "description": "Players are facing significant challenges with the new drone racing activities in GTA VI. As reported by RockstarINTEL, the Top Fun trophy requires winning races across 14 locations in Leonida, while 100% completion requires all 42 races.",
     "seoTitle": "GTA VI Top Fun Trophy Guide: Drone Racing Challenges",
