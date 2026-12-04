@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "gta-online-halloween-weather-returns-with-green-filter-workaroun",
     "report-gta-6-buying-guide-console-costs-editions-and-digital-onl",
     "report-citi-bank-predicts-new-red-dead-game-could-launch-by-2027",
     "report-gta-6-leaker-cyberleek-quits-after-meme-coin-crash-ending",
@@ -60,10 +59,10 @@
     "report-why-gta-6-doesn-t-let-you-replay-missions-it-felt-alien-a",
     "report-gta-vi-drone-racing-unlocking-the-top-fun-trophy",
     "report-gta-6-dubious-provenance-walkthrough-should-you-trust-hal",
-    "report-gta-vi-racing-trick-player-shared-late-race-overtake-stra"
+    "report-gta-vi-racing-trick-player-shared-late-race-overtake-stra",
+    "report-gta-6-meet-the-heders-walkthrough-find-and-open-the-scoop"
   ],
   "clipHistory": [
-    "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
-    "GTAVI_Official_Cover_Art_Landscape.mp4"
+    "GTAVI_Official_Cover_Art_Landscape.mp4",
+    "DreQuan_Priest_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:gta-online-halloween-weather-returns-with-green-filter-workaroun:cal-hampton-video-clip",
-      "articleSlug": "gta-online-halloween-weather-returns-with-green-filter-workaroun",
-      "clip": "Cal_Hampton_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-01T02:43:31.032939+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-buying-guide-console-costs-editions-and-digital-onl:brian-heder-video-clip",
       "articleSlug": "report-gta-6-buying-guide-console-costs-editions-and-digital-onl",
@@ -520,6 +513,13 @@
       "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-04T11:45:13.736744+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-6-meet-the-heders-walkthrough-find-and-open-the-scoop:drequan-priest-video-clip",
+      "articleSlug": "report-gta-6-meet-the-heders-walkthrough-find-and-open-the-scoop",
+      "clip": "DreQuan_Priest_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-04T23:36:34.781732+00:00"
     }
   ]
 }
