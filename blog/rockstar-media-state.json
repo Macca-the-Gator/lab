@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "free-grotti-turismo-omaggio-and-rockstar-motorsport-livery-via-g",
     "gta-online-halloween-weather-returns-with-green-filter-workaroun",
     "report-gta-6-buying-guide-console-costs-editions-and-digital-onl",
     "report-citi-bank-predicts-new-red-dead-game-could-launch-by-2027",
@@ -60,10 +59,10 @@
     "gta-vi-update-adds-2-undocumented-gameplay-tweaks",
     "report-why-gta-6-doesn-t-let-you-replay-missions-it-felt-alien-a",
     "report-gta-vi-drone-racing-unlocking-the-top-fun-trophy",
-    "report-gta-6-dubious-provenance-walkthrough-should-you-trust-hal"
+    "report-gta-6-dubious-provenance-walkthrough-should-you-trust-hal",
+    "report-gta-vi-racing-trick-player-shared-late-race-overtake-stra"
   ],
   "clipHistory": [
-    "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "DreQuan_Priest_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
-    "Cal_Hampton_Video_Clip.mp4"
+    "Cal_Hampton_Video_Clip.mp4",
+    "GTAVI_Official_Cover_Art_Landscape.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:free-grotti-turismo-omaggio-and-rockstar-motorsport-livery-via-g:boobie-ike-video-clip",
-      "articleSlug": "free-grotti-turismo-omaggio-and-rockstar-motorsport-livery-via-g",
-      "clip": "Boobie_Ike_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-10-31T20:22:20.106946+00:00"
-    },
     {
       "publicationKey": "rockstar-media:gta-online-halloween-weather-returns-with-green-filter-workaroun:cal-hampton-video-clip",
       "articleSlug": "gta-online-halloween-weather-returns-with-green-filter-workaroun",
@@ -520,6 +513,13 @@
       "clip": "Cal_Hampton_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-03T22:24:20.804407+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-vi-racing-trick-player-shared-late-race-overtake-stra:gtavi-official-cover-art-landscape",
+      "articleSlug": "report-gta-vi-racing-trick-player-shared-late-race-overtake-stra",
+      "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-04T11:45:13.736744+00:00"
     }
   ]
 }
