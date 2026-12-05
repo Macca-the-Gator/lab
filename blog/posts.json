@@ -1,5 +1,71 @@
 [
   {
+    "title": "Report: GTA 6 Sahara Delivery Driver Secret Mission Walkthrough",
+    "description": "A guide detailing how to trigger and complete the hidden Sahara Delivery Driver secret mission in Grand Theft Auto 6, including spawn conditions, package deliveries, and rewards reported by VideogamesChronicle.",
+    "seoTitle": "GTA 6 Sahara Delivery Driver Secret Mission Walkthrough",
+    "seoDescription": "VideogamesChronicle guide to GTA 6 Sahara Delivery Driver secret mission: spawn conditions, package drops, tiger owners, and reward details.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Sahara Driver",
+      "Secret Mission",
+      "Walkthrough",
+      "Guide",
+      "VideogamesChronicle"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA 6 Sahara Driver Secret Mission Guide",
+    "socialHook": "In GTA 6, stopping a broken-down Sahara Delivery Driver on the highway triggers a secret mission with package rewards.",
+    "instagramCaptionLead": "GTA 6: Find a broken Sahara van on the highway to start a secret delivery mission, avoid tiger owners and thieves, and earn rewards.",
+    "sections": [
+      {
+        "heading": "Sahara Delivery Driver Mission (Contains Spoilers)",
+        "paragraphs": [
+          "The Sahara Delivery Driver secret mission in Grand Theft Auto 6 tasks players with completing parcel drops for the dystopian Amazon-like company across Vice City. As reported by VideogamesChronicle, the mission triggers when locating a broken-down Sahara van on the highway, typically spawned by driving south while staying on the main route with a single protagonist in the vehicle."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Completion Steps & Rewards",
+        "paragraphs": [
+          "Once the broken-down driver is approached, players receive three packages to deliver to specific houses south of Vice City. Placing packages at mansion gates summons tiger owners who call the police if the animals are not shot, while duplex deliveries trigger theft attempts requiring chase sequences to reclaim the parcels. Successfully completing all deliveries grants in-game currency and reputation points, though spawn conditions remain tied to specific driving patterns and time of day as detailed by VGC."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Full-Sahara-Driver-secret-mission-walkthrough-9.jpg",
+    "thumbnailAlt": "GTA 6 Sahara Delivery Driver secret mission walkthrough screenshot",
+    "inlineImages": [
+      {
+        "url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Full-Sahara-Driver-secret-mission-walkthrough-9.jpg",
+        "alt": "GTA 6 Sahara Delivery Driver secret mission walkthrough screenshot",
+        "caption": "Sahara mission scene",
+        "sourceUrl": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GTA 6 Full Sahara Driver secret mission walkthrough",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/",
+        "publisher": "www.videogameschronicle.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": true,
+    "date": "2026-12-05",
+    "publishedAt": "2026-12-05T09:10:19.087Z",
+    "slug": "report-gta-6-sahara-delivery-driver-secret-mission-walkthrough",
+    "sourceUrl": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-6-sahara-delivery-driver-secret-mission-walkthrough.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-6-sahara-delivery-driver-secret-mission-walkthrough-discover.jpg"
+  },
+  {
     "skip": false,
     "title": "Report: GTA VI Racing Trick: Player-Shared Late-Race Overtake Strategy Reported",
     "description": "RockstarINTEL reports on a Reddit post from r/GTA6 where player @HB_FNX shared an unverified racing strategy for Grand Theft Auto VI. The report suggests waiting until about 65-70% of a race before overtaking AI opponents, and notes this is not an official Rockstar confirmation.",
