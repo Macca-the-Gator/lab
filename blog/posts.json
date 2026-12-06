@@ -1,6 +1,73 @@
 [
   {
     "skip": false,
+    "title": "Report: GTA 6 Power Play Walkthrough: How to Earn $40,000",
+    "description": "Guide detailing steps to complete the Power Play mission in GTA 6 and secure the $40,000 reward, based on Video Games Chronicle reporting.",
+    "seoTitle": "GTA 6 Power Play Walkthrough: Earn $40,000 Guide",
+    "seoDescription": "Video Games Chronicle provides a step‑by‑step Power Play walkthrough for GTA 6, showing how to complete the mission and earn the $40,000 reward.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Power Play",
+      "Walkthrough",
+      "Video Games Chronicle"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA 6 Power Play Walkthrough – Get $40,000 in GTA 6",
+    "socialHook": "Learn how to finish the Power Play mission and claim the $40,000 reward in GTA 6.",
+    "instagramCaptionLead": "Complete Power Play in GTA 6 and walk away with $40,000 – detailed steps from VGC.",
+    "sections": [
+      {
+        "heading": "Mission Overview",
+        "paragraphs": [
+          "The Power Play mission appears in Chapter 4 after finishing the Child’s Play quest, making it one of the final airport heist tasks in GTA 6, as reported by Video Games Chronicle.",
+          "It alternates control between Lucia and Jason, each tasked with distinct objectives that together reveal Kordell’s plan for the big airport heist, according to the same source."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Step‑by‑Step Guide",
+        "paragraphs": [
+          "Players first enter the building, speak to the receptionist about Kordell, then follow the corridor to the meeting room where the crew awaits, a sequence described by Video Games Chronicle.",
+          "After the conversation, the perspective shifts to Jason, who must investigate the building stealthily without attracting attention, completing the mission’s final phase as outlined in the guide."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://www.videogameschronicle.com/files/2026/12/gta-6-power-play-walkthrough-4.jpg",
+    "thumbnailAlt": "GTA 6 Power Play walkthrough: How to get the $40,000 | VGC",
+    "inlineImages": [
+      {
+        "url": "https://www.videogameschronicle.com/files/2026/12/gta-6-power-play-walkthrough-4.jpg",
+        "alt": "Walkthrough screenshot showing the Power Play mission",
+        "caption": "Guide image for the Power Play mission in GTA 6",
+        "sourceUrl": "https://www.videogameschronicle.com/guide/gta-6-power-play-walkthrough-how-to-get-the-40000/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GTA 6 Power Play walkthrough: How to get the $40,000",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-power-play-walkthrough-how-to-get-the-40000/",
+        "publisher": "www.videogameschronicle.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": true,
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T23:24:06.169Z",
+    "slug": "report-gta-6-power-play-walkthrough-how-to-earn-40-000",
+    "sourceUrl": "https://www.videogameschronicle.com/guide/gta-6-power-play-walkthrough-how-to-get-the-40000/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-6-power-play-walkthrough-how-to-earn-40-000.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-6-power-play-walkthrough-how-to-earn-40-000-discover.jpg"
+  },
+  {
+    "skip": false,
     "title": "Report: GTA 6 Enterable Buildings: How to Identify Them on the Map",
     "description": "GamesRadar reports GTA 6 has over 1,000 enterable buildings and explains how players can identify them on the map for hidden loot.",
     "seoTitle": "GTA 6 Enterable Buildings: Identify Them on the Map",
