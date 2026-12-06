@@ -2388,5 +2388,16 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=0NtAMbWBC_M",
     "socialScore": 86,
     "publishedAt": "2026-12-06T17:15:49.590117+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-gta-6-enterable-buildings-how-to-identify-them-on-the-map",
+    "publicationKey": "rockstar-media:report-gta-6-enterable-buildings-how-to-identify-them-on-the-map:cal-hampton-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-enterable-buildings-how-to-identify-them-on-the-map/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "Cal_Hampton_Video_Clip.mp4",
+    "youtubeVideoId": "6aQjFHS88J0",
+    "youtubeUrl": "https://www.youtube.com/watch?v=6aQjFHS88J0",
+    "publishedAt": "2026-12-06T23:00:10.824834+00:00"
   }
 ]
