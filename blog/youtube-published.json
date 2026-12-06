@@ -2359,5 +2359,16 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=-6j6MfDpuFA",
     "socialScore": 74,
     "publishedAt": "2026-12-06T00:12:09.274966+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-gta-6-online-police-dispatch-leak-reported-by-gamerant",
+    "publicationKey": "rockstar-media:report-gta-6-online-police-dispatch-leak-reported-by-gamerant:brian-heder-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-online-police-dispatch-leak-reported-by-gamerant/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "Brian_Heder_Video_Clip.mp4",
+    "youtubeVideoId": "ZDmuFhJ2SOQ",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ZDmuFhJ2SOQ",
+    "publishedAt": "2026-12-06T04:21:26.615895+00:00"
   }
 ]

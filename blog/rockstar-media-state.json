@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-citi-bank-predicts-new-red-dead-game-could-launch-by-2027",
     "report-gta-6-leaker-cyberleek-quits-after-meme-coin-crash-ending",
     "gta-6-pre-load-date-release-time-physical-map-confirmed",
     "gta-month-56-all-rewards-for-november-2026",
@@ -60,10 +59,10 @@
     "report-gta-6-dubious-provenance-walkthrough-should-you-trust-hal",
     "report-gta-vi-racing-trick-player-shared-late-race-overtake-stra",
     "report-gta-6-meet-the-heders-walkthrough-find-and-open-the-scoop",
-    "report-gta-6-sahara-delivery-driver-secret-mission-walkthrough"
+    "report-gta-6-sahara-delivery-driver-secret-mission-walkthrough",
+    "report-gta-6-online-police-dispatch-leak-reported-by-gamerant"
   ],
   "clipHistory": [
-    "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
@@ -98,16 +97,10 @@
     "Cal_Hampton_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
-    "Boobie_Ike_Video_Clip.mp4"
+    "Boobie_Ike_Video_Clip.mp4",
+    "Brian_Heder_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-citi-bank-predicts-new-red-dead-game-could-launch-by-2027:drequan-priest-video-clip",
-      "articleSlug": "report-citi-bank-predicts-new-red-dead-game-could-launch-by-2027",
-      "clip": "DreQuan_Priest_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-03T04:08:52.288805+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-leaker-cyberleek-quits-after-meme-coin-crash-ending:gtavi-official-cover-art-landscape",
       "articleSlug": "report-gta-6-leaker-cyberleek-quits-after-meme-coin-crash-ending",
@@ -520,6 +513,13 @@
       "clip": "Boobie_Ike_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-05T22:54:51.764705+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-6-online-police-dispatch-leak-reported-by-gamerant:brian-heder-video-clip",
+      "articleSlug": "report-gta-6-online-police-dispatch-leak-reported-by-gamerant",
+      "clip": "Brian_Heder_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-06T04:22:07.510474+00:00"
     }
   ]
 }
