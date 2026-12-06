@@ -1,5 +1,71 @@
 [
   {
+    "title": "Report: GTA 6 Online Police Dispatch Leak Reported by GameRant",
+    "description": "GameRant reports that footage from an unofficial GTA 6 PC build showed police dispatch callouts matching a changed character model, fueling speculation about a GTA 6 Online feature. Rockstar has not confirmed the leak.",
+    "seoTitle": "GTA 6 Online Police Dispatch Leak Reported by GameRant",
+    "seoDescription": "GameRant reports a GTA 6 Online police dispatch leak from unofficial PC footage, where callouts matched a changed character model. Rockstar has not confirmed.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "GTA 6 Online",
+      "Leaks",
+      "GameRant",
+      "Police Dispatch"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA 6 Online Police Dispatch Leak Reported in Unofficial PC Footage",
+    "socialHook": "GameRant reports that unofficial GTA 6 PC footage showed police dispatch lines matching a changed character model, fueling GTA 6 Online speculation.",
+    "instagramCaptionLead": "GameRant reports a GTA 6 Online police dispatch leak spotted in unofficial PC footage, where callouts matched a changed character model. Rockstar hasn’t confirmed.",
+    "sections": [
+      {
+        "heading": "What GameRant Reported",
+        "paragraphs": [
+          "GameRant reported on December 5, 2026, that footage from the Darner fork—an unofficial effort to bring GTA 6 to PC—showed a player changing their character model from Jason or Lucia to another woman. After the player committed a crime in-game, the police dispatcher reportedly described the character as a “black female” with “long black hair,” matching the altered appearance. According to GameRant, the footage was shared on X by user ivygaminggta6, and responses largely treated the dispatcher lines as evidence of a future GTA 6 Online feature. This is a leak report, not a Rockstar announcement."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "What Remains Unconfirmed",
+        "paragraphs": [
+          "Rockstar Games has not commented on the dispatcher lines, the timing of GTA 6 Online, or whether the feature is intended for Online. The Darner fork is an unofficial PC project, not a released Rockstar build, so the footage should be treated as an unverified discovery reported by GameRant and the X account. It is also unclear whether the callouts reflect final customization options or simply existing single-player systems. Readers should distinguish this speculation from official confirmation."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/gta-6-online-leak-police-dispatch-callouts.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "thumbnailAlt": "GTA 6 Online police dispatch leak article image from GameRant",
+    "inlineImages": [
+      {
+        "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/gta-6-online-leak-police-dispatch-callouts.jpg?w=1600&h=900&fit=crop",
+        "alt": "GTA 6 Online police dispatch leak article image from GameRant",
+        "caption": "Image accompanying the source report",
+        "sourceUrl": "https://gamerant.com/gta-6-online-leak-police-dispatch-callouts/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GTA 6 Online Feature Leaked, And It’s Quietly Hidden In The Game",
+        "url": "https://gamerant.com/gta-6-online-leak-police-dispatch-callouts/",
+        "publisher": "gamerant.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T00:08:15.619Z",
+    "slug": "report-gta-6-online-police-dispatch-leak-reported-by-gamerant",
+    "sourceUrl": "https://gamerant.com/gta-6-online-leak-police-dispatch-callouts/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-6-online-police-dispatch-leak-reported-by-gamerant.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-6-online-police-dispatch-leak-reported-by-gamerant-discover.jpg"
+  },
+  {
     "title": "Report: GTA 6 Sahara Delivery Driver Secret Mission Walkthrough",
     "description": "A guide detailing how to trigger and complete the hidden Sahara Delivery Driver secret mission in Grand Theft Auto 6, including spawn conditions, package deliveries, and rewards reported by VideogamesChronicle.",
     "seoTitle": "GTA 6 Sahara Delivery Driver Secret Mission Walkthrough",
