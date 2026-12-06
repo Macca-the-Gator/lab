@@ -1,5 +1,78 @@
 [
   {
+    "title": "Report: Video Games Chronicle Publishes Comprehensive GTA 6 Walkthrough Hub",
+    "description": "Video Games Chronicle has launched an evolving guide hub for Grand Theft Auto 6, offering mission walkthroughs, side quest details, and collectible locations updated regularly as players explore Leonida.",
+    "seoTitle": "GTA 6 Walkthrough Hub: Complete Mission & Side Quest Guide | VGC",
+    "seoDescription": "Video Games Chronicle's GTA 6 walkthrough hub covers main missions, side quests, collectibles, and choices with spoiler-free guides updated regularly.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Walkthrough",
+      "Guide",
+      "Video Games Chronicle",
+      "Leonida"
+    ],
+    "featured": false,
+    "youtubeTitle": "VGC Releases Complete GTA 6 Walkthrough Hub for Missions & Secrets",
+    "socialHook": "Video Games Chronicle launches a regularly updated GTA 6 walkthrough hub covering all missions and side content.",
+    "instagramCaptionLead": "VGC's new GTA 6 guide hub has every mission walkthrough, side quest, and collectible you need.",
+    "sections": [
+      {
+        "heading": "Comprehensive Mission Walkthroughs",
+        "paragraphs": [
+          "Video Games Chronicle reports that its Grand Theft Auto 6 walkthrough hub provides spoiler-free, mission-by-mission guidance for the main story. The guide highlights key choices players can make during certain missions and notes collectibles that appear during the campaign. VGC states the hub is being updated regularly as players progress through the game over the coming weeks."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Side Missions and Collectibles Coverage",
+        "paragraphs": [
+          "The hub also includes dedicated sections for side missions, which VGC categorizes as traditional letter-marked missions and smaller incidental encounters that appear while roaming Leonida. According to the publisher, the guide aims to consolidate all side content in one place for easier reference. Details on hidden items, secrets, and Easter eggs are expected to be added as the community discovers them."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "Regular Updates and Community Discoveries",
+        "paragraphs": [
+          "VGC emphasizes that the walkthrough hub is an evolving resource, with new guides added as players uncover more of the game's secrets. The publication notes that the game's vast scale means discoveries are ongoing, and the hub will reflect the latest community findings alongside official guide content."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://www.videogameschronicle.com/files/2026/10/grand-theft-auto-gta-6.jpg",
+    "thumbnailAlt": "Grand Theft Auto 6 key art featuring the game's logo and a sunset over a modern cityscape",
+    "inlineImages": [
+      {
+        "url": "https://www.videogameschronicle.com/files/2026/10/grand-theft-auto-gta-6.jpg",
+        "alt": "Grand Theft Auto 6 key art featuring the game's logo and a sunset over a modern cityscape",
+        "caption": "Image accompanying the source report",
+        "sourceUrl": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Grand Theft Auto 6 complete walkthrough hub",
+        "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+        "publisher": "www.videogameschronicle.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": true,
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T07:36:52.311Z",
+    "slug": "report-video-games-chronicle-publishes-comprehensive-gta-6-walkt",
+    "sourceUrl": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-video-games-chronicle-publishes-comprehensive-gta-6-walkt.jpg",
+    "discoverImage": "/blog/assets/covers/report-video-games-chronicle-publishes-comprehensive-gta-6-walkt-discover.jpg"
+  },
+  {
     "title": "Report: GTA 6 Online Police Dispatch Leak Reported by GameRant",
     "description": "GameRant reports that footage from an unofficial GTA 6 PC build showed police dispatch callouts matching a changed character model, fueling speculation about a GTA 6 Online feature. Rockstar has not confirmed the leak.",
     "seoTitle": "GTA 6 Online Police Dispatch Leak Reported by GameRant",

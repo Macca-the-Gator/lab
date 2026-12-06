@@ -1,5 +1,19 @@
 [
   {
+    "slug": "report-video-games-chronicle-publishes-comprehensive-gta-6-walkt",
+    "title": "Report: Video Games Chronicle Publishes Comprehensive GTA 6 Walkthrough Hub",
+    "sourceUrl": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+    "sourceUrls": [
+      "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+      "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jTmM0cU5KTm54YUhGejNtejhTUFVONloyQ0hLenkwbS1zN295YWFkT2xSTjZlS3FXZ21CZlRQLVVMdkNOSmR1d0dBNmpXRHJKcEpOTk9BakpleEVlVEE?oc=5",
+      "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+      "https://www.gamesradar.com/games/grand-theft-auto/best-gifts-for-grand-theft-auto-fans-books-clothing-and-controllers-gta-lover-in-your-life/"
+    ],
+    "date": "2026-12-06",
+    "status": "published",
+    "hash": "80591b53f22c84c77000f8b324f669ccd3969efadcd41b8cddbc3ee79225a55b"
+  },
+  {
     "slug": "report-gta-6-online-police-dispatch-leak-reported-by-gamerant",
     "title": "Report: GTA 6 Online Police Dispatch Leak Reported by GameRant",
     "sourceUrl": "https://gamerant.com/gta-6-online-leak-police-dispatch-callouts/",
@@ -5654,16 +5668,5 @@
     "date": "2026-09-29",
     "status": "published",
     "hash": "c7e6650982666c9915f182f441afddacbeaa580a2306c85fda54d0193732c365"
-  },
-  {
-    "slug": "gta-6-collaborations-teased-by-travis-scott-future-keith-richards-report",
-    "title": "GTA 6 Collaborations Teased by Travis Scott, Future, Keith Richards - Report",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWXlRWUhuLWRPZVd1T2VyUmlTeXNLRUc4WGtfaHhFZ3JCbDFNS0x1ZlFyLUtxREk3Ui00N3E3dEtGX3cyNE0zZU04bk56akVHN29vRlFiVEs2bWVyeGlaa1ctMzJOMlJRUnMtaEoyWEV3LXI5eVBpMDJDWmdpa1hTY3QxWWdhZzdMWmY1bFpfSEI3Y2FiS2RlUGo1eGh3UEVPYWRHaF9teVViTTBvcGtjMGJtNU9hN0pCUnlKam5GckFXQzlwR2pnT1JvdE15b1M5OS04?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "sourceUrls": [
-      "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWXlRWUhuLWRPZVd1T2VyUmlTeXNLRUc4WGtfaHhFZ3JCbDFNS0x1ZlFyLUtxREk3Ui00N3E3dEtGX3cyNE0zZU04bk56akVHN29vRlFiVEs2bWVyeGlaa1ctMzJOMlJRUnMtaEoyWEV3LXI5eVBpMDJDWmdpa1hTY3QxWWdhZzdMWmY1bFpfSEI3Y2FiS2RlUGo1eGh3UEVPYWRHaF9teVViTTBvcGtjMGJtNU9hN0pCUnlKam5GckFXQzlwR2pnT1JvdE15b1M5OS04?oc=5"
-    ],
-    "date": "2026-09-29",
-    "status": "published",
-    "hash": "9f498e727c7646dfc496fe747475c9dcb36ffe6ff1180c562205db51c57636d5"
   }
 ]
