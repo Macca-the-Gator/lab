@@ -1,5 +1,72 @@
 [
   {
+    "skip": false,
+    "title": "Report: GTA 6 Enterable Buildings: How to Identify Them on the Map",
+    "description": "GamesRadar reports GTA 6 has over 1,000 enterable buildings and explains how players can identify them on the map for hidden loot.",
+    "seoTitle": "GTA 6 Enterable Buildings: Identify Them on the Map",
+    "seoDescription": "GamesRadar reports GTA 6 has over 1,000 enterable buildings and explains how players can identify which ones to enter on the map for hidden loot.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "enterable buildings",
+      "hidden loot",
+      "GamesRadar",
+      "guide"
+    ],
+    "featured": true,
+    "youtubeTitle": "GTA 6 Has Over 1,000 Enterable Buildings: GamesRadar Map Guide",
+    "socialHook": "GamesRadar says GTA 6 has over 1,000 enterable buildings and explains how to spot them on the map.",
+    "instagramCaptionLead": "GamesRadar reports GTA 6 includes over 1,000 enterable buildings and outlines how to identify them on the map for hidden loot.",
+    "sections": [
+      {
+        "heading": "What GamesRadar Reported",
+        "paragraphs": [
+          "GamesRadar published a GTA 6 guide on December 4, 2026, reporting that the game contains more than 1,000 enterable buildings. According to GamesRadar, the article is designed to help players identify which buildings can be entered, particularly when they are looking for hidden loot and other optional discoveries. The supplied summary says the guide explains how to recognize these locations on the map, but it does not provide a full list of buildings or repeat every instruction from the original article."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "What Remains Unknown",
+        "paragraphs": [
+          "Because the available GamesRadar summary is brief, the exact visual cues, map icons, or step-by-step method used to identify enterable buildings are not detailed in this brief. GamesRadar remains the named source for that guidance, and readers should consult the original article for the complete instructions. No separate Rockstar Games or Take-Two announcement is included in the supplied material, so this post does not present the guide as official confirmation from Rockstar. It also does not invent specific loot locations, building names, or map markers beyond what GamesRadar reported."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://cdn.mos.cms.futurecdn.net/sL36UoASopsJpnh9PhTpsZ-2560-80.jpg",
+    "thumbnailAlt": "GTA 6 enterable buildings guide from GamesRadar",
+    "inlineImages": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/sL36UoASopsJpnh9PhTpsZ-2560-80.jpg",
+        "alt": "GTA 6 enterable buildings guide from GamesRadar",
+        "caption": "GamesRadar’s GTA 6 enterable buildings guide.",
+        "sourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "How to tell which GTA 6 buildings you can enter for hidden loot and more",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
+        "publisher": "www.gamesradar.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T17:11:45.582Z",
+    "slug": "report-gta-6-enterable-buildings-how-to-identify-them-on-the-map",
+    "sourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-6-enterable-buildings-how-to-identify-them-on-the-map.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-6-enterable-buildings-how-to-identify-them-on-the-map-discover.jpg"
+  },
+  {
     "title": "Report: Video Games Chronicle Publishes Comprehensive GTA 6 Walkthrough Hub",
     "description": "Video Games Chronicle has launched an evolving guide hub for Grand Theft Auto 6, offering mission walkthroughs, side quest details, and collectible locations updated regularly as players explore Leonida.",
     "seoTitle": "GTA 6 Walkthrough Hub: Complete Mission & Side Quest Guide | VGC",
