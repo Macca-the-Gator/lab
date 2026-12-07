@@ -202442,6 +202442,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-12-07",
+          "collectedAt": "2026-12-07T09:00:10.230692+00:00",
+          "actualAgeHours": 1140.3,
+          "dataPeriod": {
+            "startDate": "2026-10-20",
+            "endDate": "2026-12-07",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 7,
+            "engagedViews": 2,
+            "averageViewDuration": 7,
+            "averageViewPercentage": 46.03,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -417011,6 +417032,24 @@
       "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-power-play-walkthrough-how-to-earn-40-000/",
       "youtubeUrl": "https://www.youtube.com/watch?v=zIhzQpJ2lwI",
       "publishedAt": "2026-12-06T23:28:03.531731+00:00",
+      "samples": [],
+      "daily": [],
+      "retentionSnapshots": []
+    },
+    "31grvVH8emg": {
+      "slug": "report-gta-6-power-play-walkthrough-how-to-earn-40-000",
+      "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-power-play-walkthrough-how-to-earn-40-000/",
+      "youtubeUrl": "https://www.youtube.com/watch?v=31grvVH8emg",
+      "publishedAt": "2026-12-07T04:44:48.731954+00:00",
+      "samples": [],
+      "daily": [],
+      "retentionSnapshots": []
+    },
+    "juMIGtw74-w": {
+      "slug": "report-gta-6-fully-catered-walkthrough-steal-the-airport-caterin",
+      "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-fully-catered-walkthrough-steal-the-airport-caterin/",
+      "youtubeUrl": "https://www.youtube.com/watch?v=juMIGtw74-w",
+      "publishedAt": "2026-12-07T08:21:48.512126+00:00",
       "samples": [],
       "daily": [],
       "retentionSnapshots": []
