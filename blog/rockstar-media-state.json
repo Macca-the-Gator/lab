@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "gta-month-56-all-rewards-for-november-2026",
     "report-gta-6-early-access-via-new-zealand-region-swap-on-ps5-xbo",
     "new-gta6-screenshots-compare-real-life-cars-to-in-game-vehicles",
     "gta-6-box-copies-begin-arriving-early-with-online-feature-and-ne",
@@ -60,10 +59,10 @@
     "report-gta-6-sahara-delivery-driver-secret-mission-walkthrough",
     "report-gta-6-online-police-dispatch-leak-reported-by-gamerant",
     "report-gta-6-enterable-buildings-how-to-identify-them-on-the-map",
-    "report-gta-6-power-play-walkthrough-how-to-earn-40-000"
+    "report-gta-6-power-play-walkthrough-how-to-earn-40-000",
+    "report-gta-6-starting-from-zero-walkthrough"
   ],
   "clipHistory": [
-    "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Jason_Duval_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
-    "GTAVI_Official_Cover_Art_Landscape.mp4"
+    "GTAVI_Official_Cover_Art_Landscape.mp4",
+    "DreQuan_Priest_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:gta-month-56-all-rewards-for-november-2026:boobie-ike-video-clip",
-      "articleSlug": "gta-month-56-all-rewards-for-november-2026",
-      "clip": "Boobie_Ike_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-05T22:21:18.684851+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-early-access-via-new-zealand-region-swap-on-ps5-xbo:brian-heder-video-clip",
       "articleSlug": "report-gta-6-early-access-via-new-zealand-region-swap-on-ps5-xbo",
@@ -520,6 +513,13 @@
       "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-07T04:45:33.989773+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-6-starting-from-zero-walkthrough:drequan-priest-video-clip",
+      "articleSlug": "report-gta-6-starting-from-zero-walkthrough",
+      "clip": "DreQuan_Priest_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-08T05:30:52.217049+00:00"
     }
   ]
 }

@@ -2870,5 +2870,18 @@
     "uploadMode": "github-release",
     "socialScore": 52,
     "publishedAt": "2026-12-07T22:03:26.501Z"
+  },
+  "rockstar-media://rockstar-media:report-gta-6-starting-from-zero-walkthrough:drequan-priest-video-clip": {
+    "contentType": "rockstar-media",
+    "publicationKey": "rockstar-media:report-gta-6-starting-from-zero-walkthrough:drequan-priest-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-starting-from-zero-walkthrough/",
+    "mediaId": "18114935654363920",
+    "permalink": "https://www.instagram.com/reel/DgrQcfPD8aD/",
+    "mediaType": "REELS",
+    "mediaAudioType": "MUSIC",
+    "musicVerified": true,
+    "musicTitle": "Trappy Tuesday",
+    "uploadMode": "github-release",
+    "publishedAt": "2026-12-08T05:30:50.572964+00:00"
   }
 }

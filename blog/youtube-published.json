@@ -2437,5 +2437,16 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=H_je6HES-y0",
     "socialScore": 52,
     "publishedAt": "2026-12-07T22:03:33.298356+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-gta-6-starting-from-zero-walkthrough",
+    "publicationKey": "rockstar-media:report-gta-6-starting-from-zero-walkthrough:drequan-priest-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-starting-from-zero-walkthrough/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "DreQuan_Priest_Video_Clip.mp4",
+    "youtubeVideoId": "rh6RLqxTYY0",
+    "youtubeUrl": "https://www.youtube.com/watch?v=rh6RLqxTYY0",
+    "publishedAt": "2026-12-08T05:29:24.291842+00:00"
   }
 ]
