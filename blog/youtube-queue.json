@@ -1,0 +1,46 @@
+[
+  {
+    "slug": "report-gta-6-title-update-930-087-001-fixes-mission-breaking-bug",
+    "publicationKey": "report-gta-6-title-update-930-087-001-fixes-mission-breaking-bug",
+    "forceRepublish": false,
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-title-update-930-087-001-fixes-mission-breaking-bug/",
+    "sourceUrl": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
+    "title": "Report: GTA 6 Title Update 930.087.001 Fixes Mission-Breaking Bugs and Visual Glitches",
+    "description": "GameSpot reports that Rockstar Games has released a new GTA 6 patch addressing multiple mission progression issues, including crashes in Fully Catered, objective problems in Power Play, and missing explosive bags in The Cartel Heist, alongside general fixes for heat haze rendering, player model visi",
+    "youtubeTitle": "GTA 6 Update 930.087.001 Fixes Mission Bugs and Visual Glitches",
+    "socialHook": "Rockstar releases GTA 6 Title Update 930.087.001 fixing mission crashes, missing items, and visual bugs.",
+    "sections": [
+      {
+        "heading": "Mission-Specific Fixes",
+        "paragraphs": [
+          "GameSpot reports that Title Update 930.087.001 resolves several mission progression blockers. The Fully Catered mission no longer appears twice in the mission list and no longer crashes upon completion. In Power Play, players can now photograph objective items and flip the whiteboard as intended. The Cartel Heist in Chapter 3 has been corrected so explosive bags remain in the van after a player death during the mission."
+        ]
+      },
+      {
+        "heading": "General Improvements and Visual Fixes",
+        "paragraphs": [
+          "The patch also addresses broader technical issues. Autosave functionality has been improved, heat haze effects now render correctly, and player models no longer appear merged or invisible. Additional fixes prevent the player from becoming stuck in Joey’s Mod Shop, clipping through the map while using the in‑game phone, and correct Wanted level application. Store page tile links, LOD pops, and in‑game text across supported languages have also been corrected."
+        ]
+      }
+    ],
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Patch Notes",
+      "Update",
+      "Bug Fixes"
+    ],
+    "thumbnail": "",
+    "thumbnailAlt": "Report: GTA 6 Title Update 930.087.001 Fixes Mission-Breaking Bugs and Visual Glitches",
+    "inlineImages": [],
+    "sources": [
+      {
+        "title": "GTA 6&#8217;s New Update Fixes Several Mission-Breaking Bugs And Other Issues",
+        "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
+        "publisher": "www.gamespot.com"
+      }
+    ],
+    "socialScore": 80,
+    "queuedAt": "2026-12-08T20:29:17.346Z"
+  }
+]
