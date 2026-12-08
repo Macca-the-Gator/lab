@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-6-early-access-via-new-zealand-region-swap-on-ps5-xbo",
     "new-gta6-screenshots-compare-real-life-cars-to-in-game-vehicles",
     "gta-6-box-copies-begin-arriving-early-with-online-feature-and-ne",
     "report-take-two-forecasts-20-growth-from-gta-vi",
@@ -60,10 +59,10 @@
     "report-gta-6-online-police-dispatch-leak-reported-by-gamerant",
     "report-gta-6-enterable-buildings-how-to-identify-them-on-the-map",
     "report-gta-6-power-play-walkthrough-how-to-earn-40-000",
-    "report-gta-6-starting-from-zero-walkthrough"
+    "report-gta-6-starting-from-zero-walkthrough",
+    "report-gta-6-operation-savage-glory-walkthrough-details-bridge-c"
   ],
   "clipHistory": [
-    "Jason_Duval_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
-    "DreQuan_Priest_Video_Clip.mp4"
+    "DreQuan_Priest_Video_Clip.mp4",
+    "Jason_Duval_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-6-early-access-via-new-zealand-region-swap-on-ps5-xbo:brian-heder-video-clip",
-      "articleSlug": "report-gta-6-early-access-via-new-zealand-region-swap-on-ps5-xbo",
-      "clip": "Brian_Heder_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-06T21:50:02.436737+00:00"
-    },
     {
       "publicationKey": "rockstar-media:new-gta6-screenshots-compare-real-life-cars-to-in-game-vehicles:drequan-priest-video-clip",
       "articleSlug": "new-gta6-screenshots-compare-real-life-cars-to-in-game-vehicles",
@@ -520,6 +513,13 @@
       "clip": "DreQuan_Priest_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-08T05:30:52.217049+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-6-operation-savage-glory-walkthrough-details-bridge-c:jason-duval-video-clip",
+      "articleSlug": "report-gta-6-operation-savage-glory-walkthrough-details-bridge-c",
+      "clip": "Jason_Duval_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-08T08:41:40.777510+00:00"
     }
   ]
 }
