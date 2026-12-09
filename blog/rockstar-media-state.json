@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "new-gta6-screenshots-compare-real-life-cars-to-in-game-vehicles",
     "gta-6-box-copies-begin-arriving-early-with-online-feature-and-ne",
     "report-take-two-forecasts-20-growth-from-gta-vi",
     "gta-6-file-sizes-differ-across-xbox-and-playstation-regional-var",
@@ -60,10 +59,10 @@
     "report-gta-6-enterable-buildings-how-to-identify-them-on-the-map",
     "report-gta-6-power-play-walkthrough-how-to-earn-40-000",
     "report-gta-6-starting-from-zero-walkthrough",
-    "report-gta-6-operation-savage-glory-walkthrough-details-bridge-c"
+    "report-gta-6-operation-savage-glory-walkthrough-details-bridge-c",
+    "report-gta-6-title-update-930-087-001-fixes-mission-breaking-bug"
   ],
   "clipHistory": [
-    "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Cal_Hampton_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
-    "Jason_Duval_Video_Clip.mp4"
+    "Jason_Duval_Video_Clip.mp4",
+    "Boobie_Ike_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:new-gta6-screenshots-compare-real-life-cars-to-in-game-vehicles:drequan-priest-video-clip",
-      "articleSlug": "new-gta6-screenshots-compare-real-life-cars-to-in-game-vehicles",
-      "clip": "DreQuan_Priest_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-07T03:19:30.871492+00:00"
-    },
     {
       "publicationKey": "rockstar-media:gta-6-box-copies-begin-arriving-early-with-online-feature-and-ne:gtavi-official-cover-art-landscape",
       "articleSlug": "gta-6-box-copies-begin-arriving-early-with-online-feature-and-ne",
@@ -520,6 +513,13 @@
       "clip": "Jason_Duval_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-08T08:41:40.777510+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-6-title-update-930-087-001-fixes-mission-breaking-bug:boobie-ike-video-clip",
+      "articleSlug": "report-gta-6-title-update-930-087-001-fixes-mission-breaking-bug",
+      "clip": "Boobie_Ike_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-09T02:13:03.149631+00:00"
     }
   ]
 }
