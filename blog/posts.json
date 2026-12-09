@@ -1,6 +1,81 @@
 [
   {
     "skip": false,
+    "title": "Report: GTA 6: Pfister Growler Vehicle Location Guide – Free Sports Car in Vice City Southside",
+    "description": "VideoGamesChronicle details where to find the Pfister Growler for free in Grand Theft Auto 6, including a Southside dealership spawn and a Chapter 3 garage unlock.",
+    "seoTitle": "GTA 6 Pfister Growler Location: Free Sports Car in Vice City Sou",
+    "seoDescription": "VGC guide reveals where to find Pfister Growler for free in GTA 6: Southside dealership and Chapter 3 garage. Includes Key Cloner usage.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Pfister Growler",
+      "Vehicle Location",
+      "Vice City",
+      "Randy's Wish List",
+      "Guide"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA 6 Pfister Growler Location: Free Sports Car in Southside Vice City",
+    "socialHook": "VGC shows where to grab a free Pfister Growler in GTA 6 at a Southside Vice City dealership.",
+    "instagramCaptionLead": "Find the Pfister Growler in GTA 6: free at Southside dealership or Chapter 3 garage. #GTA6 #ViceCity",
+    "sections": [
+      {
+        "heading": "Pfister Growler Spawns at Southside Used Car Dealership",
+        "paragraphs": [
+          "According to VideoGamesChronicle, players can find two used Pfister Growlers parked in front of a used car dealership across from the Ron Stop’N’Snack gas station in the Southside district of Vice City. The dealership sits at the northern point of Southside, making the sports cars easily accessible once players have the Key Cloner obtained from Randy during an early mission. VGC notes that the vehicles are available for the taking and can be sold to Randy or kept for personal use."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Free Pfister Growler Unlocked from Chapter 3 Onwards",
+        "paragraphs": [
+          "VGC reports that a free Pfister Growler becomes available along with a unique garage starting from Chapter 3 of the main story. The guide directs players to the laptop password guide and Auntie’s Place location guide for the exact steps to claim this vehicle without cost. This method provides a guaranteed Growler for the player's collection without needing to locate the dealership spawns."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "Key Cloner and Randy’s Wish List Integration",
+        "paragraphs": [
+          "The Key Cloner, received from Randy in an early mission, allows players to instantly enter the parked Growlers at the Southside dealership without triggering alarms. VGC explains that the Pfister Growler appears on Randy’s Wish List, meaning delivering the vehicle to him yields a payout. The guide also links to a complete walkthrough hub for beginner tips, navigation explanations, and GTA 6 cheats."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://www.videogameschronicle.com/files/2026/11/GTA-6-All-Randys-Wish-List-car-locations-14.jpg",
+    "thumbnailAlt": "Pfister Growler parked at a used car dealership in Vice City Southside",
+    "inlineImages": [
+      {
+        "url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-All-Randys-Wish-List-car-locations-14.jpg",
+        "alt": "Pfister Growler parked at a used car dealership in Vice City Southside",
+        "caption": "The Pfister Growler as shown in VideoGamesChronicle's guide to Randy's Wish List vehicles.",
+        "sourceUrl": "https://www.videogameschronicle.com/guide/gta-6-pfister-growler-vehicle-location/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GTA 6: Pfister Growler vehicle location",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-pfister-growler-vehicle-location/",
+        "publisher": "www.videogameschronicle.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T05:49:56.312Z",
+    "slug": "report-gta-6-pfister-growler-vehicle-location-guide-free-sports",
+    "sourceUrl": "https://www.videogameschronicle.com/guide/gta-6-pfister-growler-vehicle-location/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-6-pfister-growler-vehicle-location-guide-free-sports.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-6-pfister-growler-vehicle-location-guide-free-sports-discover.jpg"
+  },
+  {
+    "skip": false,
     "title": "Report: GTA 6 Title Update 930.087.001 Fixes Mission-Breaking Bugs and Visual Glitches",
     "description": "GameSpot reports that Rockstar Games has released a new GTA 6 patch addressing multiple mission progression issues, including crashes in Fully Catered, objective problems in Power Play, and missing explosive bags in The Cartel Heist, alongside general fixes for heat haze rendering, player model visi",
     "seoTitle": "GTA 6 Update 930.087.001 Patch Notes: Mission Fixes, Bug Resolut",
