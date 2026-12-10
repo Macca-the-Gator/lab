@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "gta-6-file-sizes-differ-across-xbox-and-playstation-regional-var",
     "gta-6-pop-up-store-opens-in-london-selling-exclusive-merch",
     "rockstar-confirms-ongoing-gta-online-support-after-gta-6-launch",
     "rockstar-games-launcher-adds-revamped-chat-overlay-with-discord",
@@ -60,10 +59,10 @@
     "report-gta-6-operation-savage-glory-walkthrough-details-bridge-c",
     "report-gta-6-title-update-930-087-001-fixes-mission-breaking-bug",
     "report-gta-6-pfister-growler-vehicle-location-guide-free-sports",
-    "report-gta-6-fully-catered-walkthrough-steal-the-airport-caterin"
+    "report-gta-6-fully-catered-walkthrough-steal-the-airport-caterin",
+    "report-video-games-chronicle-publishes-comprehensive-gta-6-walkt"
   ],
   "clipHistory": [
-    "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Jason_Duval_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
-    "Cal_Hampton_Video_Clip.mp4"
+    "Cal_Hampton_Video_Clip.mp4",
+    "DreQuan_Priest_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:gta-6-file-sizes-differ-across-xbox-and-playstation-regional-var:boobie-ike-video-clip",
-      "articleSlug": "gta-6-file-sizes-differ-across-xbox-and-playstation-regional-var",
-      "clip": "Boobie_Ike_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-08T20:50:21.353941+00:00"
-    },
     {
       "publicationKey": "rockstar-media:gta-6-pop-up-store-opens-in-london-selling-exclusive-merch:brian-heder-video-clip",
       "articleSlug": "gta-6-pop-up-store-opens-in-london-selling-exclusive-merch",
@@ -520,6 +513,13 @@
       "clip": "Cal_Hampton_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-10T06:30:17.070278+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-video-games-chronicle-publishes-comprehensive-gta-6-walkt:drequan-priest-video-clip",
+      "articleSlug": "report-video-games-chronicle-publishes-comprehensive-gta-6-walkt",
+      "clip": "DreQuan_Priest_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-10T11:40:42.209438+00:00"
     }
   ]
 }
