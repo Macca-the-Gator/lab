@@ -1,5 +1,74 @@
 [
   {
+    "title": "Report: Infinite Plane Glitch Reported in GTA VI's Kelly County",
+    "description": "RockstarINTEL reports that Can Torcu encountered a seemingly endless stream of Lapwing Streamer 216-C aircraft emerging from underground in northern Kelly County in GTA VI.",
+    "seoTitle": "GTA VI Infinite Plane Glitch Reported in Kelly County",
+    "seoDescription": "RockstarINTEL reports an infinite plane glitch in GTA VI's Kelly County, with Lapwing Streamer 216-C aircraft emerging endlessly from underground.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "RockstarINTEL",
+      "Kelly County",
+      "Lapwing Streamer 216-C",
+      "glitch",
+      "planes"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA VI Infinite Plane Glitch Reported Spawning Planes in Kelly County",
+    "socialHook": "RockstarINTEL reports planes are endlessly emerging from underground in a GTA VI glitch in Kelly County.",
+    "instagramCaptionLead": "RockstarINTEL reports a GTA VI glitch spawning Lapwing Streamer 216-C planes endlessly from underground in northern Kelly County.",
+    "sections": [
+      {
+        "heading": "Planes Emerging From Underground in Kelly County",
+        "paragraphs": [
+          "RockstarINTEL reports a strange GTA VI glitch in Leonida, where planes endlessly emerge from beneath the ground and fly into the sky. According to the publication, the discovery happened when RockstarINTEL's Can Torcu was driving through Kelly County and heard an unusual noise nearby.",
+          "Torcu initially thought he had found another random encounter, RockstarINTEL says, but the source of the sound was a seemingly endless stream of planes emerging from underground one after another. The publication says some aircraft flew at normal speed into the sky, while others exploded before getting out completely."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Location, Aircraft Model and Unknowns",
+        "paragraphs": [
+          "According to RockstarINTEL, the aircraft appear to be Lapwing Streamer 216-C models, although Kelly County is not listed among the known spawn locations for that aircraft. The publication places the sighting in the hilly area east of the airstrip in northern Kelly County.",
+          "RockstarINTEL says Torcu recorded the encounter and uploaded the footage to YouTube, then approached the planes, but one exploded nearby and killed him, ending the video abruptly. The publication says it has not yet found other players reporting the same issue, and no official Rockstar announcement is described in its report."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/12/IMG_7352.JPG.jpeg",
+    "thumbnailAlt": "Reported infinite plane glitch in GTA VI showing aircraft emerging from underground in Kelly County",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/12/IMG_7352.JPG.jpeg",
+        "alt": "Reported infinite plane glitch in GTA VI showing aircraft emerging from underground in Kelly County",
+        "caption": "Image published by RockstarINTEL with its report of aircraft emerging from underground in northern Kelly County in GTA VI.",
+        "sourceUrl": "https://rockstarintel.com/we-discovered-an-infinite-plane-glitch-in-gta-vi/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "We Discovered an Infinite Plane Glitch In GTA VI",
+        "url": "https://rockstarintel.com/we-discovered-an-infinite-plane-glitch-in-gta-vi/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-11",
+    "publishedAt": "2026-12-11T03:30:52.722Z",
+    "slug": "report-infinite-plane-glitch-reported-in-gta-vi-s-kelly-county",
+    "sourceUrl": "https://rockstarintel.com/we-discovered-an-infinite-plane-glitch-in-gta-vi/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-infinite-plane-glitch-reported-in-gta-vi-s-kelly-county.jpg",
+    "discoverImage": "/blog/assets/covers/report-infinite-plane-glitch-reported-in-gta-vi-s-kelly-county-discover.jpg"
+  },
+  {
     "skip": false,
     "title": "Report: GTA 6: Pfister Growler Vehicle Location Guide – Free Sports Car in Vice City Southside",
     "description": "VideoGamesChronicle details where to find the Pfister Growler for free in Grand Theft Auto 6, including a Southside dealership spawn and a Chapter 3 garage unlock.",
