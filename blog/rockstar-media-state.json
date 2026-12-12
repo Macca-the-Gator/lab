@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "rockstar-games-launcher-adds-revamped-chat-overlay-with-discord",
     "gta-6-ps5-physical-boxes-have-hit-the-wild-a-harbinger-of-our-di",
     "rockstar-games-confirms-new-gta-vi-footage-shared-by-miami-socia",
     "gta-online-event-week-last-one-before-gta-6-nov-12-18",
@@ -60,10 +59,10 @@
     "report-gta-6-fully-catered-walkthrough-steal-the-airport-caterin",
     "report-video-games-chronicle-publishes-comprehensive-gta-6-walkt",
     "report-infinite-plane-glitch-reported-in-gta-vi-s-kelly-county",
-    "report-gamespot-details-gta-6-furry-rescue-mission-featuring-cha"
+    "report-gamespot-details-gta-6-furry-rescue-mission-featuring-cha",
+    "report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the"
   ],
   "clipHistory": [
-    "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
@@ -98,16 +97,10 @@
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
-    "Boobie_Ike_Video_Clip.mp4"
+    "Boobie_Ike_Video_Clip.mp4",
+    "Brian_Heder_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:rockstar-games-launcher-adds-revamped-chat-overlay-with-discord:gtavi-official-cover-art-landscape",
-      "articleSlug": "rockstar-games-launcher-adds-revamped-chat-overlay-with-discord",
-      "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-10T22:02:39.939125+00:00"
-    },
     {
       "publicationKey": "rockstar-media:gta-6-ps5-physical-boxes-have-hit-the-wild-a-harbinger-of-our-di:cal-hampton-video-clip",
       "articleSlug": "gta-6-ps5-physical-boxes-have-hit-the-wild-a-harbinger-of-our-di",
@@ -520,6 +513,13 @@
       "clip": "Boobie_Ike_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-11T12:26:00.682728+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the:brian-heder-video-clip",
+      "articleSlug": "report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the",
+      "clip": "Brian_Heder_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-12T08:29:52.395136+00:00"
     }
   ]
 }
