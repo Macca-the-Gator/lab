@@ -1,5 +1,80 @@
 [
   {
+    "title": "Report: GTA VI Players Discover Hidden Message in Radio Song",
+    "description": "RockstarINTEL reports GTA VI players isolated a distorted voice hidden in Michael Bibi's Rhythm of the Night, mentioning marshes, a burning lighthouse and a city under grass, with no confirmed destination yet.",
+    "seoTitle": "GTA VI Hidden Radio Message in Rhythm of the Night Found",
+    "seoDescription": "RockstarINTEL reports GTA VI players found a distorted hidden voice in Michael Bibi's Rhythm of the Night on CircoLoco Records Radio.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Hidden Message",
+      "CircoLoco Records Radio",
+      "Leonida",
+      "Easter Eggs"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA VI Hidden Radio Message Found in Rhythm of the Night",
+    "socialHook": "GTA VI players found a hidden distorted voice buried under a CircoLoco Records Radio song.",
+    "instagramCaptionLead": "Players isolated a distorted voice in Michael Bibi's Rhythm of the Night that mentions marshes, a burning lighthouse and a city under grass.",
+    "sections": [
+      {
+        "heading": "Hidden Voice Found in CircoLoco Records Radio",
+        "paragraphs": [
+          "RockstarINTEL reports that GTA VI players discovered a hidden message in Michael Bibi's 'Rhythm of the Night' on CircoLoco Records Radio. The publisher says the voice is not part of the regular vocals, but a distorted voice heard underneath the music that players have isolated to understand what it says."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Directions Mention Marshes, Lighthouse and City Under Grass",
+        "paragraphs": [
+          "According to IGN, as reported by RockstarINTEL, the message contains several strange directions. It tells players to drive beyond the marshes, past broken signs and towards the edge of the map, and mentions a road that should not exist and a town that players should not be able to see. It also refers to a lighthouse burning far from the shore that appears only briefly, and describes a mysterious place as a 'city under grass', while mentioning a mission and a map marker.",
+          "RockstarINTEL says these details have led players to search different parts of Leonida, including looking at the Grassrivers marshlands as a possible location. However, the publisher stresses there is still no confirmed connection between those places and the hidden message, so this remains an unconfirmed player discovery rather than an official Rockstar announcement."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "Search Continues Without Confirmation",
+        "paragraphs": [
+          "RockstarINTEL notes that a clip was shared by GTAClipperLive, and IGN's Cade Onder also investigated the discovery and tried to follow its clues. Despite spending over 100 hours in GTA VI, Onder had not encountered a location where the radio signal completely disappeared, leaving the meaning of the message and any supposed destination still unverified."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/12/IMG_7292.JPG.jpeg",
+    "thumbnailAlt": "GTA VI hidden radio message discovery reported by RockstarINTEL",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/12/IMG_7292.JPG.jpeg",
+        "alt": "GTA VI hidden radio message discovery reported by RockstarINTEL",
+        "caption": "Image from RockstarINTEL's report on the GTA VI hidden radio message discovery.",
+        "sourceUrl": "https://rockstarintel.com/gta-vi-players-discover-a-hidden-message-in-a-radio-song-but-what-does-it-mean/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GTA VI Players Discover a Hidden Message in a Radio Song, But What Does It Mean?",
+        "url": "https://rockstarintel.com/gta-vi-players-discover-a-hidden-message-in-a-radio-song-but-what-does-it-mean/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T11:08:43.505Z",
+    "slug": "report-gta-vi-players-discover-hidden-message-in-radio-song",
+    "sourceUrl": "https://rockstarintel.com/gta-vi-players-discover-a-hidden-message-in-a-radio-song-but-what-does-it-mean/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-vi-players-discover-hidden-message-in-radio-song.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-vi-players-discover-hidden-message-in-radio-song-discover.jpg"
+  },
+  {
     "title": "Report: Infinite Plane Glitch Reported in GTA VI's Kelly County",
     "description": "RockstarINTEL reports that Can Torcu encountered a seemingly endless stream of Lapwing Streamer 216-C aircraft emerging from underground in northern Kelly County in GTA VI.",
     "seoTitle": "GTA VI Infinite Plane Glitch Reported in Kelly County",
