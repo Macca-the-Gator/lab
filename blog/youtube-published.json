@@ -2581,5 +2581,16 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=L3TRWtM8Jgs",
     "socialScore": 90,
     "publishedAt": "2026-12-12T11:13:15.709911+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-gta-vi-players-discover-hidden-message-in-radio-song",
+    "publicationKey": "rockstar-media:report-gta-vi-players-discover-hidden-message-in-radio-song:cal-hampton-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-vi-players-discover-hidden-message-in-radio-song/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "Cal_Hampton_Video_Clip.mp4",
+    "youtubeVideoId": "dpc20Mr177w",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dpc20Mr177w",
+    "publishedAt": "2026-12-12T12:33:04.246984+00:00"
   }
 ]
