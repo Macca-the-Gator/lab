@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "rockstar-games-confirms-new-gta-vi-footage-shared-by-miami-socia",
     "gta-online-event-week-last-one-before-gta-6-nov-12-18",
     "report-gta-6-map-leaks-via-collector-s-box-sold-early-at-selfrid",
     "report-guardian-interview-reveals-new-gta-6-gameplay-details-fro",
@@ -60,10 +59,10 @@
     "report-infinite-plane-glitch-reported-in-gta-vi-s-kelly-county",
     "report-gamespot-details-gta-6-furry-rescue-mission-featuring-cha",
     "report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the",
-    "report-gta-vi-players-discover-hidden-message-in-radio-song"
+    "report-gta-vi-players-discover-hidden-message-in-radio-song",
+    "report-gta-6-secret-anime-car-declasse-akane-ign-india-report"
   ],
   "clipHistory": [
-    "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
-    "Cal_Hampton_Video_Clip.mp4"
+    "Cal_Hampton_Video_Clip.mp4",
+    "DreQuan_Priest_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:rockstar-games-confirms-new-gta-vi-footage-shared-by-miami-socia:boobie-ike-video-clip",
-      "articleSlug": "rockstar-games-confirms-new-gta-vi-footage-shared-by-miami-socia",
-      "clip": "Boobie_Ike_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-11T23:08:07.861490+00:00"
-    },
     {
       "publicationKey": "rockstar-media:gta-online-event-week-last-one-before-gta-6-nov-12-18:brian-heder-video-clip",
       "articleSlug": "gta-online-event-week-last-one-before-gta-6-nov-12-18",
@@ -520,6 +513,13 @@
       "clip": "Cal_Hampton_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-12T12:33:55.922090+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-6-secret-anime-car-declasse-akane-ign-india-report:drequan-priest-video-clip",
+      "articleSlug": "report-gta-6-secret-anime-car-declasse-akane-ign-india-report",
+      "clip": "DreQuan_Priest_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-13T06:41:34.343857+00:00"
     }
   ]
 }
