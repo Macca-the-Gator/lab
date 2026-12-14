@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-6-map-leaks-via-collector-s-box-sold-early-at-selfrid",
     "report-guardian-interview-reveals-new-gta-6-gameplay-details-fro",
     "gta-6-developers-to-vote-on-union-recognition",
     "report-gta-6-physical-copies-in-pegi-regions-vulnerable-to-flash",
@@ -60,10 +59,10 @@
     "report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the",
     "report-gta-vi-players-discover-hidden-message-in-radio-song",
     "report-gta-6-secret-anime-car-declasse-akane-ign-india-report",
-    "report-gta-6-all-45-magazine-locations-for-hairstyles-makeup-and"
+    "report-gta-6-all-45-magazine-locations-for-hairstyles-makeup-and",
+    "report-gta-6-paranormal-hidden-and-secret-missions-in-vgc-guide"
   ],
   "clipHistory": [
-    "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
-    "GTAVI_Official_Cover_Art_Landscape.mp4"
+    "GTAVI_Official_Cover_Art_Landscape.mp4",
+    "Boobie_Ike_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-6-map-leaks-via-collector-s-box-sold-early-at-selfrid:drequan-priest-video-clip",
-      "articleSlug": "report-gta-6-map-leaks-via-collector-s-box-sold-early-at-selfrid",
-      "clip": "DreQuan_Priest_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-12T22:31:00.988270+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-guardian-interview-reveals-new-gta-6-gameplay-details-fro:gtavi-official-cover-art-landscape",
       "articleSlug": "report-guardian-interview-reveals-new-gta-6-gameplay-details-fro",
@@ -520,6 +513,13 @@
       "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-14T06:50:07.618969+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-6-paranormal-hidden-and-secret-missions-in-vgc-guide:boobie-ike-video-clip",
+      "articleSlug": "report-gta-6-paranormal-hidden-and-secret-missions-in-vgc-guide",
+      "clip": "Boobie_Ike_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-14T11:04:34.688584+00:00"
     }
   ]
 }
