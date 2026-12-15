@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-guardian-interview-reveals-new-gta-6-gameplay-details-fro",
     "gta-6-developers-to-vote-on-union-recognition",
     "report-gta-6-physical-copies-in-pegi-regions-vulnerable-to-flash",
     "rockstar-games-pays-about-3-9-million-for-gta-6-miami-marketing",
@@ -60,10 +59,10 @@
     "report-gta-vi-players-discover-hidden-message-in-radio-song",
     "report-gta-6-secret-anime-car-declasse-akane-ign-india-report",
     "report-gta-6-all-45-magazine-locations-for-hairstyles-makeup-and",
-    "report-gta-6-paranormal-hidden-and-secret-missions-in-vgc-guide"
+    "report-gta-6-paranormal-hidden-and-secret-missions-in-vgc-guide",
+    "report-gta-vi-players-discover-underwater-ruins-in-leonida-bay-s"
   ],
   "clipHistory": [
-    "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
@@ -98,16 +97,10 @@
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
-    "Boobie_Ike_Video_Clip.mp4"
+    "Boobie_Ike_Video_Clip.mp4",
+    "Brian_Heder_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-guardian-interview-reveals-new-gta-6-gameplay-details-fro:gtavi-official-cover-art-landscape",
-      "articleSlug": "report-guardian-interview-reveals-new-gta-6-gameplay-details-fro",
-      "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-13T03:42:33.764017+00:00"
-    },
     {
       "publicationKey": "rockstar-media:gta-6-developers-to-vote-on-union-recognition:cal-hampton-video-clip",
       "articleSlug": "gta-6-developers-to-vote-on-union-recognition",
@@ -520,6 +513,13 @@
       "clip": "Boobie_Ike_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-14T11:04:34.688584+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-vi-players-discover-underwater-ruins-in-leonida-bay-s:brian-heder-video-clip",
+      "articleSlug": "report-gta-vi-players-discover-underwater-ruins-in-leonida-bay-s",
+      "clip": "Brian_Heder_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-15T13:05:19.509434+00:00"
     }
   ]
 }
