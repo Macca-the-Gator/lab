@@ -1,5 +1,78 @@
 [
   {
+    "skip": false,
+    "title": "Report: GTA VI Players Report Electric Scooter Glitch Launching Lucia Into the Sky",
+    "description": "RockstarINTEL reports on a GTA VI player discovery where two electric scooters send Lucia flying high into the air, shared by X user TheCassiniGames. The outlet compares it to GTA IV’s Swing Set Glitch but notes it is unverified by Rockstar.",
+    "seoTitle": "GTA VI Electric Scooter Glitch Launches Lucia Into the Sky",
+    "seoDescription": "RockstarINTEL reports a GTA VI player discovery where two electric scooters launch Lucia into the sky in a physics glitch.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "glitch",
+      "Lucia"
+    ],
+    "featured": true,
+    "youtubeTitle": "GTA VI Scooter Glitch Launches Lucia Into the Sky",
+    "socialHook": "A GTA VI player says knocking over two electric scooters can launch Lucia across Leonida.",
+    "instagramCaptionLead": "GTA VI players have uncovered a physics glitch where two electric scooters send Lucia flying high into the sky, according to RockstarINTEL and X user TheCassiniGames.",
+    "sections": [
+      {
+        "heading": "Reported GTA VI Scooter Glitch",
+        "paragraphs": [
+          "RockstarINTEL reports that GTA VI players have discovered a physics glitch involving two electric scooters. According to the publication, X user TheCassiniGames shared a short video showing that knocking one electric scooter over another and then trying to ride the standing one launches Lucia high into the air. The outlet describes it as an unexpected way to explore Leonida. RockstarINTEL presents this as a player-submitted discovery, not an official Rockstar Games announcement."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Comparison to GTA IV",
+        "paragraphs": [
+          "RockstarINTEL compares the discovery to GTA IV’s famous Swing Set Glitch, noting that both involve unexpected physics behavior, though the new glitch works differently. The report frames player experiments like this as part of exploring Rockstar’s open worlds. No connection to any mission or ending is mentioned."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "What Remains Unknown",
+        "paragraphs": [
+          "The report does not say how consistently the scooter glitch triggers, whether it works across all of Leonida, or if Rockstar plans to patch it. RockstarINTEL also does not indicate whether the bug affects anything beyond launching the player character. No official Rockstar or Take-Two statement was cited in the coverage."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/12/lucia-parachute-jump.png",
+    "thumbnailAlt": "Lucia launching into the air during a reported GTA VI electric scooter glitch",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/12/lucia-parachute-jump.png",
+        "alt": "Lucia mid-air in a reported GTA VI scooter physics glitch",
+        "caption": "Image from RockstarINTEL's report on the GTA VI electric scooter glitch discovery.",
+        "sourceUrl": "https://rockstarintel.com/gta-vi-players-discover-a-new-glitch-that-sends-them-flying-across-the-map/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GTA VI Players Discover a New Glitch That Sends Them Flying Across the Map",
+        "url": "https://rockstarintel.com/gta-vi-players-discover-a-new-glitch-that-sends-them-flying-across-the-map/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T01:14:14.478Z",
+    "slug": "report-gta-vi-players-report-electric-scooter-glitch-launching-l",
+    "sourceUrl": "https://rockstarintel.com/gta-vi-players-discover-a-new-glitch-that-sends-them-flying-across-the-map/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-vi-players-report-electric-scooter-glitch-launching-l.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-vi-players-report-electric-scooter-glitch-launching-l-discover.jpg"
+  },
+  {
     "title": "Report: GTA VI Players Discover Underwater Ruins in Leonida Bay, Sparking Atlantis Theories",
     "description": "RockstarINTEL reports that GTA VI players following a hidden radio message have found a sunken city-like structure beneath Leonida Bay. YouTubers Strange Man and MrDalekJD explored the ruins, which include stone slabs, pillars, and a sealed entrance. The in-game WAiNK Curiosities app references an '",
     "seoTitle": "GTA VI Atlantis Discovery: Underwater Ruins Found in Leonida Bay",
