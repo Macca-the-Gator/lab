@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "rockstar-games-pays-about-3-9-million-for-gta-6-miami-marketing",
     "gta-vi-is-still-a-mystery-even-to-grand-theft-auto-s-original-cr",
     "report-gta-vi-album-track-list-reportedly-leaks",
     "report-gta-vi-game-length-leaked-by-reviewer",
@@ -60,10 +59,10 @@
     "report-gta-6-paranormal-hidden-and-secret-missions-in-vgc-guide",
     "report-gta-vi-players-discover-underwater-ruins-in-leonida-bay-s",
     "report-gta-vi-players-report-electric-scooter-glitch-launching-l",
-    "gta-vi-update-adds-2-undocumented-gameplay-tweaks"
+    "gta-vi-update-adds-2-undocumented-gameplay-tweaks",
+    "report-gta-6-skunk-ape-questline-walkthrough-all-effigy-location"
   ],
   "clipHistory": [
-    "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Lucia_Caminos_Video_Clip.mp4",
-    "Cal_Hampton_Video_Clip.mp4"
+    "Cal_Hampton_Video_Clip.mp4",
+    "DreQuan_Priest_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:rockstar-games-pays-about-3-9-million-for-gta-6-miami-marketing:boobie-ike-video-clip",
-      "articleSlug": "rockstar-games-pays-about-3-9-million-for-gta-6-miami-marketing",
-      "clip": "Boobie_Ike_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-14T20:59:48.029949+00:00"
-    },
     {
       "publicationKey": "rockstar-media:gta-vi-is-still-a-mystery-even-to-grand-theft-auto-s-original-cr:brian-heder-video-clip",
       "articleSlug": "gta-vi-is-still-a-mystery-even-to-grand-theft-auto-s-original-cr",
@@ -520,6 +513,13 @@
       "clip": "Cal_Hampton_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-16T10:23:34.814450+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-6-skunk-ape-questline-walkthrough-all-effigy-location:drequan-priest-video-clip",
+      "articleSlug": "report-gta-6-skunk-ape-questline-walkthrough-all-effigy-location",
+      "clip": "DreQuan_Priest_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-16T23:20:03.977705+00:00"
     }
   ]
 }
