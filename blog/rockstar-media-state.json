@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "gta-vi-is-still-a-mystery-even-to-grand-theft-auto-s-original-cr",
     "report-gta-vi-album-track-list-reportedly-leaks",
     "report-gta-vi-game-length-leaked-by-reviewer",
     "gta-6-hacker-arion-kurtaj-pleads-guilty-to-2022-rockstar-breach",
@@ -60,10 +59,10 @@
     "report-gta-vi-players-discover-underwater-ruins-in-leonida-bay-s",
     "report-gta-vi-players-report-electric-scooter-glitch-launching-l",
     "gta-vi-update-adds-2-undocumented-gameplay-tweaks",
-    "report-gta-6-skunk-ape-questline-walkthrough-all-effigy-location"
+    "report-gta-6-skunk-ape-questline-walkthrough-all-effigy-location",
+    "gta-online-christmas-weekly-update-dec-17-22-adds-snow-festive-m"
   ],
   "clipHistory": [
-    "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Brian_Heder_Video_Clip.mp4",
     "Lucia_Caminos_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
-    "DreQuan_Priest_Video_Clip.mp4"
+    "DreQuan_Priest_Video_Clip.mp4",
+    "Boobie_Ike_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:gta-vi-is-still-a-mystery-even-to-grand-theft-auto-s-original-cr:brian-heder-video-clip",
-      "articleSlug": "gta-vi-is-still-a-mystery-even-to-grand-theft-auto-s-original-cr",
-      "clip": "Brian_Heder_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-15T03:12:47.900564+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-vi-album-track-list-reportedly-leaks:drequan-priest-video-clip",
       "articleSlug": "report-gta-vi-album-track-list-reportedly-leaks",
@@ -520,6 +513,13 @@
       "clip": "DreQuan_Priest_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-16T23:20:03.977705+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:gta-online-christmas-weekly-update-dec-17-22-adds-snow-festive-m:boobie-ike-video-clip",
+      "articleSlug": "gta-online-christmas-weekly-update-dec-17-22-adds-snow-festive-m",
+      "clip": "Boobie_Ike_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-17T03:39:32.383875+00:00"
     }
   ]
 }
