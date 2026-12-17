@@ -1,5 +1,72 @@
 [
   {
+    "title": "Report: GTA VI Brings Back Vice City’s Legendary Cuban Hermes",
+    "description": "RockstarINTEL reports a hidden Cuban Hermes vehicle discovered in GTA VI's Leonida, referencing the classic Vice City car and shared by X user La Twitchance.",
+    "seoTitle": "GTA VI Cuban Hermes Vice City Discovery RockstarINTEL",
+    "seoDescription": "RockstarINTEL reveals a hidden Cuban Hermes vehicle discovered in GTA VI's Leonida docks, linking back to Vice City's iconic flame-painted car and player repo",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Cuban Hermes",
+      "Vice City",
+      "Vehicle Discovery",
+      "RockstarINTEL",
+      "Player Find"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA VI Cuban Hermes Hidden in Leonida Docks",
+    "socialHook": "A hidden Cuban Hermes vehicle found in GTA VI's Leonida docks.",
+    "instagramCaptionLead": "Discover the classic Cuban Hermes hidden among shipping containers in GTA VI's Leonida docks, a callback to Vice City.",
+    "sections": [
+      {
+        "heading": "Reported Discovery",
+        "paragraphs": [
+          "RockstarINTEL reports that a hidden Cuban Hermes vehicle was discovered inside a shipping container on Draper Island in GTA VI's Leonida, referencing the classic flame-painted car from Grand Theft Auto: Vice City. The discovery was originally shared by X user La Twitchance, who posted images of the car tucked among cargo containers at the docks near Port Gellhorn. Finding the vehicle requires players to explore the industrial container yard closely, as it is not marked on any in-game map and appears to be an easter egg callback rather than a functional gameplay element."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Official Status & Attribution",
+        "paragraphs": [
+          "The Cuban Hermes discovery is an unconfirmed player find reported by rockstarintel.com and attributed to the X user La Twitchance. Rockstar Games has not officially announced the return of the Cuban Hermes or placed it as a mandatory in-game item. As such, its presence in GTA VI remains a player-reported discovery and not verified by the publisher. Readers should treat this as a rumor/report distinct from official Rockstar announcements and avoid treating it as confirmed content."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/12/CubanHermes-GTAVC-front.png",
+    "thumbnailAlt": "Cuban Hermes vehicle from GTA Vice City",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/12/CubanHermes-GTAVC-front.png",
+        "alt": "Cuban Hermes vehicle from GTA Vice City",
+        "caption": "Cuban Hermes as reported in GTA VI",
+        "sourceUrl": "https://rockstarintel.com/gta-vi-brings-back-vice-citys-legendary-cuban-hermes/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GTA VI Brings Back Vice City&#8217;s Legendary Cuban Hermes",
+        "url": "https://rockstarintel.com/gta-vi-brings-back-vice-citys-legendary-cuban-hermes/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T21:17:30.668Z",
+    "slug": "report-gta-vi-brings-back-vice-city-s-legendary-cuban-hermes",
+    "sourceUrl": "https://rockstarintel.com/gta-vi-brings-back-vice-citys-legendary-cuban-hermes/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-vi-brings-back-vice-city-s-legendary-cuban-hermes.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-vi-brings-back-vice-city-s-legendary-cuban-hermes-discover.jpg"
+  },
+  {
     "title": "Report: People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It’s Carnage",
     "description": "GameSpot reports a GTA 6 player video where a dead deer covered in sticky bombs is detonated in a club, causing a chaotic chain reaction; the item is an unconfirmed gameplay discovery, not an official Rockstar announcement.",
     "seoTitle": "GTA 6 Sticky-Bomb-Covered Deer as Weapon: Player Video",
