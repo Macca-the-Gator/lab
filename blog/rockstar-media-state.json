@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-vi-album-track-list-reportedly-leaks",
     "report-gta-vi-game-length-leaked-by-reviewer",
     "gta-6-hacker-arion-kurtaj-pleads-guilty-to-2022-rockstar-breach",
     "discord-launches-vice-city-themed-takeover-ahead-of-gta-vi",
@@ -60,10 +59,10 @@
     "report-gta-vi-players-report-electric-scooter-glitch-launching-l",
     "gta-vi-update-adds-2-undocumented-gameplay-tweaks",
     "report-gta-6-skunk-ape-questline-walkthrough-all-effigy-location",
-    "gta-online-christmas-weekly-update-dec-17-22-adds-snow-festive-m"
+    "gta-online-christmas-weekly-update-dec-17-22-adds-snow-festive-m",
+    "report-people-are-using-sticky-bomb-covered-deer-as-weapons-in-g"
   ],
   "clipHistory": [
-    "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
@@ -98,16 +97,10 @@
     "Lucia_Caminos_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
-    "Boobie_Ike_Video_Clip.mp4"
+    "Boobie_Ike_Video_Clip.mp4",
+    "Brian_Heder_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-vi-album-track-list-reportedly-leaks:drequan-priest-video-clip",
-      "articleSlug": "report-gta-vi-album-track-list-reportedly-leaks",
-      "clip": "DreQuan_Priest_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-15T21:22:33.534647+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-vi-game-length-leaked-by-reviewer:gtavi-official-cover-art-landscape",
       "articleSlug": "report-gta-vi-game-length-leaked-by-reviewer",
@@ -520,6 +513,13 @@
       "clip": "Boobie_Ike_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-17T03:39:32.383875+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-people-are-using-sticky-bomb-covered-deer-as-weapons-in-g:brian-heder-video-clip",
+      "articleSlug": "report-people-are-using-sticky-bomb-covered-deer-as-weapons-in-g",
+      "clip": "Brian_Heder_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-17T20:50:57.486487+00:00"
     }
   ]
 }
