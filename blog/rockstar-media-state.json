@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "gta-6-hacker-arion-kurtaj-pleads-guilty-to-2022-rockstar-breach",
     "discord-launches-vice-city-themed-takeover-ahead-of-gta-vi",
     "report-gamespot-details-xbox-region-trick-to-play-gta-6-early",
     "free-gta-vi-via-twitch-and-kick-launch-giveaways",
@@ -60,10 +59,10 @@
     "report-gta-6-skunk-ape-questline-walkthrough-all-effigy-location",
     "gta-online-christmas-weekly-update-dec-17-22-adds-snow-festive-m",
     "report-people-are-using-sticky-bomb-covered-deer-as-weapons-in-g",
-    "report-vgc-reveals-gta-6-candy-cane-lure-and-candy-fish-location"
+    "report-vgc-reveals-gta-6-candy-cane-lure-and-candy-fish-location",
+    "report-official-gta-vi-collectible-figures-are-coming-from-sides"
   ],
   "clipHistory": [
-    "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "DreQuan_Priest_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
-    "GTAVI_Official_Cover_Art_Landscape.mp4"
+    "GTAVI_Official_Cover_Art_Landscape.mp4",
+    "Cal_Hampton_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:gta-6-hacker-arion-kurtaj-pleads-guilty-to-2022-rockstar-breach:cal-hampton-video-clip",
-      "articleSlug": "gta-6-hacker-arion-kurtaj-pleads-guilty-to-2022-rockstar-breach",
-      "clip": "Cal_Hampton_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-17T00:33:40.986116+00:00"
-    },
     {
       "publicationKey": "rockstar-media:discord-launches-vice-city-themed-takeover-ahead-of-gta-vi:boobie-ike-video-clip",
       "articleSlug": "discord-launches-vice-city-themed-takeover-ahead-of-gta-vi",
@@ -520,6 +513,13 @@
       "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-18T02:50:43.465752+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-official-gta-vi-collectible-figures-are-coming-from-sides:cal-hampton-video-clip",
+      "articleSlug": "report-official-gta-vi-collectible-figures-are-coming-from-sides",
+      "clip": "Cal_Hampton_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-18T20:52:09.207106+00:00"
     }
   ]
 }

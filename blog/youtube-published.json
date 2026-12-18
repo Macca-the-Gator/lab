@@ -2810,5 +2810,16 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=adWaGPbYn5M",
     "socialScore": 100,
     "publishedAt": "2026-12-18T14:00:21.882606+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-official-gta-vi-collectible-figures-are-coming-from-sides",
+    "publicationKey": "rockstar-media:report-official-gta-vi-collectible-figures-are-coming-from-sides:cal-hampton-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-official-gta-vi-collectible-figures-are-coming-from-sides/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "Cal_Hampton_Video_Clip.mp4",
+    "youtubeVideoId": "9IIJy-GepUU",
+    "youtubeUrl": "https://www.youtube.com/watch?v=9IIJy-GepUU",
+    "publishedAt": "2026-12-18T20:51:21.342092+00:00"
   }
 ]
