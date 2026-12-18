@@ -1,6 +1,81 @@
 [
   {
     "skip": false,
+    "title": "Report: GTA 6 Vectre: GamesRadar+ Reports Emperor Street-Racing Sports Car",
+    "description": "GamesRadar+ reports the Emperor Vectre is a street-racing sports car in GTA 6, but location and unlock details remain unconfirmed by Rockstar.",
+    "seoTitle": "GTA 6 Vectre location guide GamesRadar+ Emperor sports car",
+    "seoDescription": "GamesRadar+ reports the Emperor Vectre is a GTA 6 street-racing sports car; Rockstar has not confirmed location or unlock steps.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Vectre",
+      "GamesRadar+",
+      "Sports car",
+      "Street racing"
+    ],
+    "featured": true,
+    "youtubeTitle": "GTA 6 Emperor Vectre Sports Car Guide: GamesRadar+ Report",
+    "socialHook": "GamesRadar+ says the Emperor Vectre is a street-racing sports car in GTA 6.",
+    "instagramCaptionLead": "GamesRadar+ reports the Emperor Vectre is a street-racing sports car in Grand Theft Auto 6, but where to find it remains unknown.",
+    "sections": [
+      {
+        "heading": "GamesRadar+ Reports on GTA 6 Vectre",
+        "paragraphs": [
+          "GamesRadar+ published a guide identifying the Emperor Vectre as a sports car built for street racing in Grand Theft Auto 6. The outlet describes it as a capable street-racing vehicle, though the report does not specify where players can find the car or how to unlock it."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "What GamesRadar+ Did Not Confirm",
+        "paragraphs": [
+          "The GamesRadar+ report does not provide verified map coordinates, mission requirements, or purchase conditions for the Vectre. Because Rockstar Games has not issued an official statement about the vehicle in this coverage, all specifics remain attributed to the outlet rather than the developer."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "Source Attribution and Limitations",
+        "paragraphs": [
+          "This brief relies solely on GamesRadar+'s article titled GTA 6 Vectre location and guide, published December 17, 2026. No linked Rockstar or Take-Two announcement accompanies the report, so readers should treat the vehicle details as GamesRadar+ coverage until confirmed by the publisher."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://cdn.mos.cms.futurecdn.net/LFPdhQp4MTRp49QB7D5wfX-2560-80.jpg",
+    "thumbnailAlt": "GTA 6 Vectre location and guide | GamesRadar+",
+    "inlineImages": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/LFPdhQp4MTRp49QB7D5wfX-2560-80.jpg",
+        "alt": "GTA 6 Vectre location and guide | GamesRadar+",
+        "caption": "GamesRadar+ header image accompanying the GTA 6 Vectre guide report",
+        "sourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vectre/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GTA 6 Vectre location and guide",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vectre/",
+        "publisher": "www.gamesradar.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T06:38:26.157Z",
+    "slug": "report-gta-6-vectre-gamesradar-reports-emperor-street-racing-spo",
+    "sourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vectre/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-6-vectre-gamesradar-reports-emperor-street-racing-spo.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-6-vectre-gamesradar-reports-emperor-street-racing-spo-discover.jpg"
+  },
+  {
+    "skip": false,
     "title": "Report: VGC Reveals GTA 6 Candy Cane Lure and Candy Fish Location",
     "description": "VGC's guide details where to find the secret Candy Cane freshwater lure in GTA 6 and how to catch the rare Candy Fish at Lake Leonida.",
     "seoTitle": "GTA 6 Candy Cane Lure and Candy Fish Location Guide",
