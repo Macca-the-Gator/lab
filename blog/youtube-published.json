@@ -2781,5 +2781,16 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=9UkRkYrca9M",
     "socialScore": 52,
     "publishedAt": "2026-12-18T00:46:33.764287+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-vgc-reveals-gta-6-candy-cane-lure-and-candy-fish-location",
+    "publicationKey": "rockstar-media:report-vgc-reveals-gta-6-candy-cane-lure-and-candy-fish-location:gtavi-official-cover-art-landscape",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-vgc-reveals-gta-6-candy-cane-lure-and-candy-fish-location/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
+    "youtubeVideoId": "BZVia__ULos",
+    "youtubeUrl": "https://www.youtube.com/watch?v=BZVia__ULos",
+    "publishedAt": "2026-12-18T02:49:20.119570+00:00"
   }
 ]

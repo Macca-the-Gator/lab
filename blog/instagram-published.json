@@ -3292,5 +3292,18 @@
     "uploadMode": "github-release",
     "socialScore": 52,
     "publishedAt": "2026-12-18T00:46:27.410Z"
+  },
+  "rockstar-media://rockstar-media:report-vgc-reveals-gta-6-candy-cane-lure-and-candy-fish-location:gtavi-official-cover-art-landscape": {
+    "contentType": "rockstar-media",
+    "publicationKey": "rockstar-media:report-vgc-reveals-gta-6-candy-cane-lure-and-candy-fish-location:gtavi-official-cover-art-landscape",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-vgc-reveals-gta-6-candy-cane-lure-and-candy-fish-location/",
+    "mediaId": "18117143747179762",
+    "permalink": "https://www.instagram.com/reel/DhEuB3owNbQ/",
+    "mediaType": "REELS",
+    "mediaAudioType": "MUSIC",
+    "musicVerified": true,
+    "musicTitle": "The Fate of Ophelia (Deep house)",
+    "uploadMode": "github-release",
+    "publishedAt": "2026-12-18T02:50:41.956494+00:00"
   }
 }

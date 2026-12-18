@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-vi-game-length-leaked-by-reviewer",
     "gta-6-hacker-arion-kurtaj-pleads-guilty-to-2022-rockstar-breach",
     "discord-launches-vice-city-themed-takeover-ahead-of-gta-vi",
     "report-gamespot-details-xbox-region-trick-to-play-gta-6-early",
@@ -60,10 +59,10 @@
     "gta-vi-update-adds-2-undocumented-gameplay-tweaks",
     "report-gta-6-skunk-ape-questline-walkthrough-all-effigy-location",
     "gta-online-christmas-weekly-update-dec-17-22-adds-snow-festive-m",
-    "report-people-are-using-sticky-bomb-covered-deer-as-weapons-in-g"
+    "report-people-are-using-sticky-bomb-covered-deer-as-weapons-in-g",
+    "report-vgc-reveals-gta-6-candy-cane-lure-and-candy-fish-location"
   ],
   "clipHistory": [
-    "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Boobie_Ike_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
-    "Brian_Heder_Video_Clip.mp4"
+    "Brian_Heder_Video_Clip.mp4",
+    "GTAVI_Official_Cover_Art_Landscape.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-vi-game-length-leaked-by-reviewer:gtavi-official-cover-art-landscape",
-      "articleSlug": "report-gta-vi-game-length-leaked-by-reviewer",
-      "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-16T03:17:54.298860+00:00"
-    },
     {
       "publicationKey": "rockstar-media:gta-6-hacker-arion-kurtaj-pleads-guilty-to-2022-rockstar-breach:cal-hampton-video-clip",
       "articleSlug": "gta-6-hacker-arion-kurtaj-pleads-guilty-to-2022-rockstar-breach",
@@ -520,6 +513,13 @@
       "clip": "Brian_Heder_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-17T20:50:57.486487+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-vgc-reveals-gta-6-candy-cane-lure-and-candy-fish-location:gtavi-official-cover-art-landscape",
+      "articleSlug": "report-vgc-reveals-gta-6-candy-cane-lure-and-candy-fish-location",
+      "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-18T02:50:43.465752+00:00"
     }
   ]
 }
