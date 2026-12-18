@@ -1,9 +1,5 @@
 {
   "cooldowns": {
-    "https://rockstarintel.com/gta-6-pre-order-numbers-are-unprecedented-says-take-two/": {
-      "attemptedAt": "2026-11-11T06:24:36.222Z",
-      "title": "GTA 6 Pre-Order Numbers Are &#8220;Unprecedented&#8221; Says Take-Two"
-    },
     "https://www.gamespot.com/articles/why-gta-6-doesnt-let-you-replay-missions-it-felt-alien-and-disconnected/": {
       "attemptedAt": "2026-11-25T23:38:45.033Z",
       "title": "Why GTA 6 Doesn’t Let You Replay Missions&#8211;It Felt &#8220;Alien And Disconnected&#8221;"
@@ -27,6 +23,10 @@
     "https://rockstarintel.com/we-discovered-an-infinite-plane-glitch-in-gta-vi/": {
       "attemptedAt": "2026-12-10T09:43:46.093Z",
       "title": "We Discovered an Infinite Plane Glitch In GTA VI"
+    },
+    "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location/": {
+      "attemptedAt": "2026-12-18T18:59:03.495Z",
+      "title": "GTA 6: Gallivanter Baller ST-D vehicle location"
     }
   }
 }
