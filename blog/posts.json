@@ -1,6 +1,77 @@
 [
   {
     "skip": false,
+    "title": "Report: Official GTA VI Collectible Figures Are Coming From Sideshow and Rockstar",
+    "description": "Rockstar Games and Sideshow Collectibles are collaborating on sixth-scale GTA VI figures, with email sign-ups open but no release date or pricing announced yet, according to RockstarINTEL.",
+    "seoTitle": "GTA VI Collectible Figures Announced by Sideshow and Rockstar",
+    "seoDescription": "Rockstar Games and Sideshow are teaming up on sixth-scale Grand Theft Auto VI collectible figures, with email sign-ups open and details pending.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Sideshow Collectibles",
+      "GTA VI merchandise",
+      "collectible figures"
+    ],
+    "featured": true,
+    "youtubeTitle": "GTA VI Collectible Figures Revealed: Sideshow and Rockstar Team Up",
+    "socialHook": "Sideshow and Rockstar are making official sixth-scale GTA VI collectible figures.",
+    "instagramCaptionLead": "Official GTA VI collectible figures are coming from Sideshow and Rockstar Games—sign up for email updates now, with full details still pending.",
+    "sections": [
+      {
+        "heading": "Sideshow and Rockstar Announce GTA VI Figures",
+        "paragraphs": [
+          "RockstarINTEL reported that Sideshow Collectibles confirmed in a social post that it is teaming up with Rockstar Games on an exciting new Grand Theft Auto VI collaboration. The report says the product range will consist of sixth-scale GTA VI collectables, likely featuring detailed character sculpts such as Jason and Lucia. Sideshow has opened email notifications for fans wanting early pre-order information and future details."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Release Details and What Is Still Unknown",
+        "paragraphs": [
+          "According to RockstarINTEL, Sideshow and Rockstar have not yet announced a release date, pricing, or the full figure lineup for the GTA VI line. The outlet noted that fans can sign up for email updates on Sideshow's website, but no further ordering information is currently available. RockstarINTEL described the partnership as an expansion of Rockstar's licensing approach beyond direct merchandise and Panini trading cards."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/12/8f43ada6-4126-4d7e-b938-ecb0b6a36243_GTAVI_SideshowAnnouncement_16x9_Deliv-copy.webp",
+    "thumbnailAlt": "Official GTA VI collectible figures announcement artwork from Sideshow and Rockstar",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/12/8f43ada6-4126-4d7e-b938-ecb0b6a36243_GTAVI_SideshowAnnouncement_16x9_Deliv-copy.webp",
+        "alt": "Official GTA VI collectible figures announcement artwork from Sideshow and Rockstar",
+        "caption": "Sideshow and Rockstar announced a new sixth-scale GTA VI collectible figure line.",
+        "sourceUrl": "https://rockstarintel.com/official-gta-vi-collectible-figures-are-coming-from-sideshow-and-rockstar/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Official GTA VI Collectible Figures Are Coming From Sideshow and Rockstar",
+        "url": "https://rockstarintel.com/official-gta-vi-collectible-figures-are-coming-from-sideshow-and-rockstar/",
+        "publisher": "RockstarINTEL"
+      },
+      {
+        "title": "Official GTA VI Collectible Figures Are Coming From Sideshow and Rockstar",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHROX2xETHJVLWtZTlR1SzVySTJwTjZvajl1WW9pNDUwV3lzMG1KaV9oZUFDYm5HOGZoVzVkY1g4akZBMFdPbXJodmUtQy12Vkd0ME9GMkJScG5UNnNYTDBIaFR2cWxtNDVZbkZiQ0lRUEhxbVhYZE9jbmVQY20tamdGOWtSeG9NRzZHZGxFUGlaQmZvYlR4azNTalpaTVVkQ3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "publisher": "RockstarINTEL"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T13:56:03.505Z",
+    "slug": "report-official-gta-vi-collectible-figures-are-coming-from-sides",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHROX2xETHJVLWtZTlR1SzVySTJwTjZvajl1WW9pNDUwV3lzMG1KaV9oZUFDYm5HOGZoVzVkY1g4akZBMFdPbXJodmUtQy12Vkd0ME9GMkJScG5UNnNYTDBIaFR2cWxtNDVZbkZiQ0lRUEhxbVhYZE9jbmVQY20tamdGOWtSeG9NRzZHZGxFUGlaQmZvYlR4azNTalpaTVVkQ3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-official-gta-vi-collectible-figures-are-coming-from-sides.jpg",
+    "discoverImage": "/blog/assets/covers/report-official-gta-vi-collectible-figures-are-coming-from-sides-discover.jpg"
+  },
+  {
+    "skip": false,
     "title": "Report: GTA 6 Vectre: GamesRadar+ Reports Emperor Street-Racing Sports Car",
     "description": "GamesRadar+ reports the Emperor Vectre is a street-racing sports car in GTA 6, but location and unlock details remain unconfirmed by Rockstar.",
     "seoTitle": "GTA 6 Vectre location guide GamesRadar+ Emperor sports car",
