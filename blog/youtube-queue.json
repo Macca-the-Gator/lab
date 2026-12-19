@@ -1,0 +1,46 @@
+[
+  {
+    "slug": "report-newly-discovered-gta-6-glitch-lets-players-register-and-c",
+    "publicationKey": "report-newly-discovered-gta-6-glitch-lets-players-register-and-c",
+    "forceRepublish": false,
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-newly-discovered-gta-6-glitch-lets-players-register-and-c/",
+    "sourceUrl": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+    "title": "Report: Newly Discovered GTA 6 Glitch Lets Players Register and Customize a Tank",
+    "description": "Kotaku reveals a newly discovered GTA 6 glitch allowing players to register and customize a tank using an SUV and tire setup during story missions.",
+    "youtubeTitle": "GTA 6 Tank Glitch Discovered: Register & Customize War Machine",
+    "socialHook": "A new GTA 6 glitch lets players register and customize a tank using an SUV and tires.",
+    "sections": [
+      {
+        "heading": "Glitch Mechanics",
+        "paragraphs": [
+          "The glitch, as reported by Kotaku, involves using an SUV and stacked tires to trick a garage door into staying open during the 'Take A Vehicle to Moses' mission, allowing a tank to be registered like a normal vehicle. Players can then access vehicle customization menus typically reserved for cars, though the method requires precise alignment and has been subject to Rockstar patches in the past."
+        ]
+      },
+      {
+        "heading": "Community & Context",
+        "paragraphs": [
+          "Since GTA 6's launch, players have routinely uncovered exploits ranging from physics bugs to mission skips, with Rockstar typically responding via patches to restore balance. This tank registration glitch follows that established pattern, sparking discussion about game longevity, player creativity, and the ongoing cat-and-mouse dynamic between the community and developers."
+        ]
+      }
+    ],
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "gta-6",
+      "glitch",
+      "kotaku"
+    ],
+    "thumbnail": "https://kotaku.com/app/uploads/2026/11/gta-6-1.jpg",
+    "thumbnailAlt": "GTA 6 tank glitch screenshot showing customized tank",
+    "inlineImages": [],
+    "sources": [
+      {
+        "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
+        "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+        "publisher": "kotaku.com"
+      }
+    ],
+    "socialScore": 70,
+    "queuedAt": "2026-12-19T22:13:18.046Z"
+  }
+]
