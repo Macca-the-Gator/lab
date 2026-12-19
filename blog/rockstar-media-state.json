@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gamespot-details-xbox-region-trick-to-play-gta-6-early",
     "free-gta-vi-via-twitch-and-kick-launch-giveaways",
     "report-gta-vi-hands-on-gameplay-impressions",
     "report-gamespot-reports-gta-6-gym-trick-lets-jason-and-lucia-tra",
@@ -60,10 +59,10 @@
     "report-people-are-using-sticky-bomb-covered-deer-as-weapons-in-g",
     "report-vgc-reveals-gta-6-candy-cane-lure-and-candy-fish-location",
     "report-official-gta-vi-collectible-figures-are-coming-from-sides",
-    "report-gta-6-1010-mural-locations-secret-mission-walkthrough-and"
+    "report-gta-6-1010-mural-locations-secret-mission-walkthrough-and",
+    "report-gta-6-chapter-4-guide-all-missables-and-things-to-do-befo"
   ],
   "clipHistory": [
-    "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "Lucia_Caminos_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Brian_Heder_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Cal_Hampton_Video_Clip.mp4",
-    "DreQuan_Priest_Video_Clip.mp4"
+    "DreQuan_Priest_Video_Clip.mp4",
+    "Boobie_Ike_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gamespot-details-xbox-region-trick-to-play-gta-6-early:brian-heder-video-clip",
-      "articleSlug": "report-gamespot-details-xbox-region-trick-to-play-gta-6-early",
-      "clip": "Brian_Heder_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-17T23:43:07.430816+00:00"
-    },
     {
       "publicationKey": "rockstar-media:free-gta-vi-via-twitch-and-kick-launch-giveaways:drequan-priest-video-clip",
       "articleSlug": "free-gta-vi-via-twitch-and-kick-launch-giveaways",
@@ -520,6 +513,13 @@
       "clip": "DreQuan_Priest_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-19T02:47:47.919840+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-6-chapter-4-guide-all-missables-and-things-to-do-befo:boobie-ike-video-clip",
+      "articleSlug": "report-gta-6-chapter-4-guide-all-missables-and-things-to-do-befo",
+      "clip": "Boobie_Ike_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-19T20:02:19.429992+00:00"
     }
   ]
 }
