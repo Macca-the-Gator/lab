@@ -1,6 +1,80 @@
 [
   {
     "skip": false,
+    "title": "Report: GTA 6 Unofficial PC Ports Already Host Mods Adding Home Ownership, Star Wars Vehicles",
+    "description": "Kotaku reports that fan-made PC ports of a leaked Xbox build of Grand Theft Auto 6 are being modified with AI assistance to add features like buyable homes, pet adoption, Fortnite dances, Star Wars ships, and even multiplayer, while Take-Two issues DMCA takedowns.",
+    "seoTitle": "GTA 6 Unofficial PC Ports Mods Home Ownership Star Wars Vehicles",
+    "seoDescription": "Kotaku details mods on leaked GTA 6 Xbox build PC ports adding homes, pets, Star Wars content, and more as Take-Two fights back with DMCA.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Take-Two Interactive",
+      "Modding",
+      "PC Port"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA 6 Unofficial PC Ports Get Mods Adding Home Ownership, Star Wars Ships",
+    "socialHook": "Kotaku reports GTA 6 unofficial PC ports already have mods adding home ownership, Star Wars vehicles, and more.",
+    "instagramCaptionLead": "Fan-made GTA 6 PC ports from a leaked Xbox build are getting wild mods: buyable homes, pets, Star Wars ships, and multiplayer.",
+    "sections": [
+      {
+        "heading": "Unofficial PC Ports Emerge From Leaked Xbox Build",
+        "paragraphs": [
+          "Kotaku reports that last month, the leaker known as Cyberleek shared an Xbox build of Grand Theft Auto 6 along with its executable, enabling modders to create fan-made PC ports. These early versions were rough and lacked graphical features, but recent builds now run impressively well, with some hitting 60 FPS on high-end hardware without frame generation. The ports are based on a version of the game that was \"vibe-coded\" from the leaked Xbox build, according to the publication."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Modders Add Wild Features Using AI Tools",
+        "paragraphs": [
+          "With further help from AI coding tools, modders have created a range of modifications for these unofficial ports. Kotaku highlights a mod that adds home ownership and pet adoption, offering a dozen buyable, decoratable homes and adoptable dogs. Other mods introduce Fortnite dances that make nearby NPCs join in, Minecraft enemies, Star Wars vehicles, web-swinging mechanics, and even early multiplayer implementations. The publication notes the chaos resembles the early days of GTA V's official PC modding scene."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "Take-Two Responds With DMCA Takedowns",
+        "paragraphs": [
+          "Rockstar and Take-Two are reportedly unhappy and have started issuing DMCA takedowns to remove ports and mods from the internet. However, Kotaku observes the content is spreading rapidly, making containment unlikely. The article recounts overhearing players at a game store planning to use these ports, indicating growing mainstream awareness. It remains unknown how Rockstar will address the situation officially or when an authorized PC release might arrive."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://kotaku.com/app/uploads/2026/12/GTa-6-modding.jpg",
+    "thumbnailAlt": "Screenshot showing a modded GTA 6 scene with Star Wars vehicles and custom homes from an unofficial PC port",
+    "inlineImages": [
+      {
+        "url": "https://kotaku.com/app/uploads/2026/12/GTa-6-modding.jpg",
+        "alt": "Modded GTA 6 gameplay showing Star Wars ships and custom housing",
+        "caption": "Kotaku's featured image illustrating mods on the unofficial GTA 6 PC port",
+        "sourceUrl": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GTA 6&#8242;s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
+        "url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+        "publisher": "kotaku.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T14:13:14.324Z",
+    "slug": "report-gta-6-unofficial-pc-ports-already-host-mods-adding-home-o",
+    "sourceUrl": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-6-unofficial-pc-ports-already-host-mods-adding-home-o.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-6-unofficial-pc-ports-already-host-mods-adding-home-o-discover.jpg"
+  },
+  {
+    "skip": false,
     "title": "RockstarINTEL Compares GTA Online Cash Grind to Final Fantasy XIV Gil Economy",
     "description": "RockstarINTEL reports that GTA Online's cash loop mirrors Final Fantasy XIV's gil market, with both games placing desirable items behind earned-money walls and relying on player time, Shark Cards, and secondary markets.",
     "seoTitle": "GTA Online Cash Grind Compared to FFXIV Gil Economy",

@@ -1,5 +1,16 @@
 [
   {
+    "slug": "report-gta-6-unofficial-pc-ports-already-host-mods-adding-home-o",
+    "title": "Report: GTA 6 Unofficial PC Ports Already Host Mods Adding Home Ownership, Star Wars Vehicles",
+    "sourceUrl": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+    "sourceUrls": [
+      "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775"
+    ],
+    "date": "2026-12-19",
+    "status": "published",
+    "hash": "7c6ef7827f4bf7b65ee3090fa5520814b1f8b50775041b947d19c8670459cb69"
+  },
+  {
     "slug": "rockstarintel-compares-gta-online-cash-grind-to-final-fantasy-xi",
     "title": "RockstarINTEL Compares GTA Online Cash Grind to Final Fantasy XIV Gil Economy",
     "sourceUrl": "https://rockstarintel.com/los-santos-and-eorzea-have-the-same-money-problem/",
@@ -5710,14 +5721,5 @@
     "date": "2026-10-04",
     "status": "published",
     "hash": "e0d29382f613270f5bf34cc50b1c2ed2084f67d32932c13e40407484e18926b4"
-  },
-  {
-    "sourceUrl": "https://www.gamespot.com/articles/gta-6-should-blaze-a-trail-to-more-expensive-games-dev-says/",
-    "title": "GTA 6 Should &#8220;Blaze A Trail&#8221; To More Expensive Games, Dev Says",
-    "date": "2026-10-03T23:03:47.207Z",
-    "status": "near-duplicate",
-    "sourceUrls": [
-      "https://www.gamespot.com/articles/gta-6-should-blaze-a-trail-to-more-expensive-games-dev-says/"
-    ]
   }
 ]
