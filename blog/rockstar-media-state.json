@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-vi-hands-on-gameplay-impressions",
     "report-gamespot-reports-gta-6-gym-trick-lets-jason-and-lucia-tra",
     "report-gamespot-reports-gta-6-s-mandy-may-be-hiding-serial-kille",
     "report-gta-6-vehicle-guide-cars-aircraft-driving-tips",
@@ -60,10 +59,10 @@
     "report-official-gta-vi-collectible-figures-are-coming-from-sides",
     "report-gta-6-1010-mural-locations-secret-mission-walkthrough-and",
     "report-gta-6-chapter-4-guide-all-missables-and-things-to-do-befo",
-    "report-skunk-apeology-101-walkthrough-how-to-find-bigfoot-gta-6"
+    "report-skunk-apeology-101-walkthrough-how-to-find-bigfoot-gta-6",
+    "report-gamesradar-guide-shows-where-to-start-every-gta-6-strange"
   ],
   "clipHistory": [
-    "Cal_Hampton_Video_Clip.mp4",
     "Lucia_Caminos_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
-    "Brian_Heder_Video_Clip.mp4"
+    "Brian_Heder_Video_Clip.mp4",
+    "GTAVI_Official_Cover_Art_Landscape.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-vi-hands-on-gameplay-impressions:gtavi-official-cover-art-landscape",
-      "articleSlug": "report-gta-vi-hands-on-gameplay-impressions",
-      "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-18T23:14:46.791865+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gamespot-reports-gta-6-gym-trick-lets-jason-and-lucia-tra:jason-duval-video-clip",
       "articleSlug": "report-gamespot-reports-gta-6-gym-trick-lets-jason-and-lucia-tra",
@@ -520,6 +513,13 @@
       "clip": "Brian_Heder_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-20T02:29:35.511489+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gamesradar-guide-shows-where-to-start-every-gta-6-strange:gtavi-official-cover-art-landscape",
+      "articleSlug": "report-gamesradar-guide-shows-where-to-start-every-gta-6-strange",
+      "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-20T20:22:18.136640+00:00"
     }
   ]
 }
