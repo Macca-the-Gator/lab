@@ -1,6 +1,77 @@
 [
   {
     "skip": false,
+    "title": "Report: GTA 6: Best Car Customization and Upgrades Guide",
+    "description": "KeenGamer published a GTA 6 car customization and upgrades guide. Details attributed to the publisher; full article body not supplied.",
+    "seoTitle": "GTA 6 Car Customization and Upgrades Guide by KeenGamer",
+    "seoDescription": "KeenGamer published a GTA 6 car customization and upgrades guide. This brief attributes claims to KeenGamer and notes what remains unknown about the report.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "KeenGamer",
+      "Car Customization",
+      "Upgrades"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA 6 Car Customization and Upgrades Guide Reported by KeenGamer",
+    "socialHook": "KeenGamer published a GTA 6 car customization and upgrades guide.",
+    "instagramCaptionLead": "KeenGamer published a GTA 6 car customization and upgrades guide. Details attributed to the publisher.",
+    "sections": [
+      {
+        "heading": "KeenGamer Report",
+        "paragraphs": [
+          "KeenGamer published a report titled “GTA 6: Best Car Customization and Upgrades Guide” on Saturday, December 19, 2026. The item is attributed solely to KeenGamer, and no Rockstar Games or Take-Two announcement is mentioned in the supplied feed."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "What Is Known and Unknown",
+        "paragraphs": [
+          "The available RSS summary confirms the headline, publisher, and date, but does not provide the article body. Specific vehicle names, modification options, upgrade tiers, prices, or Rockstar statements are unknown from this source alone. Readers should treat any customization details as unreported until KeenGamer’s full page or an official Rockstar source is consulted."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "Editorial Note",
+        "paragraphs": [
+          "This brief does not invent cheat codes, map locations, mission objectives, or gameplay fixes. It only records what KeenGamer reportedly published and clearly flags missing details as unknown."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "",
+    "thumbnailAlt": "Report: GTA 6: Best Car Customization and Upgrades Guide",
+    "inlineImages": [],
+    "sources": [
+      {
+        "title": "GTA 6: Best Car Customization and Upgrades Guide",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1VlaXdwZGU3d3dkV1ZEdW1TaHdta081YXlrVXNvNTRXNlM4cnZscjUzQnpqZVlzYldTUnpQSzlJSHpGUUxkVndjODVNRHY3Qnl0TV9oM1Y4SGdLTUpzSzhEd18xdU5VSXAzVzdfMXFuR0ZLMWZPRUZyanR3SzlRUHJ1QllEOERweF9selljWHoxanpK?oc=5",
+        "publisher": "KeenGamer"
+      },
+      {
+        "title": "GTA 6: Best Car Customization and Upgrades Guide",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1VlaXdwZGU3d3dkV1ZEdW1TaHdta081YXlrVXNvNTRXNlM4cnZscjUzQnpqZVlzYldTUnpQSzlJSHpGUUxkVndjODVNRHY3Qnl0TV9oM1Y4SGdLTUpzSzhEd18xdU5VSXAzVzdfMXFuR0ZLMWZPRUZyanR3SzlRUHJ1QllEOERweF9selljWHoxanpK?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "publisher": "KeenGamer"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T22:28:40.989Z",
+    "slug": "report-gta-6-best-car-customization-and-upgrades-guide",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1VlaXdwZGU3d3dkV1ZEdW1TaHdta081YXlrVXNvNTRXNlM4cnZscjUzQnpqZVlzYldTUnpQSzlJSHpGUUxkVndjODVNRHY3Qnl0TV9oM1Y4SGdLTUpzSzhEd18xdU5VSXAzVzdfMXFuR0ZLMWZPRUZyanR3SzlRUHJ1QllEOERweF9selljWHoxanpK?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-6-best-car-customization-and-upgrades-guide.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-6-best-car-customization-and-upgrades-guide-discover.jpg"
+  },
+  {
+    "skip": false,
     "title": "Report: GamesRadar+ Guide Shows Where to Start Every GTA 6 Strangers and Freaks Mission Chain",
     "description": "GamesRadar+ has published a guide showing where to start every Strangers and Freaks mission chain in Grand Theft Auto 6, covering Leonida's strangest side quests. The roundup is editorial guide content from a credible outlet, not an official Rockstar Games announcement, and contains light spoilers f",
     "seoTitle": "GTA 6 Strangers and Freaks Missions: Where Every Chain Starts",
