@@ -2888,5 +2888,16 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=FFRrY6Crwe4",
     "socialScore": 70,
     "publishedAt": "2026-12-19T22:17:26.640551+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-skunk-apeology-101-walkthrough-how-to-find-bigfoot-gta-6",
+    "publicationKey": "rockstar-media:report-skunk-apeology-101-walkthrough-how-to-find-bigfoot-gta-6:brian-heder-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-skunk-apeology-101-walkthrough-how-to-find-bigfoot-gta-6/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "Brian_Heder_Video_Clip.mp4",
+    "youtubeVideoId": "G1OetwGJBEU",
+    "youtubeUrl": "https://www.youtube.com/watch?v=G1OetwGJBEU",
+    "publishedAt": "2026-12-20T02:28:51.272844+00:00"
   }
 ]
