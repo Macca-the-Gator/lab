@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gamespot-reports-gta-6-s-mandy-may-be-hiding-serial-kille",
     "report-gta-6-vehicle-guide-cars-aircraft-driving-tips",
     "report-gta-6-players-are-already-sharing-early-stunt-videos-euro",
     "report-gta-6-twist-wrist-smash-grab-walkthrough-how-to-rob-the-a",
@@ -60,10 +59,10 @@
     "report-gta-6-chapter-4-guide-all-missables-and-things-to-do-befo",
     "report-skunk-apeology-101-walkthrough-how-to-find-bigfoot-gta-6",
     "report-gamesradar-guide-shows-where-to-start-every-gta-6-strange",
-    "report-gta-6-best-car-customization-and-upgrades-guide"
+    "report-gta-6-best-car-customization-and-upgrades-guide",
+    "report-newly-discovered-gta-6-glitch-lets-players-register-and-c"
   ],
   "clipHistory": [
-    "DreQuan_Priest_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
-    "Cal_Hampton_Video_Clip.mp4"
+    "Cal_Hampton_Video_Clip.mp4",
+    "DreQuan_Priest_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gamespot-reports-gta-6-s-mandy-may-be-hiding-serial-kille:boobie-ike-video-clip",
-      "articleSlug": "report-gamespot-reports-gta-6-s-mandy-may-be-hiding-serial-kille",
-      "clip": "Boobie_Ike_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-19T23:17:44.086354+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-vehicle-guide-cars-aircraft-driving-tips:brian-heder-video-clip",
       "articleSlug": "report-gta-6-vehicle-guide-cars-aircraft-driving-tips",
@@ -520,6 +513,13 @@
       "clip": "Cal_Hampton_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-21T02:47:24.303218+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-newly-discovered-gta-6-glitch-lets-players-register-and-c:drequan-priest-video-clip",
+      "articleSlug": "report-newly-discovered-gta-6-glitch-lets-players-register-and-c",
+      "clip": "DreQuan_Priest_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-21T23:20:30.779976+00:00"
     }
   ]
 }
