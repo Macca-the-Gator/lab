@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-6-players-are-already-sharing-early-stunt-videos-euro",
     "report-gta-6-twist-wrist-smash-grab-walkthrough-how-to-rob-the-a",
     "report-gta-6-guide-door-code-for-moses-declasse-vamos-vehicle-mi",
     "report-30-hidden-gta-6-controls-and-secret-mechanics-reported-by",
@@ -60,10 +59,10 @@
     "report-gamesradar-guide-shows-where-to-start-every-gta-6-strange",
     "report-gta-6-best-car-customization-and-upgrades-guide",
     "report-newly-discovered-gta-6-glitch-lets-players-register-and-c",
-    "report-gta-6-unofficial-pc-ports-already-host-mods-adding-home-o"
+    "report-gta-6-unofficial-pc-ports-already-host-mods-adding-home-o",
+    "rockstarintel-compares-gta-online-cash-grind-to-final-fantasy-xi"
   ],
   "clipHistory": [
-    "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
-    "Boobie_Ike_Video_Clip.mp4"
+    "Boobie_Ike_Video_Clip.mp4",
+    "Brian_Heder_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-6-players-are-already-sharing-early-stunt-videos-euro:cal-hampton-video-clip",
-      "articleSlug": "report-gta-6-players-are-already-sharing-early-stunt-videos-euro",
-      "clip": "Cal_Hampton_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-20T22:54:05.590816+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-twist-wrist-smash-grab-walkthrough-how-to-rob-the-a:drequan-priest-video-clip",
       "articleSlug": "report-gta-6-twist-wrist-smash-grab-walkthrough-how-to-rob-the-a",
@@ -520,6 +513,13 @@
       "clip": "Boobie_Ike_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-22T04:24:13.596685+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:rockstarintel-compares-gta-online-cash-grind-to-final-fantasy-xi:brian-heder-video-clip",
+      "articleSlug": "rockstarintel-compares-gta-online-cash-grind-to-final-fantasy-xi",
+      "clip": "Brian_Heder_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-22T21:55:12.556599+00:00"
     }
   ]
 }
