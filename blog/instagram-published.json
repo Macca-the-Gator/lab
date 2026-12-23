@@ -3579,5 +3579,18 @@
     "uploadMode": "github-release",
     "socialScore": 80,
     "publishedAt": "2026-12-23T17:26:21.895Z"
+  },
+  "rockstar-media://rockstar-media:report-gta-6-tenebrae-lux-walkthrough-and-all-puzzle-solutions-r:cal-hampton-video-clip": {
+    "contentType": "rockstar-media",
+    "publicationKey": "rockstar-media:report-gta-6-tenebrae-lux-walkthrough-and-all-puzzle-solutions-r:cal-hampton-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-tenebrae-lux-walkthrough-and-all-puzzle-solutions-r/",
+    "mediaId": "17976144666196309",
+    "permalink": "https://www.instagram.com/reel/DhTnN4tBTXC/",
+    "mediaType": "REELS",
+    "mediaAudioType": "MUSIC",
+    "musicVerified": true,
+    "musicTitle": "Neste Natal, Meu Presente É Viver",
+    "uploadMode": "github-release",
+    "publishedAt": "2026-12-23T21:40:30.894632+00:00"
   }
 }
