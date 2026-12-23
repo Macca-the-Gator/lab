@@ -1,6 +1,86 @@
 [
   {
     "skip": false,
+    "title": "FiveM Server WARBREACH Adds Battle Royale Mode to GTA Online with Custom Island, Grappling Hooks, and 40-Player Matches",
+    "description": "RockstarINTEL reports on WARBREACH, a FiveM server introducing a battle royale mode to GTA Online featuring a custom island, grappling hooks, diving mechanics, weapon progression, and up to 40 players per match.",
+    "seoTitle": "WARBREACH FiveM Battle Royale Mode Comes to GTA Online",
+    "seoDescription": "RockstarINTEL reports on WARBREACH, a FiveM server bringing a battle royale mode with a custom island, grappling hooks, and 40-player matches to GTA Online.",
+    "category": "GTA Online",
+    "tags": [
+      "GTA Online",
+      "Rockstar Games",
+      "FiveM",
+      "Battle Royale",
+      "WARBREACH",
+      "Mods",
+      "Community Servers"
+    ],
+    "featured": false,
+    "youtubeTitle": "WARBREACH FiveM Battle Royale Adds Grappling Hooks, 40-Player Matches",
+    "socialHook": "A new FiveM server called WARBREACH adds a battle royale mode with grappling hooks and 40-player matches to GTA Online.",
+    "instagramCaptionLead": "WARBREACH brings a custom battle royale island, grappling hooks, and 40-player matches to GTA Online via FiveM.",
+    "sections": [
+      {
+        "heading": "Custom Island and 40-Player Matches",
+        "paragraphs": [
+          "RockstarINTEL reports that WARBREACH features a custom island spanning seven sectors from docks to airport, supporting matches for up to 40 players.",
+          "Solos and Duos are planned for Season 1, with Trios and Quads slated for Season 2, and each match begins with two fighter jets escorting a transport plane that strikes a random site, leaving lasting damage."
+        ],
+        "editorialLabel": "Confirmed facts",
+        "editorialKind": "fact"
+      },
+      {
+        "heading": "Grappling Hooks, Diving, and Revive Mechanics",
+        "paragraphs": [
+          "The mode includes a grappling hook with a 55‑metre range that can pull firefights onto rooftops, while players can dive in eight directions while firing or drag downed teammates to cover for revives.",
+          "Eliminated players can parachute back in during the first three circles if a squadmate survives, with kills or revives reducing the redeployment timer; automatic redeployment ends when the fourth circle starts."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "Progression, Operators, and Launch Details",
+        "paragraphs": [
+          "Weapons level up individually, unlocking attachments and prestige camos, some animated, and accounts have ten prestige ranks with unique emblems and banners.",
+          "Players can customise 36 operators down to tattoos, edit crosshairs, choose parachutes, and progress through a SIEGE Battle Pass with free and premium tracks.",
+          "At launch WARBREACH will be available in French and English with servers in Europe and the United States; launch‑day participants receive free Warcoins for the in‑game shop."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/12/Battle-Royale-in-GTA-5-Welcome-to-WARBREACH-Official-FiveM-Trailer-00-01-20-copy.webp",
+    "thumbnailAlt": "WARBREACH FiveM battle royale trailer thumbnail showing custom island and grappling hook gameplay",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/12/Battle-Royale-in-GTA-5-Welcome-to-WARBREACH-Official-FiveM-Trailer-00-01-20-copy.webp",
+        "alt": "WARBREACH FiveM battle royale trailer thumbnail",
+        "caption": "Official WARBREACH trailer thumbnail from RockstarINTEL",
+        "sourceUrl": "https://rockstarintel.com/new-gta-online-battle-royale-mode-made-in-fivem/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "New GTA Online Battle Royale Mode Made In FiveM",
+        "url": "https://rockstarintel.com/new-gta-online-battle-royale-mode-made-in-fivem/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "confirmed",
+    "spoilerWarning": false,
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T02:22:53.698Z",
+    "slug": "fivem-server-warbreach-adds-battle-royale-mode-to-gta-online-wit",
+    "sourceUrl": "https://rockstarintel.com/new-gta-online-battle-royale-mode-made-in-fivem/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "CONFIRMED",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/fivem-server-warbreach-adds-battle-royale-mode-to-gta-online-wit.jpg",
+    "discoverImage": "/blog/assets/covers/fivem-server-warbreach-adds-battle-royale-mode-to-gta-online-wit-discover.jpg"
+  },
+  {
+    "skip": false,
     "title": "Report: Rockstar Explains GTA 6's Ending and GTA 4 Influences in New VGC Spoiler Interview",
     "description": "VGC's second spoiler interview with Rockstar North co-studio head Rob Nelson covers GTA 6's ending, GTA 4 influences, licensed music crossovers and the game's secret podcasts.",
     "seoTitle": "GTA 6 Ending Explained by Rockstar in VGC Spoiler Interview",
