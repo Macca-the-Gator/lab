@@ -3604,5 +3604,18 @@
     "uploadMode": "github-release",
     "socialScore": 90,
     "publishedAt": "2026-12-23T23:05:11.333Z"
+  },
+  "rockstar-media://rockstar-media:gta-online-event-week-christmas-weekly-update-december-23rd-29th:drequan-priest-video-clip": {
+    "contentType": "rockstar-media",
+    "publicationKey": "rockstar-media:gta-online-event-week-christmas-weekly-update-december-23rd-29th:drequan-priest-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+    "mediaId": "18054891239821339",
+    "permalink": "https://www.instagram.com/reel/DhURXO4ihKr/",
+    "mediaType": "REELS",
+    "mediaAudioType": "MUSIC",
+    "musicVerified": true,
+    "musicTitle": "Neste Natal, Meu Presente É Viver",
+    "uploadMode": "github-release",
+    "publishedAt": "2026-12-24T03:47:55.679709+00:00"
   }
 }

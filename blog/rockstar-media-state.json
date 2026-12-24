@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-30-hidden-gta-6-controls-and-secret-mechanics-reported-by",
     "report-gta-vi-60fps-glitch-discovered-on-xbox-series-x-s-via-qui",
     "report-gta-6-arthur-morgan-s-hat-location-from-red-dead-redempti",
     "report-gta-6-super-mario-bros-easter-egg-location-and-steps",
@@ -60,10 +59,10 @@
     "report-gta-6-unofficial-pc-ports-already-host-mods-adding-home-o",
     "rockstarintel-compares-gta-online-cash-grind-to-final-fantasy-xi",
     "fivem-server-warbreach-adds-battle-royale-mode-to-gta-online-wit",
-    "report-gta-6-tenebrae-lux-walkthrough-and-all-puzzle-solutions-r"
+    "report-gta-6-tenebrae-lux-walkthrough-and-all-puzzle-solutions-r",
+    "gta-online-event-week-christmas-weekly-update-december-23rd-29th"
   ],
   "clipHistory": [
-    "DreQuan_Priest_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
-    "Cal_Hampton_Video_Clip.mp4"
+    "Cal_Hampton_Video_Clip.mp4",
+    "DreQuan_Priest_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-30-hidden-gta-6-controls-and-secret-mechanics-reported-by:boobie-ike-video-clip",
-      "articleSlug": "report-30-hidden-gta-6-controls-and-secret-mechanics-reported-by",
-      "clip": "Boobie_Ike_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-22T03:35:29.362163+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-vi-60fps-glitch-discovered-on-xbox-series-x-s-via-qui:brian-heder-video-clip",
       "articleSlug": "report-gta-vi-60fps-glitch-discovered-on-xbox-series-x-s-via-qui",
@@ -520,6 +513,13 @@
       "clip": "Cal_Hampton_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-23T21:40:32.447565+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:gta-online-event-week-christmas-weekly-update-december-23rd-29th:drequan-priest-video-clip",
+      "articleSlug": "gta-online-event-week-christmas-weekly-update-december-23rd-29th",
+      "clip": "DreQuan_Priest_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-24T03:47:57.183625+00:00"
     }
   ]
 }
