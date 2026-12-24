@@ -1,6 +1,80 @@
 [
   {
     "skip": false,
+    "title": "Report: All Unreleased GTA VI Vehicles List Revealed",
+    "description": "RockstarINTEL reports that dataminers uncovered an unreleased vehicle list inside Grand Theft Auto VI game files, citing Wildbrick142. The outlet says hundreds of cut vehicles, including GTA V and GTA Online favourites, appear in the files but are not visible in Leonida, with uncertain origins and n",
+    "seoTitle": "Unreleased GTA VI Vehicles List Found by Dataminers",
+    "seoDescription": "RockstarINTEL reports dataminers found an unreleased GTA VI vehicle list in game files, including GTA V and GTA Online favourites not seen in Leonida.",
+    "category": "GTA Online",
+    "tags": [
+      "GTA 6",
+      "GTA Online",
+      "Rockstar Games",
+      "datamine",
+      "unreleased vehicles"
+    ],
+    "featured": true,
+    "youtubeTitle": "Unreleased GTA VI Vehicles Found in Game Files by Dataminers",
+    "socialHook": "Dataminers have reportedly uncovered an unreleased vehicle list hidden inside GTA VI's game files.",
+    "instagramCaptionLead": "RockstarINTEL reports that GTA VI dataminers found a list of cut vehicles, including GTA Online favourites, hidden in the game files.",
+    "sections": [
+      {
+        "heading": "Datamine Report on Cut GTA VI Vehicles",
+        "paragraphs": [
+          "RockstarINTEL reports that dataminers discovered a long list of unreleased vehicles inside Grand Theft Auto VI game files. The outlet attributes the discovery to Wildbrick142, described as a well-known GTA dataminer, who allegedly found a file containing many vehicles not present in the shipping game. RockstarINTEL says hundreds of cars, including fan favourites from Grand Theft Auto V and GTA Online, appear in the files despite not being visible in Leonida."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Origins and Possible GTA Online Connection",
+        "paragraphs": [
+          "RockstarINTEL notes uncertainty about the list's origin, suggesting it may have been created for Grand Theft Auto Online and accidentally copied into Grand Theft Auto VI files. The report says some listed vehicles appeared in the 2022 gameplay leaks but were absent from the final game, and that others could arrive with Grand Theft Auto VI's online mode. RockstarINTEL does not present this as an official Rockstar Games announcement."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "What Remains Unknown",
+        "paragraphs": [
+          "The RockstarINTEL report does not name every vehicle in the datamined list or confirm which, if any, will be added to Grand Theft Auto VI. It also does not state whether Rockstar Games or Take-Two Interactive has commented on the discovery. Readers are directed to RockstarINTEL for the full list and further updates."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/12/gta-hero-lucia-jason-1280.webp",
+    "thumbnailAlt": "GTA VI protagonists Lucia and Jason in RockstarINTEL hero image",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/12/gta-hero-lucia-jason-1280.webp",
+        "alt": "GTA VI protagonists Lucia and Jason",
+        "caption": "RockstarINTEL article image accompanying the unreleased GTA VI vehicles report.",
+        "sourceUrl": "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "All Unreleased GTA VI Vehicles List Revealed",
+        "url": "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T17:48:07.137Z",
+    "slug": "report-all-unreleased-gta-vi-vehicles-list-revealed",
+    "sourceUrl": "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-all-unreleased-gta-vi-vehicles-list-revealed.jpg",
+    "discoverImage": "/blog/assets/covers/report-all-unreleased-gta-vi-vehicles-list-revealed-discover.jpg"
+  },
+  {
+    "skip": false,
     "title": "Report: IGN Publishes McKittrick Farm Walkthrough Guide for GTA 6",
     "description": "IGN released a McKittrick Farm walkthrough guide for Grand Theft Auto 6. The supplied source summary does not disclose the guide’s contents, steps, or spoiler status.",
     "seoTitle": "GTA 6 McKittrick Farm Walkthrough Guide by IGN",
