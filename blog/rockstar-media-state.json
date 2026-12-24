@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-vi-60fps-glitch-discovered-on-xbox-series-x-s-via-qui",
     "report-gta-6-arthur-morgan-s-hat-location-from-red-dead-redempti",
     "report-gta-6-super-mario-bros-easter-egg-location-and-steps",
     "report-gta-6-ocean-view-hotel-guide-where-to-find-the-vapid-55-r",
@@ -60,10 +59,10 @@
     "rockstarintel-compares-gta-online-cash-grind-to-final-fantasy-xi",
     "fivem-server-warbreach-adds-battle-royale-mode-to-gta-online-wit",
     "report-gta-6-tenebrae-lux-walkthrough-and-all-puzzle-solutions-r",
-    "gta-online-event-week-christmas-weekly-update-december-23rd-29th"
+    "gta-online-event-week-christmas-weekly-update-december-23rd-29th",
+    "report-all-unreleased-gta-vi-vehicles-list-revealed"
   ],
   "clipHistory": [
-    "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
@@ -98,16 +97,10 @@
     "Brian_Heder_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Cal_Hampton_Video_Clip.mp4",
-    "DreQuan_Priest_Video_Clip.mp4"
+    "DreQuan_Priest_Video_Clip.mp4",
+    "Boobie_Ike_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-vi-60fps-glitch-discovered-on-xbox-series-x-s-via-qui:brian-heder-video-clip",
-      "articleSlug": "report-gta-vi-60fps-glitch-discovered-on-xbox-series-x-s-via-qui",
-      "clip": "Brian_Heder_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-22T22:07:02.731137+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-arthur-morgan-s-hat-location-from-red-dead-redempti:cal-hampton-video-clip",
       "articleSlug": "report-gta-6-arthur-morgan-s-hat-location-from-red-dead-redempti",
@@ -520,6 +513,13 @@
       "clip": "DreQuan_Priest_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-24T03:47:57.183625+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-all-unreleased-gta-vi-vehicles-list-revealed:boobie-ike-video-clip",
+      "articleSlug": "report-all-unreleased-gta-vi-vehicles-list-revealed",
+      "clip": "Boobie_Ike_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-24T21:36:40.552100+00:00"
     }
   ]
 }
