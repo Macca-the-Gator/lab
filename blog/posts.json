@@ -1,5 +1,76 @@
 [
   {
+    "skip": false,
+    "title": "Report: IGN Publishes McKittrick Farm Walkthrough Guide for GTA 6",
+    "description": "IGN released a McKittrick Farm walkthrough guide for Grand Theft Auto 6. The supplied source summary does not disclose the guide’s contents, steps, or spoiler status.",
+    "seoTitle": "GTA 6 McKittrick Farm Walkthrough Guide by IGN",
+    "seoDescription": "IGN released a McKittrick Farm walkthrough guide for GTA 6. Specific steps and contents are not disclosed in the source summary.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "IGN",
+      "McKittrick Farm",
+      "Walkthrough"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA 6 McKittrick Farm Walkthrough Guide from IGN",
+    "socialHook": "IGN has published a GTA 6 walkthrough for McKittrick Farm.",
+    "instagramCaptionLead": "IGN shares a McKittrick Farm walkthrough guide for GTA 6; full details remain limited.",
+    "sections": [
+      {
+        "heading": "IGN Report",
+        "paragraphs": [
+          "IGN published a Grand Theft Auto VI guide headlined “McKittrick Farm Walkthrough,” according to the Google News listing. The publisher is identified as IGN, and the dated entry is December 18, 2026. The feed provides only the headline and publisher name."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "What Remains Unknown",
+        "paragraphs": [
+          "The walkthrough steps, mission objectives, map location, and any spoiler warnings are not included in the supplied source summary. No direct IGN article body or image was provided, so this brief cannot confirm what the guide covers or whether it contains verified Rockstar details."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "Editorial Note",
+        "paragraphs": [
+          "GTA 6 location walkthroughs and secrets are valid editorial topics before or after launch. Unconfirmed player discoveries must be labeled as reports and attributed to the publisher rather than presented as official Rockstar announcements."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "",
+    "thumbnailAlt": "Report: IGN Publishes McKittrick Farm Walkthrough Guide for GTA 6",
+    "inlineImages": [],
+    "sources": [
+      {
+        "title": "McKittrick Farm Walkthrough - GTA 6 Guide",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jblZ4TFd2ZVVqZk85cnNaeXpaTHhXdk1XR3FrTGFkdXpwV1VRbzdPNFdMMVlnMHM1UTExcXZfWjR1eHRSLURKUTZ6SW9mRDByQVpoX3JHVTN1d2RSanRmSEctWDU5RUNVTVFB?oc=5",
+        "publisher": "IGN"
+      },
+      {
+        "title": "McKittrick Farm Walkthrough - GTA 6 Guide",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jblZ4TFd2ZVVqZk85cnNaeXpaTHhXdk1XR3FrTGFkdXpwV1VRbzdPNFdMMVlnMHM1UTExcXZfWjR1eHRSLURKUTZ6SW9mRDByQVpoX3JHVTN1d2RSanRmSEctWDU5RUNVTVFB?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "publisher": "IGN"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": true,
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T10:43:16.837Z",
+    "slug": "report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jblZ4TFd2ZVVqZk85cnNaeXpaTHhXdk1XR3FrTGFkdXpwV1VRbzdPNFdMMVlnMHM1UTExcXZfWjR1eHRSLURKUTZ6SW9mRDByQVpoX3JHVTN1d2RSanRmSEctWDU5RUNVTVFB?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6.jpg",
+    "discoverImage": "/blog/assets/covers/report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6-discover.jpg"
+  },
+  {
     "title": "GTA Online Event Week: Christmas Weekly Update (December 23rd-29th)",
     "description": "RockstarINTEL reports that a new GTA Online Weekly Update has gone live for the Christmas Event Week, running December 23rd through 29th. Seasonal content spreads across Los Santos and Blain County, with festive modes and events returning, plus weekly updates to the Kortz Center Heist, FIB Priority ",
     "seoTitle": "GTA Online Christmas Event Week Update Dec 23-29",
