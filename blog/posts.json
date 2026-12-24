@@ -1,5 +1,70 @@
 [
   {
+    "title": "GTA Online Event Week: Christmas Weekly Update (December 23rd-29th)",
+    "description": "RockstarINTEL reports that a new GTA Online Weekly Update has gone live for the Christmas Event Week, running December 23rd through 29th. Seasonal content spreads across Los Santos and Blain County, with festive modes and events returning, plus weekly updates to the Kortz Center Heist, FIB Priority ",
+    "seoTitle": "GTA Online Christmas Event Week Update Dec 23-29",
+    "seoDescription": "RockstarINTEL reports the GTA Online Christmas Event Week update running Dec 23-29, with festive modes, weekly heists, and new items.",
+    "category": "GTA Online",
+    "tags": [
+      "GTA Online",
+      "Rockstar Games",
+      "Christmas Event",
+      "Weekly Update",
+      "GTA V"
+    ],
+    "featured": true,
+    "youtubeTitle": "GTA Online Christmas Event Week update December 23-29",
+    "socialHook": "GTA Online's Christmas Event Week runs December 23rd through 29th, with seasonal content across Los Santos and Blain County.",
+    "instagramCaptionLead": "GTA Online's Christmas Event Week (Dec 23-29) brings seasonal content, festive modes, and weekly updates across Los Santos and Blain County.",
+    "sections": [
+      {
+        "heading": "Event Overview",
+        "paragraphs": [
+          "RockstarINTEL reports that a new GTA Online Weekly Update has gone live and that it is Christmas-themed. The Event Week runs from December 23rd through 29th, and seasonal-themed content spreads across Los Santos and Blain County. Snow has covered Southern San Andreas, and seasonal decorations are appearing. RockstarINTEL also notes that some content has been rotated, while other items remain the same as the previous week."
+        ],
+        "editorialLabel": "Confirmed facts",
+        "editorialKind": "fact"
+      },
+      {
+        "heading": "Weekly Content Updates",
+        "paragraphs": [
+          "RockstarINTEL reports that festive modes and events including The Gooch, the Weazel Plaza Shootout, and Yeti Hunt return to GTA Online. RockstarINTEL reports that new GTA VI items have arrived for GTA+ subscribers in NBA 2K27, available to claim by March 31st 2027. RockstarINTEL reports that the Kortz Center Heist receives new Primary Targets, its first-completion bonus resets, and completing it without dying awards an extra GTA$400,000. RockstarINTEL reports that the FIB Priority File this week is The Project Breakaway File, and Priority Files pay double. RockstarINTEL reports that at the Casino, the daily lucky wheel offers the Nagasaki Shinobi, which costs $2,480,500 from Legendary Motorsport; GTA+ members get two spins per 24 hours. RockstarINTEL reports that the LS Car Meet Race prize ride is the Übermacht SC1 after placing top 4 for three days in a row, costing $950,000 from Southern Legendary Motorsport. RockstarINTEL reports that this week's Premium Test Ride Vehicle is the Penaud La Coureuse for PS5, Xbox Series X/S, and PC Enhanced players, and the Test Track Vehicles are the Pegassi Tempesta, Pfister Neon, and Schyster Deviant."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/12/0edbde00d9ddb78029f02f027f25bd171bf565fb-1-scaled.jpg",
+    "thumbnailAlt": "GTA Online Christmas Event Week screenshot",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/12/0edbde00d9ddb78029f02f027f25bd171bf565fb-1-scaled.jpg",
+        "alt": "GTA Online Christmas Event Week screenshot",
+        "caption": "Seasonal GTA Online content for the Christmas Event Week",
+        "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GTA Online Event Week: Christmas Weekly Update (December 23rd-29th)",
+        "url": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "confirmed",
+    "spoilerWarning": false,
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T03:26:16.811Z",
+    "slug": "gta-online-event-week-christmas-weekly-update-december-23rd-29th",
+    "sourceUrl": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "CONFIRMED",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/gta-online-event-week-christmas-weekly-update-december-23rd-29th.jpg",
+    "discoverImage": "/blog/assets/covers/gta-online-event-week-christmas-weekly-update-december-23rd-29th-discover.jpg"
+  },
+  {
     "skip": false,
     "title": "Rockstar Tried to Extend GTA 6 Endgame Past Final Mission, IGN Reports",
     "description": "IGN reports Rockstar Games tried to extend GTA 6's endgame past the final mission during development, but the idea did not work. Details remain unknown.",
