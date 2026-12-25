@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-6-arthur-morgan-s-hat-location-from-red-dead-redempti",
     "report-gta-6-super-mario-bros-easter-egg-location-and-steps",
     "report-gta-6-ocean-view-hotel-guide-where-to-find-the-vapid-55-r",
     "report-gta-6-has-a-secret-mission-that-feels-like-hard-target-me",
@@ -60,10 +59,10 @@
     "fivem-server-warbreach-adds-battle-royale-mode-to-gta-online-wit",
     "report-gta-6-tenebrae-lux-walkthrough-and-all-puzzle-solutions-r",
     "gta-online-event-week-christmas-weekly-update-december-23rd-29th",
-    "report-all-unreleased-gta-vi-vehicles-list-revealed"
+    "report-all-unreleased-gta-vi-vehicles-list-revealed",
+    "report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6"
   ],
   "clipHistory": [
-    "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
-    "Boobie_Ike_Video_Clip.mp4"
+    "Boobie_Ike_Video_Clip.mp4",
+    "Brian_Heder_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-6-arthur-morgan-s-hat-location-from-red-dead-redempti:cal-hampton-video-clip",
-      "articleSlug": "report-gta-6-arthur-morgan-s-hat-location-from-red-dead-redempti",
-      "clip": "Cal_Hampton_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-23T04:06:35.405509+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-super-mario-bros-easter-egg-location-and-steps:drequan-priest-video-clip",
       "articleSlug": "report-gta-6-super-mario-bros-easter-egg-location-and-steps",
@@ -520,6 +513,13 @@
       "clip": "Boobie_Ike_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-24T21:36:40.552100+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6:brian-heder-video-clip",
+      "articleSlug": "report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6",
+      "clip": "Brian_Heder_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-25T03:29:33.134955+00:00"
     }
   ]
 }

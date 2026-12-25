@@ -3661,5 +3661,18 @@
     "uploadMode": "github-release",
     "socialScore": 62,
     "publishedAt": "2026-12-24T23:10:47.072Z"
+  },
+  "rockstar-media://rockstar-media:report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6:brian-heder-video-clip": {
+    "contentType": "rockstar-media",
+    "publicationKey": "rockstar-media:report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6:brian-heder-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6/",
+    "mediaId": "18026103755731465",
+    "permalink": "https://www.instagram.com/reel/DhWz_P4zbWz/",
+    "mediaType": "REELS",
+    "mediaAudioType": "MUSIC",
+    "musicVerified": true,
+    "musicTitle": "Neste Natal, Meu Presente É Viver",
+    "uploadMode": "github-release",
+    "publishedAt": "2026-12-25T03:29:31.860047+00:00"
   }
 }

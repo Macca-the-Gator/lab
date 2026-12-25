@@ -3079,5 +3079,16 @@
     "youtubeVideoId": "2MUy2yW5v_0",
     "youtubeUrl": "https://www.youtube.com/watch?v=2MUy2yW5v_0",
     "publishedAt": "2026-12-24T21:35:52.778481+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6",
+    "publicationKey": "rockstar-media:report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6:brian-heder-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "Brian_Heder_Video_Clip.mp4",
+    "youtubeVideoId": "7rr63_9J7FU",
+    "youtubeUrl": "https://www.youtube.com/watch?v=7rr63_9J7FU",
+    "publishedAt": "2026-12-25T03:28:08.067413+00:00"
   }
 ]
