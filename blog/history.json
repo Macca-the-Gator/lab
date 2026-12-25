@@ -1,5 +1,18 @@
 [
   {
+    "slug": "report-gta-vi-datamined-vehicle-list-reveals-hundreds-of-cut-car",
+    "title": "Report: GTA VI Datamined Vehicle List Reveals Hundreds of Cut Cars",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JRkkzSi13Y056NUhIeWNyVG1objh4WUx0NmJsNllUeUE3Ti1BLTdvRWQ3QTdFdkkxdzI5YjdFZG1tVVlzWnl0bkhGeVNCcElrS3ZBMHdqMS16WkF1U1VrdE1vX0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JRkkzSi13Y056NUhIeWNyVG1objh4WUx0NmJsNllUeUE3Ti1BLTdvRWQ3QTdFdkkxdzI5YjdFZG1tVVlzWnl0bkhGeVNCcElrS3ZBMHdqMS16WkF1U1VrdE1vX0E?oc=5",
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNGhBanBBWDE4UGJHN0tnRWpOaXB6bl9kd0R6VDd1cnhWWFpXaVk4LTd0N0dTb0VZaEs0X3ExMUoySkJ4WUd6cFRIcG16RFFPa1BmRWFwS056Zms1ajRWMjBYVDcwb3A4NWxocV9HUTZqU2ZQNmNFOVFLOA?oc=5",
+      "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/"
+    ],
+    "date": "2026-12-25",
+    "status": "published",
+    "hash": "d54c95fd51421cb9abf81deff39c045c97a7b29a83104166e2d256debc704114"
+  },
+  {
     "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZV2ZrM1VGRTk0aFRpWGdNeTFYMV81ZEg4Sl9aZFpfNUdPdzQ2Q2s3b2xucE1jdU8zTkg4NHRtME5tcHVPaVlCOWhnejJWMk9jNmxFdnROdm9MZTl1c3dxdENuTFVjQQ?oc=5",
     "title": "GTA 6 Keeps Snowfall Out of Standard Gameplay",
     "date": "2026-12-25T03:10:48.826Z",
@@ -5742,15 +5755,5 @@
     "date": "2026-10-15",
     "status": "published",
     "hash": "725479cf3466158fc209daa5123dfc308e7c080b8cda66313b7b9895416150a7"
-  },
-  {
-    "sourceUrl": "https://rockstarintel.com/free-spins-in-ireland-why-free-does-so-much-heavy-lifting/",
-    "title": "Free Spins in Ireland: Why &#8220;Free&#8221; Does So Much Heavy Lifting",
-    "date": "2026-10-15T01:33:44.633Z",
-    "status": "ai-rejected",
-    "reason": "The article is about real-money casino free spins in Ireland, using GTA Online's Lucky Wheel only as an analogy. It is not materially about Grand Theft Auto, Rockstar Games, or Take-Two, and contains no report or announcement about them.",
-    "sourceUrls": [
-      "https://rockstarintel.com/free-spins-in-ireland-why-free-does-so-much-heavy-lifting/"
-    ]
   }
 ]

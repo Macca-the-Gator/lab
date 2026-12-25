@@ -1,5 +1,78 @@
 [
   {
+    "title": "Report: GTA VI Datamined Vehicle List Reveals Hundreds of Cut Cars",
+    "description": "Datamined files expose a massive list of vehicles removed from GTA VI, many taken from GTA V/Online, with RockstarINTEL providing the detailed report.",
+    "seoTitle": "GTA VI Datamined Vehicle List Shows Hundreds of Cut Cars",
+    "seoDescription": "RockstarINTEL reports a datamined list of GTA VI cut vehicles, revealing hundreds of cars from GTA V/Online that never appear in the final game.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "datamined",
+      "vehicles",
+      "RockstarINTEL",
+      "leaks"
+    ],
+    "featured": true,
+    "youtubeTitle": "GTA VI Datamined Vehicle List Reveals Hundreds of Cut Cars",
+    "socialHook": "A datamined list uncovers hundreds of vehicles missing from GTA VI.",
+    "instagramCaptionLead": "Datamined files reveal a massive list of cut GTA VI vehicles, many taken from GTA V/Online.",
+    "sections": [
+      {
+        "heading": "Datamined Vehicle List Overview",
+        "paragraphs": [
+          "RockstarINTEL reported that according to the December 24, 2026 article, dataminers uncovered a comprehensive list of cut vehicles from GTA VI, containing hundreds of cars that were present in earlier GTA titles but are absent from the final game.",
+          "RockstarINTEL noted that the list includes numerous fan‑favorite models from GTA V and GTA Online, many of which appear only in leaked footage and were never intended for release, suggesting they may have been left behind in the game files."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Context and Possible Origins",
+        "paragraphs": [
+          "RockstarINTEL speculated that the datamined list may have originated from GTA Online development files that were inadvertently copied into GTA VI’s asset directories, explaining the presence of vehicles not meant for the main campaign.",
+          "RockstarINTEL added that while some entries could be genuine remnants of the final build, others may represent placeholder models used during early design phases, and their inclusion does not confirm their availability in the released game."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/12/gta-hero-lucia-jason-1280.webp",
+    "thumbnailAlt": "Hero image for GTA VI featuring Lucia and Jason",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/12/gta-hero-lucia-jason-1280.webp",
+        "alt": "All Unreleased GTA VI Vehicles List Revealed - RockstarINTEL",
+        "caption": "List of cut vehicles discovered by dataminers",
+        "sourceUrl": "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "All Unreleased GTA VI Vehicles List Revealed",
+        "url": "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/",
+        "publisher": "rockstarintel.com"
+      },
+      {
+        "title": "Unreleased GTA VI Vehicles List Datamined Check it out 👇 https://t.co/SA2NSPBiBh",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JRkkzSi13Y056NUhIeWNyVG1objh4WUx0NmJsNllUeUE3Ti1BLTdvRWQ3QTdFdkkxdzI5YjdFZG1tVVlzWnl0bkhGeVNCcElrS3ZBMHdqMS16WkF1U1VrdE1vX0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "publisher": "X"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T10:37:09.537Z",
+    "slug": "report-gta-vi-datamined-vehicle-list-reveals-hundreds-of-cut-car",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JRkkzSi13Y056NUhIeWNyVG1objh4WUx0NmJsNllUeUE3Ti1BLTdvRWQ3QTdFdkkxdzI5YjdFZG1tVVlzWnl0bkhGeVNCcElrS3ZBMHdqMS16WkF1U1VrdE1vX0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-vi-datamined-vehicle-list-reveals-hundreds-of-cut-car.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-vi-datamined-vehicle-list-reveals-hundreds-of-cut-car-discover.jpg"
+  },
+  {
     "skip": false,
     "title": "Report: All Unreleased GTA VI Vehicles List Revealed",
     "description": "RockstarINTEL reports that dataminers uncovered an unreleased vehicle list inside Grand Theft Auto VI game files, citing Wildbrick142. The outlet says hundreds of cut vehicles, including GTA V and GTA Online favourites, appear in the files but are not visible in Leonida, with uncertain origins and n",
