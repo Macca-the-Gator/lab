@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-6-ocean-view-hotel-guide-where-to-find-the-vapid-55-r",
     "report-gta-6-has-a-secret-mission-that-feels-like-hard-target-me",
     "report-gta-6-full-vice-city-retro-easter-egg-walkthrough-all-rew",
     "report-gta-6-players-find-over-1-500-enterable-buildings-across",
@@ -60,10 +59,10 @@
     "gta-online-event-week-christmas-weekly-update-december-23rd-29th",
     "report-all-unreleased-gta-vi-vehicles-list-revealed",
     "report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6",
-    "report-all-the-gta-6-christmas-easter-eggs-to-enjoy-this-holiday"
+    "report-all-the-gta-6-christmas-easter-eggs-to-enjoy-this-holiday",
+    "rockstar-trademarks-gta-vi-online-launcher-sixm"
   ],
   "clipHistory": [
-    "GTAVI_Official_Cover_Art_Landscape.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "Jason_Duval_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "DreQuan_Priest_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
-    "GTAVI_Official_Cover_Art_Landscape.mp4"
+    "GTAVI_Official_Cover_Art_Landscape.mp4",
+    "Cal_Hampton_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-6-ocean-view-hotel-guide-where-to-find-the-vapid-55-r:gtavi-official-cover-art-landscape",
-      "articleSlug": "report-gta-6-ocean-view-hotel-guide-where-to-find-the-vapid-55-r",
-      "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-24T07:11:44.394361+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-has-a-secret-mission-that-feels-like-hard-target-me:boobie-ike-video-clip",
       "articleSlug": "report-gta-6-has-a-secret-mission-that-feels-like-hard-target-me",
@@ -520,6 +513,13 @@
       "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-25T21:40:59.166035+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:rockstar-trademarks-gta-vi-online-launcher-sixm:cal-hampton-video-clip",
+      "articleSlug": "rockstar-trademarks-gta-vi-online-launcher-sixm",
+      "clip": "Cal_Hampton_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-26T03:29:23.844764+00:00"
     }
   ]
 }
