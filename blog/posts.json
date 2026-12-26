@@ -1,5 +1,72 @@
 [
   {
+    "title": "How To Get The Rare GTA Online Liberty City Plate This Week",
+    "description": "A recent RockstarINTEL guide explains how to obtain the rare Liberty City license plate during the current GTA Online event week, detailing the Salvage Yard Robbery, vehicle options, and reduced purchase costs.",
+    "seoTitle": "Get Rare Liberty City Plate in GTA Online This Week",
+    "seoDescription": "RockstarINTEL guide shows how to claim the rare Liberty City plate in GTA Online during the December event week, with Salvage Yard robbery details and cost sa",
+    "category": "GTA Online",
+    "tags": [
+      "GTA Online",
+      "Rockstar Games",
+      "Liberty City Plate",
+      "Event Week",
+      "Salvage Yard Robbery"
+    ],
+    "featured": true,
+    "youtubeTitle": "Obtain Rare Liberty City Plate in GTA Online This Week",
+    "socialHook": "This week you can claim the rare Liberty City license plate in GTA Online via the Salvage Yard Robbery.",
+    "instagramCaptionLead": "Grab the rare Liberty City plate in GTA Online this week by completing the Salvage Yard Robbery and saving up to $10,000 on the Pegassi Torero.",
+    "sections": [
+      {
+        "heading": "Event Overview",
+        "paragraphs": [
+          "Rockstar Games has launched its weekly Event Week in GTA Online, running from December 23rd through December 29th, featuring a Salvage Yard Robbery mission that offers a rare Liberty City license plate as a reward for players who complete the mission and claim the associated vehicle.",
+          "During this event, Rockstar rotates the available Salvage Yard robbery options, and this week the mission includes the Pegassi Torero, which can be purchased for $998,000 or obtained for as little as $10,000 if the player owns a Document Forgery office, making the rare Liberty City plate accessible to a wide range of players."
+        ],
+        "editorialLabel": "Confirmed facts",
+        "editorialKind": "fact"
+      },
+      {
+        "heading": "Acquisition Steps",
+        "paragraphs": [
+          "To obtain the rare Liberty City plate, players must first complete the Salvage Yard Robbery mission, which is available as one of the three weekly robbery options, and then claim the associated Pegassi Torero vehicle from the mission completion screen.",
+          "After acquiring the vehicle, players can either keep it as a personal asset for $20,000 or sell it to LS Customs for $65,000, and owning a Document Forgery office reduces the purchase price to just $10,000, effectively halving the cost and securing the exclusive Liberty City plate."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2025/11/G3toj-VWAAAnQOv.jpg",
+    "thumbnailAlt": "How To Get The Rare GTA Online Liberty City Plate This Week - RockstarINTEL",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2025/11/G3toj-VWAAAnQOv.jpg",
+        "alt": "How To Get The Rare GTA Online Liberty City Plate This Week - RockstarINTEL",
+        "caption": "Guide showing the rare Liberty City plate in GTA Online",
+        "sourceUrl": "https://rockstarintel.com/how-to-get-the-rare-gta-online-liberty-city-plate-this-week-december-2026/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "How To Get The Rare GTA Online Liberty City Plate This Week",
+        "url": "https://rockstarintel.com/how-to-get-the-rare-gta-online-liberty-city-plate-this-week-december-2026/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "confirmed",
+    "spoilerWarning": false,
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T21:07:16.703Z",
+    "slug": "how-to-get-the-rare-gta-online-liberty-city-plate-this-week",
+    "sourceUrl": "https://rockstarintel.com/how-to-get-the-rare-gta-online-liberty-city-plate-this-week-december-2026/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "CONFIRMED",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/how-to-get-the-rare-gta-online-liberty-city-plate-this-week.jpg",
+    "discoverImage": "/blog/assets/covers/how-to-get-the-rare-gta-online-liberty-city-plate-this-week-discover.jpg"
+  },
+  {
     "title": "Report: Hidden GTA VI Setting Revealed, Rockstar To Fix A Major Complaint",
     "description": "A reputable dataminer discovered a hidden Reduce Vignetting setting in GTA VI's post-launch files, which Rockstar can enable server-side. The finding addresses a major player complaint, though the setting remains invisible in-game menus and unofficial.",
     "seoTitle": "GTA VI & Rockstar Dataminer Finds Hidden Reduce Vignetting Setti",
