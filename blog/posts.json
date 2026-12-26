@@ -1,5 +1,72 @@
 [
   {
+    "title": "Rockstar Trademarks GTA VI Online Launcher ‘SixM’",
+    "description": "Take-Two Interactive has filed two trademark applications for ‘SixM’ in the UK and US, linking the name to software for modifying multiplayer games, hosting servers, and sharing user-created content such as maps, vehicles, clothing and scripts. The filings, submitted on December 21 and 23, 2026, hav",
+    "seoTitle": "Take-Two Files GTA VI SixM Trademark in UK and US",
+    "seoDescription": "Take-Two files Two new trademarks for ‘SixM’ in UK and US, linked to GTA VI online launcher roleplay speculation and community scrutiny.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Take-Two Interactive",
+      "SixM",
+      "Trademark",
+      "Roleplay",
+      "FiveM"
+    ],
+    "featured": false,
+    "youtubeTitle": "Take-Two Files GTA VI SixM Trademark in UK and US",
+    "socialHook": "Take-Two Interactive has filed ‘SixM’ trademarks in the UK and US, sparking GTA VI roleplay speculation.",
+    "instagramCaptionLead": "Take-Two files ‘SixM’ trademarks in UK and US, potentially linked to GTA VI online launcher.",
+    "sections": [
+      {
+        "heading": "Trademark Filing Details",
+        "paragraphs": [
+          "Take-Two Interactive Software, Inc. filed two trademark applications for ‘SixM’ in the United Kingdom on December 21, 2026, and in the United States on December 23, 2026. Both listings identify Take-Two as the owner. The US application covers software for modifying multiplayer games, hosting game servers, and sharing user-created content, including downloadable maps, vehicles, clothing and scripts. The UK filing mirrors this scope, fueling immediate community comparison to the FiveM platform."
+        ],
+        "editorialLabel": "Confirmed facts",
+        "editorialKind": "fact"
+      },
+      {
+        "heading": "Community Speculation and Uncertainty",
+        "paragraphs": [
+          "The timing of the ‘SixM’ filings has drawn attention due to the recent Rockstar acquisition of Cfx.re, the team behind FiveM and RedM, in 2023. Some observers speculate the trademark could signal an official GTA VI roleplay launcher, while others note that unofficial projects have already used ‘SixM’ for GTA VI PC mods. Additionally, on December 22, 2026, Take-Two issued DMCA takedown notices targeting unauthorized GTA VI PC multiplayer frameworks, though the notices did not explicitly reference ‘SixM’. As of now, there is no official confirmation that ‘SixM’ will become an official GTA VI roleplay platform, and the filings may serve broader trademark protection purposes."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/08/DAVY-JONES_GTAVI-scaled-1280.webp",
+    "thumbnailAlt": "RockstarINTEL article image about GTA VI SixM trademark filing",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/08/DAVY-JONES_GTAVI-scaled-1280.webp",
+        "alt": "RockstarINTEL article image about GTA VI SixM trademark filing",
+        "caption": "Image accompanying the source report",
+        "sourceUrl": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Rockstar Trademarks GTA VI Online Launcher &#8216;SixM&#8217;",
+        "url": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "confirmed",
+    "spoilerWarning": false,
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T03:04:13.062Z",
+    "slug": "rockstar-trademarks-gta-vi-online-launcher-sixm",
+    "sourceUrl": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "CONFIRMED",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/rockstar-trademarks-gta-vi-online-launcher-sixm.jpg",
+    "discoverImage": "/blog/assets/covers/rockstar-trademarks-gta-vi-online-launcher-sixm-discover.jpg"
+  },
+  {
     "title": "Report: GTA 6 Omits Snowfall from Standard Gameplay",
     "description": "cwibc.co.id reports that GTA 6 will not feature snowfall in its base game, though details remain limited.",
     "seoTitle": "GTA 6 Snowfall Excluded from Standard Gameplay – Latest Report",
