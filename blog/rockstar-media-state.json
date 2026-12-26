@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-6-has-a-secret-mission-that-feels-like-hard-target-me",
     "report-gta-6-full-vice-city-retro-easter-egg-walkthrough-all-rew",
     "report-gta-6-players-find-over-1-500-enterable-buildings-across",
     "report-gta-6-car-service-walkthrough-how-to-steal-the-schafter-v",
@@ -60,10 +59,10 @@
     "report-all-unreleased-gta-vi-vehicles-list-revealed",
     "report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6",
     "report-all-the-gta-6-christmas-easter-eggs-to-enjoy-this-holiday",
-    "rockstar-trademarks-gta-vi-online-launcher-sixm"
+    "rockstar-trademarks-gta-vi-online-launcher-sixm",
+    "report-hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-co"
   ],
   "clipHistory": [
-    "DreQuan_Priest_Video_Clip.mp4",
     "Jason_Duval_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
-    "Cal_Hampton_Video_Clip.mp4"
+    "Cal_Hampton_Video_Clip.mp4",
+    "DreQuan_Priest_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-6-has-a-secret-mission-that-feels-like-hard-target-me:boobie-ike-video-clip",
-      "articleSlug": "report-gta-6-has-a-secret-mission-that-feels-like-hard-target-me",
-      "clip": "Boobie_Ike_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-25T01:09:55.564425+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-full-vice-city-retro-easter-egg-walkthrough-all-rew:brian-heder-video-clip",
       "articleSlug": "report-gta-6-full-vice-city-retro-easter-egg-walkthrough-all-rew",
@@ -520,6 +513,13 @@
       "clip": "Cal_Hampton_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-26T03:29:23.844764+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-co:drequan-priest-video-clip",
+      "articleSlug": "report-hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-co",
+      "clip": "DreQuan_Priest_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-26T20:32:28.085279+00:00"
     }
   ]
 }
