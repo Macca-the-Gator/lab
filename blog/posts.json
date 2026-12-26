@@ -1,5 +1,71 @@
 [
   {
+    "title": "Report: Hidden GTA VI Setting Revealed, Rockstar To Fix A Major Complaint",
+    "description": "A reputable dataminer discovered a hidden Reduce Vignetting setting in GTA VI's post-launch files, which Rockstar can enable server-side. The finding addresses a major player complaint, though the setting remains invisible in-game menus and unofficial.",
+    "seoTitle": "GTA VI & Rockstar Dataminer Finds Hidden Reduce Vignetting Setti",
+    "seoDescription": "Dataminer Tex2 finds hidden Reduce Vignetting in GTA VI patches, reportedly server-side by Rockstar. Fix status unconfirmed, availability unknown for GTA VI c",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "datamine",
+      "vignetting",
+      "PS5",
+      "Xbox"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA VI Dataminer Finds Hidden Reduce Vignetting Setting",
+    "socialHook": "A GTA VI dataminer has discovered a hidden Reduce Vignetting setting in the game's files.",
+    "instagramCaptionLead": "Dataminer Tex2 reveals a hidden Reduce Vignetting option in GTA VI that Rockstar could enable server-side to address fan complaints.",
+    "sections": [
+      {
+        "heading": "What Was Reported",
+        "paragraphs": [
+          "According to reputable dataminer Tex2, a hidden Reduce Vignetting setting exists within GTA VI's post-launch patch files. The option was added in a recent update and carries a description that reads 'Softens camera vignetting effects applied to the screen.' Rockstar retains the ability to enable this setting server-side, meaning no player-side download is required for the toggle to become active for all users. The discovery stems from ongoing datamining efforts following the game's release, where players have long criticized the default vignette for darkening screen edges with no in-game disable option."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "What Remains Unknown",
+        "paragraphs": [
+          "Despite the datamined finding, Rockstar has not officially confirmed or enabled the Reduce Vignetting option in GTA VI's public menus, leaving its availability uncertain. The company has not explained why the setting was hidden or whether it will be toggled in a future patch. Additionally, the source reported on a SixM trademark filing, a full list of unreleased vehicles, and a Travis Scott live-action music video starring Lucia actress Manni L. Perez, though the status and official confirmation of these items remain unverified."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/12/Jason_and_Lucia_19-copy-1280.webp",
+    "thumbnailAlt": "Jason and Lucia from GTA VI",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/12/Jason_and_Lucia_19-copy-1280.webp",
+        "alt": "Jason and Lucia from GTA VI",
+        "caption": "Image accompanying the source report",
+        "sourceUrl": "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hidden GTA VI Setting Revealed, Rockstar To Fix A Major Complaint",
+        "url": "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T16:32:42.979Z",
+    "slug": "report-hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-co",
+    "sourceUrl": "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-co.jpg",
+    "discoverImage": "/blog/assets/covers/report-hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-co-discover.jpg"
+  },
+  {
     "title": "Rockstar Trademarks GTA VI Online Launcher ‘SixM’",
     "description": "Take-Two Interactive has filed two trademark applications for ‘SixM’ in the UK and US, linking the name to software for modifying multiplayer games, hosting servers, and sharing user-created content such as maps, vehicles, clothing and scripts. The filings, submitted on December 21 and 23, 2026, hav",
     "seoTitle": "Take-Two Files GTA VI SixM Trademark in UK and US",
