@@ -263932,6 +263932,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-12-26",
+          "collectedAt": "2026-12-26T10:38:33.831036+00:00",
+          "actualAgeHours": 1574.2,
+          "dataPeriod": {
+            "startDate": "2026-10-21",
+            "endDate": "2026-12-26",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 234,
+            "engagedViews": 46,
+            "averageViewDuration": 11,
+            "averageViewPercentage": 59.37,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -631919,6 +631940,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2026-12-26",
+          "collectedAt": "2026-12-26T10:38:33.831036+00:00",
+          "actualAgeHours": 158.6,
+          "dataPeriod": {
+            "startDate": "2026-12-19",
+            "endDate": "2026-12-26",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 118,
+            "engagedViews": 40,
+            "averageViewDuration": 9,
+            "averageViewPercentage": 45.84,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -636849,6 +636891,15 @@
       "articleUrl": "https://macca-lab.onrender.com/blog/rockstar-trademarks-gta-vi-online-launcher-sixm/",
       "youtubeUrl": "https://www.youtube.com/watch?v=g5N8SHfU2sM",
       "publishedAt": "2026-12-26T03:07:53.465513+00:00",
+      "samples": [],
+      "daily": [],
+      "retentionSnapshots": []
+    },
+    "UmI9AbdLISE": {
+      "slug": "rockstar-trademarks-gta-vi-online-launcher-sixm",
+      "articleUrl": "https://macca-lab.onrender.com/blog/rockstar-trademarks-gta-vi-online-launcher-sixm/",
+      "youtubeUrl": "https://www.youtube.com/watch?v=UmI9AbdLISE",
+      "publishedAt": "2026-12-26T03:28:11.472581+00:00",
       "samples": [],
       "daily": [],
       "retentionSnapshots": []
