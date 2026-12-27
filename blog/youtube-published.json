@@ -3215,5 +3215,16 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=HjOQYfS1I4Y",
     "socialScore": 56,
     "publishedAt": "2026-12-27T19:56:41.724735+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-gta-6-dog-island-secrets-and-tips-reported-by-mashable",
+    "publicationKey": "rockstar-media:report-gta-6-dog-island-secrets-and-tips-reported-by-mashable:brian-heder-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-gta-6-dog-island-secrets-and-tips-reported-by-mashable/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "Brian_Heder_Video_Clip.mp4",
+    "youtubeVideoId": "Y2BoBuCEb9g",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Y2BoBuCEb9g",
+    "publishedAt": "2026-12-27T21:04:09.957059+00:00"
   }
 ]
