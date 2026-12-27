@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-6-full-vice-city-retro-easter-egg-walkthrough-all-rew",
     "report-gta-6-players-find-over-1-500-enterable-buildings-across",
     "report-gta-6-car-service-walkthrough-how-to-steal-the-schafter-v",
     "report-gta-6-weather-bug-fix-how-to-make-it-rain-on-ps5",
@@ -60,10 +59,10 @@
     "report-ign-publishes-mckittrick-farm-walkthrough-guide-for-gta-6",
     "report-all-the-gta-6-christmas-easter-eggs-to-enjoy-this-holiday",
     "rockstar-trademarks-gta-vi-online-launcher-sixm",
-    "report-hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-co"
+    "report-hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-co",
+    "report-gta-6-the-80-best-easter-eggs-and-secrets-found-in-leonid"
   ],
   "clipHistory": [
-    "Jason_Duval_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Brian_Heder_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Cal_Hampton_Video_Clip.mp4",
-    "DreQuan_Priest_Video_Clip.mp4"
+    "DreQuan_Priest_Video_Clip.mp4",
+    "Boobie_Ike_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-6-full-vice-city-retro-easter-egg-walkthrough-all-rew:brian-heder-video-clip",
-      "articleSlug": "report-gta-6-full-vice-city-retro-easter-egg-walkthrough-all-rew",
-      "clip": "Brian_Heder_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-25T05:45:53.998859+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-players-find-over-1-500-enterable-buildings-across:cal-hampton-video-clip",
       "articleSlug": "report-gta-6-players-find-over-1-500-enterable-buildings-across",
@@ -520,6 +513,13 @@
       "clip": "DreQuan_Priest_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-26T20:32:28.085279+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-6-the-80-best-easter-eggs-and-secrets-found-in-leonid:boobie-ike-video-clip",
+      "articleSlug": "report-gta-6-the-80-best-easter-eggs-and-secrets-found-in-leonid",
+      "clip": "Boobie_Ike_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-27T02:58:04.034404+00:00"
     }
   ]
 }
