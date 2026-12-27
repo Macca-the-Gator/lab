@@ -1,5 +1,79 @@
 [
   {
+    "title": "Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez",
+    "description": "RockstarINTEL reports Travis Scott released a live-action GTA VI music video featuring Manni L. Perez as Lucia, filmed in Miami.",
+    "seoTitle": "Travis Scott GTA VI Music Video Stars Lucia Actress Manni Perez",
+    "seoDescription": "RockstarINTEL reports Travis Scott released a live-action GTA VI music video featuring Manni L. Perez as Lucia, filmed in Miami.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Travis Scott",
+      "Manni L. Perez",
+      "Lucia",
+      "Music Video"
+    ],
+    "featured": true,
+    "youtubeTitle": "Travis Scott Releases Live-Action GTA VI Music Video With Lucia Actress",
+    "socialHook": "Travis Scott has released a live-action GTA VI music video starring Manni L. Perez as Lucia, according to RockstarINTEL.",
+    "instagramCaptionLead": "Travis Scott drops a live-action GTA VI music video featuring Lucia actress Manni L. Perez, filmed in Miami and inspired by the Home Sweet Home mission. Via RockstarINTEL.",
+    "sections": [
+      {
+        "heading": "Travis Scott Releases GTA VI-Inspired Music Video",
+        "paragraphs": [
+          "RockstarINTEL reports that Travis Scott has released a live-action music video inspired by Grand Theft Auto VI. The video is for the song \"Burn This Shit Down,\" which the outlet says plays during the \"Home Sweet Home\" mission in Chapter 1 of GTA VI. RockstarINTEL states that Manni L. Perez appears as Lucia in live action, wearing an outfit and hairstyle similar to the one seen in the game."
+        ],
+        "editorialLabel": "Confirmed facts",
+        "editorialKind": "fact"
+      },
+      {
+        "heading": "Scenes, Locations, and Production Details",
+        "paragraphs": [
+          "According to RockstarINTEL, the video includes scenes resembling a motel room, convenience-store robberies with Scott, and Perez in a golden sequin dress seen in Chapter 1. A radio voice-over says \"Vice City, what's good?\" and Scott's crew is shown playing GTA VI on PS5. RockstarINTEL reports the video was filmed in Miami, features an alligator in a garden, and was directed by Gabriel Moses. The outlet notes that Dylan Rourke, who plays Jason Duval, was not featured."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "What Remains Unknown",
+        "paragraphs": [
+          "RockstarINTEL does not state whether Rockstar Games officially endorsed the video or whether Manni L. Perez has been officially confirmed by the publisher as the voice or face of Lucia. The outlet also does not specify a release date beyond its reported Wednesday, December 23, 2026 publication time."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/12/manni-travis-video-1.webp",
+    "thumbnailAlt": "Manni L. Perez as Lucia in Travis Scott's live-action GTA VI music video",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/12/manni-travis-video-1.webp",
+        "alt": "Manni L. Perez as Lucia in Travis Scott's live-action GTA VI music video",
+        "caption": "RockstarINTEL reports Travis Scott's GTA VI-inspired music video features Manni L. Perez as Lucia.",
+        "sourceUrl": "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez",
+        "url": "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "confirmed",
+    "spoilerWarning": false,
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T07:22:19.818Z",
+    "slug": "travis-scott-releases-live-action-gta-vi-music-video-starring-lu",
+    "sourceUrl": "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "CONFIRMED",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/travis-scott-releases-live-action-gta-vi-music-video-starring-lu.jpg",
+    "discoverImage": "/blog/assets/covers/travis-scott-releases-live-action-gta-vi-music-video-starring-lu-discover.jpg"
+  },
+  {
     "skip": false,
     "title": "Report: GTA 6: The 80 best Easter eggs and secrets found in Leonida so far",
     "description": "Indy100 reports on 80 Easter eggs and secrets allegedly found in GTA 6’s Leonida, based on player discoveries rather than official Rockstar confirmation.",
