@@ -1,5 +1,78 @@
 [
   {
+    "skip": false,
+    "title": "Report: GTA 6: The 80 best Easter eggs and secrets found in Leonida so far",
+    "description": "Indy100 reports on 80 Easter eggs and secrets allegedly found in GTA 6’s Leonida, based on player discoveries rather than official Rockstar confirmation.",
+    "seoTitle": "GTA 6 Leonida Easter Eggs: Indy100 Reports 80 Secrets",
+    "seoDescription": "Indy100 reports 80 Easter eggs and secrets found in GTA 6’s Leonida so far. The list is player-sourced and not confirmed by Rockstar Games.",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Leonida",
+      "Easter eggs",
+      "Indy100",
+      "Secrets"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA 6 Leonida Easter Eggs: Indy100 Reports 80 Secrets",
+    "socialHook": "Indy100 reports 80 Easter eggs and secrets found in GTA 6’s Leonida so far.",
+    "instagramCaptionLead": "Indy100 has rounded up 80 Easter eggs and secrets reportedly found in GTA 6’s Leonida.",
+    "sections": [
+      {
+        "heading": "Indy100’s GTA 6 Easter Egg Report",
+        "paragraphs": [
+          "Indy100 published a report titled “GTA 6: The 80 best Easter eggs and secrets found in Leonida so far,” stating that the outlet has compiled 80 Easter eggs and secrets discovered in Leonida. The report frames these as player discoveries rather than official Rockstar Games confirmations. Indy100 is the named publisher of this coverage."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "What Remains Unknown",
+        "paragraphs": [
+          "The supplied summary does not list the specific Easter eggs, and no Rockstar or Take-Two primary source has verified the claims. It is unclear whether all 80 entries are confirmed glitches, intentional secrets, or community rumors. Readers should treat the list as Indy100’s reporting until Rockstar provides official comment."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      },
+      {
+        "heading": "Spoiler Notice",
+        "paragraphs": [
+          "Because this report covers Easter eggs and secrets in GTA 6, it may contain mission or ending spoilers. Readers who want to avoid plot revelations should proceed with caution."
+        ],
+        "editorialLabel": "Additional context",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "",
+    "thumbnailAlt": "Report: GTA 6: The 80 best Easter eggs and secrets found in Leonida so far",
+    "inlineImages": [],
+    "sources": [
+      {
+        "title": "GTA 6: The 80 best Easter eggs and secrets found in Leonida so far",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kOE9BTDBlMTE0NU1VWHI4TWNqMklsTUNvdWZyWDZaTjFaYzJCb3R6emhmNXlVT0FUeHdub0cxbFZfa2hrSmpZOFd2M0Mzc2dVXzV3N0EzTzQ1ZG54c1lxOVVNbm1UZGJ5YzFzUGR4VDF3RnM3SGc?oc=5",
+        "publisher": "Indy100"
+      },
+      {
+        "title": "GTA 6: The 80 best Easter eggs and secrets found in Leonida so far",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kOE9BTDBlMTE0NU1VWHI4TWNqMklsTUNvdWZyWDZaTjFaYzJCb3R6emhmNXlVT0FUeHdub0cxbFZfa2hrSmpZOFd2M0Mzc2dVXzV3N0EzTzQ1ZG54c1lxOVVNbm1UZGJ5YzFzUGR4VDF3RnM3SGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "publisher": "Indy100"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T00:51:52.868Z",
+    "slug": "report-gta-6-the-80-best-easter-eggs-and-secrets-found-in-leonid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kOE9BTDBlMTE0NU1VWHI4TWNqMklsTUNvdWZyWDZaTjFaYzJCb3R6emhmNXlVT0FUeHdub0cxbFZfa2hrSmpZOFd2M0Mzc2dVXzV3N0EzTzQ1ZG54c1lxOVVNbm1UZGJ5YzFzUGR4VDF3RnM3SGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-gta-6-the-80-best-easter-eggs-and-secrets-found-in-leonid.jpg",
+    "discoverImage": "/blog/assets/covers/report-gta-6-the-80-best-easter-eggs-and-secrets-found-in-leonid-discover.jpg"
+  },
+  {
     "title": "How To Get The Rare GTA Online Liberty City Plate This Week",
     "description": "A recent RockstarINTEL guide explains how to obtain the rare Liberty City license plate during the current GTA Online event week, detailing the Salvage Yard Robbery, vehicle options, and reduced purchase costs.",
     "seoTitle": "Get Rare Liberty City Plate in GTA Online This Week",
