@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-6-car-service-walkthrough-how-to-steal-the-schafter-v",
     "report-gta-6-weather-bug-fix-how-to-make-it-rain-on-ps5",
     "report-gta-vi-includes-hidden-memorial-for-developers-late-famil",
     "report-gamespot-details-gta-6-furry-rescue-mission-featuring-cha",
@@ -60,10 +59,10 @@
     "rockstar-trademarks-gta-vi-online-launcher-sixm",
     "report-hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-co",
     "report-gta-6-the-80-best-easter-eggs-and-secrets-found-in-leonid",
-    "report-gta-6-dog-island-secrets-and-tips-reported-by-mashable"
+    "report-gta-6-dog-island-secrets-and-tips-reported-by-mashable",
+    "travis-scott-releases-live-action-gta-vi-music-video-starring-lu"
   ],
   "clipHistory": [
-    "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
@@ -98,16 +97,10 @@
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
-    "Brian_Heder_Video_Clip.mp4"
+    "Brian_Heder_Video_Clip.mp4",
+    "Lucia_Caminos_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-6-car-service-walkthrough-how-to-steal-the-schafter-v:drequan-priest-video-clip",
-      "articleSlug": "report-gta-6-car-service-walkthrough-how-to-steal-the-schafter-v",
-      "clip": "DreQuan_Priest_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-26T05:34:00.512041+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-weather-bug-fix-how-to-make-it-rain-on-ps5:gtavi-official-cover-art-landscape",
       "articleSlug": "report-gta-6-weather-bug-fix-how-to-make-it-rain-on-ps5",
@@ -520,6 +513,13 @@
       "clip": "Brian_Heder_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-27T21:05:47.176134+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:travis-scott-releases-live-action-gta-vi-music-video-starring-lu:lucia-caminos-video-clip",
+      "articleSlug": "travis-scott-releases-live-action-gta-vi-music-video-starring-lu",
+      "clip": "Lucia_Caminos_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-28T03:28:04.035455+00:00"
     }
   ]
 }
