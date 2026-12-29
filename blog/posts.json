@@ -1,5 +1,72 @@
 [
   {
+    "title": "Report: Rockstar Updates GTA VI To Silently Nerf Gameplay Mechanic",
+    "description": "RockstarINTEL reports a secret GTA VI post-launch update silently nerfed the Lucia-Jason relationship system. According to dataminer Tex2 and GTA Forums, Rockstar reduced relationship point gains from shared activities and halved the decay timer from 6 to 3 in-game hours. The change also introduced ",
+    "seoTitle": "GTA VI Relationship System Nerfed Secret Update RockstarINTEL",
+    "seoDescription": "RockstarINTEL reveals GTA VI nerfed the Lucia-Jason relationship system, cutting decay timers and point gains. Datamined changes halve timer from 6 to 3 hours",
+    "category": "GTA 6",
+    "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Game Update",
+      "Dataminer",
+      "Relationship System",
+      "Nerf",
+      "GTA Forums"
+    ],
+    "featured": false,
+    "youtubeTitle": "GTA VI Relationship System Secretly Nerfed in Recent Update Says RockstarINTEL",
+    "socialHook": "RockstarINTEL reports GTA VI's relationship system was secretly nerfed, cutting decay timers and point gains.",
+    "instagramCaptionLead": "GTA VI's Lucia-Jason relationship system secretly nerfed: decay timer halved, point gains reduced, as reported by RockstarINTEL datamine.",
+    "sections": [
+      {
+        "heading": "Reported Gameplay Changes",
+        "paragraphs": [
+          "According to RockstarINTEL and GTA dataminer Tex2, Rockstar silently updated GTA VI post-launch, nerfing the Lucia-Jason relationship system. The decay timer was reduced from 6 to 3 in-game hours, point gains from shared activities were lowered, and checking in now resets the timer while at a safehouse. Skipping time via sleep or story missions costs 5 relationship points, and the Check In option takes roughly 15 real minutes (3 in-game hours), often resulting in lost points before players can check in."
+        ],
+        "editorialLabel": "Unconfirmed claims and evidence",
+        "editorialKind": "claim"
+      },
+      {
+        "heading": "Community Reaction and Uncertainty",
+        "paragraphs": [
+          "The GTA Forums post by Tex2 called the change 'sucking the fun out of the relationship aspect,' noting the pre-patch timer gave more time to check in before losing points. RockstarINTEL suggests the move may have been data-driven, but it remains unclear if Rockstar will revert or tweak the system. The report attributes the change to a post-launch patch, with no official Rockstar confirmation or announcement regarding the relationship mechanics overhaul."
+        ],
+        "editorialLabel": "Context and analysis",
+        "editorialKind": "analysis"
+      }
+    ],
+    "thumbnail": "https://rockstarintel.com/wp-content/uploads/2026/11/Jason-Lucia-vg-screenshot-launch-2-1280.webp",
+    "thumbnailAlt": "Rockstar Updates GTA VI To Silently Nerf Gameplay Mechanic screenshot",
+    "inlineImages": [
+      {
+        "url": "https://rockstarintel.com/wp-content/uploads/2026/11/Jason-Lucia-vg-screenshot-launch-2-1280.webp",
+        "alt": "Rockstar Updates GTA VI To Silently Nerf Gameplay Mechanic screenshot",
+        "caption": "Image accompanying the source report",
+        "sourceUrl": "https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Rockstar Updates GTA VI To Silently Nerf Gameplay Mechanic",
+        "url": "https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/",
+        "publisher": "rockstarintel.com"
+      }
+    ],
+    "reportStatus": "rumor",
+    "spoilerWarning": false,
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T18:12:59.101Z",
+    "slug": "report-rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechani",
+    "sourceUrl": "https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/",
+    "image": "/images/macca-blog-banner.jpg",
+    "imageAlt": "Macca the Gator at sunset in Vice City",
+    "editorialType": "LEAK",
+    "editorialFormatVersion": "pklavc-editorial-v1",
+    "socialImage": "/blog/assets/covers/report-rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechani.jpg",
+    "discoverImage": "/blog/assets/covers/report-rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechani-discover.jpg"
+  },
+  {
     "title": "Report: GTA 6: Dog Island Secrets and Tips Reported by Mashable",
     "description": "Mashable reports on GTA 6 Dog Island secrets and tips, though specific details remain limited in the available coverage.",
     "seoTitle": "GTA 6 Dog Island Secrets and Tips Report",
