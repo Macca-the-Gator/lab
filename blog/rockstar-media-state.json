@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gamespot-details-gta-6-furry-rescue-mission-featuring-cha",
     "report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the",
     "report-gta-6-the-cartel-heist-perfect-ending-walkthrough-save-ni",
     "report-gta-vi-hidden-in-the-beginning-achievement-references-ori",
@@ -60,10 +59,10 @@
     "report-gta-6-dog-island-secrets-and-tips-reported-by-mashable",
     "travis-scott-releases-live-action-gta-vi-music-video-starring-lu",
     "how-to-get-the-rare-gta-online-liberty-city-plate-this-week",
-    "report-gta-6-omits-snowfall-from-standard-gameplay"
+    "report-gta-6-omits-snowfall-from-standard-gameplay",
+    "report-rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechani"
   ],
   "clipHistory": [
-    "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Brian_Heder_Video_Clip.mp4",
     "Lucia_Caminos_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
-    "DreQuan_Priest_Video_Clip.mp4"
+    "DreQuan_Priest_Video_Clip.mp4",
+    "Boobie_Ike_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gamespot-details-gta-6-furry-rescue-mission-featuring-cha:brian-heder-video-clip",
-      "articleSlug": "report-gamespot-details-gta-6-furry-rescue-mission-featuring-cha",
-      "clip": "Brian_Heder_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-28T00:18:28.759674+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the:cal-hampton-video-clip",
       "articleSlug": "report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the",
@@ -520,6 +513,13 @@
       "clip": "DreQuan_Priest_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-29T05:03:35.443882+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechani:boobie-ike-video-clip",
+      "articleSlug": "report-rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechani",
+      "clip": "Boobie_Ike_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-29T22:29:32.477261+00:00"
     }
   ]
 }
