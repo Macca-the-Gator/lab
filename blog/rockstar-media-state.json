@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-6-weather-bug-fix-how-to-make-it-rain-on-ps5",
     "report-gta-vi-includes-hidden-memorial-for-developers-late-famil",
     "report-gamespot-details-gta-6-furry-rescue-mission-featuring-cha",
     "report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the",
@@ -60,10 +59,10 @@
     "report-hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-co",
     "report-gta-6-the-80-best-easter-eggs-and-secrets-found-in-leonid",
     "report-gta-6-dog-island-secrets-and-tips-reported-by-mashable",
-    "travis-scott-releases-live-action-gta-vi-music-video-starring-lu"
+    "travis-scott-releases-live-action-gta-vi-music-video-starring-lu",
+    "how-to-get-the-rare-gta-online-liberty-city-plate-this-week"
   ],
   "clipHistory": [
-    "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Boobie_Ike_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "DreQuan_Priest_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
-    "Lucia_Caminos_Video_Clip.mp4"
+    "Lucia_Caminos_Video_Clip.mp4",
+    "Cal_Hampton_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-6-weather-bug-fix-how-to-make-it-rain-on-ps5:gtavi-official-cover-art-landscape",
-      "articleSlug": "report-gta-6-weather-bug-fix-how-to-make-it-rain-on-ps5",
-      "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-27T00:52:35.978569+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-vi-includes-hidden-memorial-for-developers-late-famil:boobie-ike-video-clip",
       "articleSlug": "report-gta-vi-includes-hidden-memorial-for-developers-late-famil",
@@ -520,6 +513,13 @@
       "clip": "Lucia_Caminos_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-28T03:28:04.035455+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:how-to-get-the-rare-gta-online-liberty-city-plate-this-week:cal-hampton-video-clip",
+      "articleSlug": "how-to-get-the-rare-gta-online-liberty-city-plate-this-week",
+      "clip": "Cal_Hampton_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-29T00:52:55.912031+00:00"
     }
   ]
 }
