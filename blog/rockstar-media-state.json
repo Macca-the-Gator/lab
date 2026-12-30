@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the",
     "report-gta-6-the-cartel-heist-perfect-ending-walkthrough-save-ni",
     "report-gta-vi-hidden-in-the-beginning-achievement-references-ori",
     "report-gta-6-hell-mission-guide-how-to-get-a-permanent-health-bo",
@@ -60,10 +59,10 @@
     "travis-scott-releases-live-action-gta-vi-music-video-starring-lu",
     "how-to-get-the-rare-gta-online-liberty-city-plate-this-week",
     "report-gta-6-omits-snowfall-from-standard-gameplay",
-    "report-rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechani"
+    "report-rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechani",
+    "report-gta-vi-datamined-vehicle-list-reveals-hundreds-of-cut-car"
   ],
   "clipHistory": [
-    "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Lucia_Caminos_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
-    "Boobie_Ike_Video_Clip.mp4"
+    "Boobie_Ike_Video_Clip.mp4",
+    "DreQuan_Priest_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the:cal-hampton-video-clip",
-      "articleSlug": "report-gta-vi-scarface-easter-egg-how-to-find-it-and-unlock-the",
-      "clip": "Cal_Hampton_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-28T05:03:16.510300+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-the-cartel-heist-perfect-ending-walkthrough-save-ni:drequan-priest-video-clip",
       "articleSlug": "report-gta-6-the-cartel-heist-perfect-ending-walkthrough-save-ni",
@@ -520,6 +513,13 @@
       "clip": "Boobie_Ike_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-29T22:29:32.477261+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gta-vi-datamined-vehicle-list-reveals-hundreds-of-cut-car:drequan-priest-video-clip",
+      "articleSlug": "report-gta-vi-datamined-vehicle-list-reveals-hundreds-of-cut-car",
+      "clip": "DreQuan_Priest_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-30T03:51:30.383556+00:00"
     }
   ]
 }
