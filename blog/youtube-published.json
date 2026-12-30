@@ -3308,5 +3308,16 @@
     "youtubeUrl": "https://www.youtube.com/watch?v=3zaG3gKeIDM",
     "socialScore": 76,
     "publishedAt": "2026-12-30T21:31:13.676399+00:00"
+  },
+  {
+    "contentType": "rockstar-media",
+    "slug": "report-all-hot-rods-vehicle-locations-in-gta-6",
+    "publicationKey": "rockstar-media:report-all-hot-rods-vehicle-locations-in-gta-6:brian-heder-video-clip",
+    "articleUrl": "https://macca-lab.onrender.com/blog/report-all-hot-rods-vehicle-locations-in-gta-6/",
+    "sourceMedia": "https://www.rockstargames.com/VI/media/videos",
+    "clip": "Brian_Heder_Video_Clip.mp4",
+    "youtubeVideoId": "-NCBQEwx16w",
+    "youtubeUrl": "https://www.youtube.com/watch?v=-NCBQEwx16w",
+    "publishedAt": "2026-12-30T22:32:54.284525+00:00"
   }
 ]
