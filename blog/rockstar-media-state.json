@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-6-hell-mission-guide-how-to-get-a-permanent-health-bo",
     "report-gta-6-another-life-walkthrough-details",
     "report-gta-6-ocean-beach-walkthrough-y-hotel-mission-guide",
     "report-gta-6-the-missing-link-walkthrough-lucia-meets-monty",
@@ -60,10 +59,10 @@
     "report-rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechani",
     "report-gta-vi-datamined-vehicle-list-reveals-hundreds-of-cut-car",
     "report-all-hot-rods-vehicle-locations-in-gta-6",
-    "report-actor-sues-rockstar-games-over-alleged-likeness-use-for-g"
+    "report-actor-sues-rockstar-games-over-alleged-likeness-use-for-g",
+    "rockstar-tried-to-extend-gta-6-endgame-past-final-mission-ign-re"
   ],
   "clipHistory": [
-    "DreQuan_Priest_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Boobie_Ike_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
-    "Boobie_Ike_Video_Clip.mp4"
+    "Boobie_Ike_Video_Clip.mp4",
+    "Cal_Hampton_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-6-hell-mission-guide-how-to-get-a-permanent-health-bo:boobie-ike-video-clip",
-      "articleSlug": "report-gta-6-hell-mission-guide-how-to-get-a-permanent-health-bo",
-      "clip": "Boobie_Ike_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-29T22:57:07.541478+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-another-life-walkthrough-details:brian-heder-video-clip",
       "articleSlug": "report-gta-6-another-life-walkthrough-details",
@@ -520,6 +513,13 @@
       "clip": "Boobie_Ike_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-31T04:00:42.824383+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:rockstar-tried-to-extend-gta-6-endgame-past-final-mission-ign-re:cal-hampton-video-clip",
+      "articleSlug": "rockstar-tried-to-extend-gta-6-endgame-past-final-mission-ign-re",
+      "clip": "Cal_Hampton_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2026-12-31T22:18:38.959767+00:00"
     }
   ]
 }
