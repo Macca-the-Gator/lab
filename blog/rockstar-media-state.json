@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-6-another-life-walkthrough-details",
     "report-gta-6-ocean-beach-walkthrough-y-hotel-mission-guide",
     "report-gta-6-the-missing-link-walkthrough-lucia-meets-monty",
     "gta-vi-update-adds-2-undocumented-gameplay-tweaks",
@@ -60,10 +59,10 @@
     "report-gta-vi-datamined-vehicle-list-reveals-hundreds-of-cut-car",
     "report-all-hot-rods-vehicle-locations-in-gta-6",
     "report-actor-sues-rockstar-games-over-alleged-likeness-use-for-g",
-    "rockstar-tried-to-extend-gta-6-endgame-past-final-mission-ign-re"
+    "rockstar-tried-to-extend-gta-6-endgame-past-final-mission-ign-re",
+    "report-rockstar-explains-gta-6-s-ending-and-gta-4-influences-in"
   ],
   "clipHistory": [
-    "GTAVI_Official_Cover_Art_Landscape.mp4",
     "Boobie_Ike_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Lucia_Caminos_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "DreQuan_Priest_Video_Clip.mp4",
     "Brian_Heder_Video_Clip.mp4",
     "Boobie_Ike_Video_Clip.mp4",
-    "Cal_Hampton_Video_Clip.mp4"
+    "Cal_Hampton_Video_Clip.mp4",
+    "GTAVI_Official_Cover_Art_Landscape.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-6-another-life-walkthrough-details:brian-heder-video-clip",
-      "articleSlug": "report-gta-6-another-life-walkthrough-details",
-      "clip": "Brian_Heder_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-11-30T04:35:58.126581+00:00"
-    },
     {
       "publicationKey": "rockstar-media:report-gta-6-ocean-beach-walkthrough-y-hotel-mission-guide:cal-hampton-video-clip",
       "articleSlug": "report-gta-6-ocean-beach-walkthrough-y-hotel-mission-guide",
@@ -520,6 +513,13 @@
       "clip": "Cal_Hampton_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2026-12-31T22:18:38.959767+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-rockstar-explains-gta-6-s-ending-and-gta-4-influences-in:gtavi-official-cover-art-landscape",
+      "articleSlug": "report-rockstar-explains-gta-6-s-ending-and-gta-4-influences-in",
+      "clip": "GTAVI_Official_Cover_Art_Landscape.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2027-01-01T04:10:28.152792+00:00"
     }
   ]
 }
