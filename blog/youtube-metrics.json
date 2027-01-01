@@ -371760,6 +371760,27 @@
             "subscribersGained": 0
           },
           "qualityFlags": []
+        },
+        {
+          "collectedDate": "2027-01-01",
+          "collectedAt": "2027-01-01T11:52:32.189811+00:00",
+          "actualAgeHours": 1479.5,
+          "dataPeriod": {
+            "startDate": "2026-10-31",
+            "endDate": "2027-01-01",
+            "basis": "UTC calendar-day cumulative report"
+          },
+          "metrics": {
+            "views": 126,
+            "engagedViews": 34,
+            "averageViewDuration": 10,
+            "averageViewPercentage": 68.74,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribersGained": 0
+          },
+          "qualityFlags": []
         }
       ],
       "daily": [
@@ -716498,6 +716519,15 @@
       "articleUrl": "https://macca-lab.onrender.com/blog/rockstar-tried-to-extend-gta-6-endgame-past-final-mission-ign-re/",
       "youtubeUrl": "https://www.youtube.com/watch?v=wdkMU7DEgmA",
       "publishedAt": "2026-12-31T22:17:34.607076+00:00",
+      "samples": [],
+      "daily": [],
+      "retentionSnapshots": []
+    },
+    "pjD7pARXYwc": {
+      "slug": "report-rockstar-explains-gta-6-s-ending-and-gta-4-influences-in",
+      "articleUrl": "https://macca-lab.onrender.com/blog/report-rockstar-explains-gta-6-s-ending-and-gta-4-influences-in/",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pjD7pARXYwc",
+      "publishedAt": "2027-01-01T04:08:27.426133+00:00",
       "samples": [],
       "daily": [],
       "retentionSnapshots": []
