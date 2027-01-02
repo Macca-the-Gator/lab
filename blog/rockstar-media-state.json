@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "articleHistory": [
-    "report-gta-6-the-missing-link-walkthrough-lucia-meets-monty",
     "gta-vi-update-adds-2-undocumented-gameplay-tweaks",
     "report-why-gta-6-doesn-t-let-you-replay-missions-it-felt-alien-a",
     "report-gta-vi-drone-racing-unlocking-the-top-fun-trophy",
@@ -60,10 +59,10 @@
     "report-actor-sues-rockstar-games-over-alleged-likeness-use-for-g",
     "rockstar-tried-to-extend-gta-6-endgame-past-final-mission-ign-re",
     "report-rockstar-explains-gta-6-s-ending-and-gta-4-influences-in",
-    "report-skunk-apeology-101-walkthrough-how-to-find-bigfoot-gta-6"
+    "report-skunk-apeology-101-walkthrough-how-to-find-bigfoot-gta-6",
+    "report-gamesradar-guide-shows-where-to-start-every-gta-6-strange"
   ],
   "clipHistory": [
-    "Brian_Heder_Video_Clip.mp4",
     "Lucia_Caminos_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "DreQuan_Priest_Video_Clip.mp4",
@@ -98,16 +97,10 @@
     "Boobie_Ike_Video_Clip.mp4",
     "Cal_Hampton_Video_Clip.mp4",
     "GTAVI_Official_Cover_Art_Landscape.mp4",
-    "DreQuan_Priest_Video_Clip.mp4"
+    "DreQuan_Priest_Video_Clip.mp4",
+    "Brian_Heder_Video_Clip.mp4"
   ],
   "runs": [
-    {
-      "publicationKey": "rockstar-media:report-gta-6-the-missing-link-walkthrough-lucia-meets-monty:lucia-caminos-video-clip",
-      "articleSlug": "report-gta-6-the-missing-link-walkthrough-lucia-meets-monty",
-      "clip": "Lucia_Caminos_Video_Clip.mp4",
-      "platformSuccesses": 2,
-      "publishedAt": "2026-12-01T12:23:58.040843+00:00"
-    },
     {
       "publicationKey": "rockstar-media:gta-vi-update-adds-2-undocumented-gameplay-tweaks:drequan-priest-video-clip",
       "articleSlug": "gta-vi-update-adds-2-undocumented-gameplay-tweaks",
@@ -520,6 +513,13 @@
       "clip": "DreQuan_Priest_Video_Clip.mp4",
       "platformSuccesses": 2,
       "publishedAt": "2027-01-01T22:31:16.675791+00:00"
+    },
+    {
+      "publicationKey": "rockstar-media:report-gamesradar-guide-shows-where-to-start-every-gta-6-strange:brian-heder-video-clip",
+      "articleSlug": "report-gamesradar-guide-shows-where-to-start-every-gta-6-strange",
+      "clip": "Brian_Heder_Video_Clip.mp4",
+      "platformSuccesses": 2,
+      "publishedAt": "2027-01-02T03:47:20.587207+00:00"
     }
   ]
 }
